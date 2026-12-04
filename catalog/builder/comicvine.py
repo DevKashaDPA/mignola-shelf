@@ -48,6 +48,8 @@ class CV:
         for attempt in range(3):
             time.sleep(self.delay)
             self.calls += 1
+            if self.calls % 50 == 0:
+                self.save()  # keep progress if the job hits its time limit
             try:
                 j = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
                 if j.get('status_code') == 1:
