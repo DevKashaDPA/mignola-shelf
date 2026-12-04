@@ -7,12 +7,14 @@ concurrency: { group: catalog, cancel-in-progress: false }
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - name: Rebuild catalog from the Grand Comics Database
+      - name: Rebuild catalog from the Grand Comics Database (+ Comic Vine covers if the key is set)
+        env:
+          CV_API_KEY: ${{ secrets.CV_API_KEY }}
         run: python3 catalog/builder/update_catalog.py --out .
       - name: Commit the new catalog
         run: |

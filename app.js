@@ -157,7 +157,7 @@ function label(it, withSeries = true) {
 const fmtTag = (it) => isTrade(it) ? `<span class="tag">${esc((it.format || 'TPB').toUpperCase())}</span>` : (it.variant ? '<span class="tag">variant</span>' : '');
 // Cover to show: the user's own photo first, then a catalog image from a host that allows display.
 // GCD (comics.org) blocks other sites from showing its scans, so those URLs are not used here.
-const coverSrc = (it) => S.covers?.[it.id] || (it.cover_url && !/comics\.org/.test(it.cover_url) ? it.cover_url : '');
+const coverSrc = (it) => S.covers?.[it.id] || it.cover_url_cv || (it.cover_url && !/comics\.org/.test(it.cover_url) ? it.cover_url : '');
 const coverImg = (it, cls = 'cv') => coverSrc(it)
   ? `<img class="${cls}" loading="lazy" referrerpolicy="no-referrer" src="${esc(coverSrc(it))}" alt="">`
   : `<div class="ph">${esc(it.number ?? (isTrade(it) ? 'TP' : '?'))}</div>`;
@@ -658,7 +658,7 @@ function renderSettings() {
     <h2>Google Drive backup</h2>
     ${drive.configured() ? `
     <div class="sw"><span>Back up automatically to my Google Drive after every change</span><input type="checkbox" id="auto" ${S.bk.auto ? 'checked' : ''}></div>
-    <div class="muted small">Saved in a private app folder in your own Drive. Only this app can read it. ${S.bk.driveAt ? 'Last Drive backup: ' + new Date(S.bk.driveAt).toLocaleString() + '.' : ''}</div>
+    <div class="muted small">Saved in the folder “Mignola Shelf Backups” in your Google Drive, with a dated copy per day for the last 14 days. The app can only see files it created there, nothing else in your Drive. ${S.bk.driveAt ? 'Last Drive backup: ' + new Date(S.bk.driveAt).toLocaleString() + '.' : ''}</div>
     <div class="btns"><button class="btn" id="dNow">Back up to Drive now</button><button class="btn" id="dRestore">Restore from Drive</button></div>`
     : `<div class="muted small">Not set up in this copy of the app yet.</div>`}
     <h2>Backup file</h2>

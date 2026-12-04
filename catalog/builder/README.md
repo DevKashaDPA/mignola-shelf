@@ -36,3 +36,9 @@ Example GitHub Actions workflow (.github/workflows/catalog.yml):
               git config user.name "catalog-bot"; git config user.email "catalog-bot@users.noreply.github.com"
               git add catalog && git commit -m "Monthly catalog refresh" || echo "no changes"
               git push
+
+## Stock covers (Comic Vine)
+- Set the repository secret CV_API_KEY (Udi's free key from https://comicvine.gamespot.com/api/). Without it the step is skipped.
+- Workflow step needs: `env: {CV_API_KEY: ${{ secrets.CV_API_KEY }}}`
+- Comic Vine allows ~200 requests/hour, so each request waits 19 s (CV_DELAY) and a run makes at most 600 (CV_MAX_REQUESTS), about 3 hours. The first fill needs roughly 620 requests, so it may finish on a second run; progress is kept in cache/comicvine.json (commit it). Give the job timeout-minutes: 240.
+- Items get cover_url_cv (medium image), cover_thumb_cv, comicvine_issue_id, comicvine_url, cover_cv_match (high/low volume match) and cover_cv_is_main_cover (true on variants, which show the main cover).

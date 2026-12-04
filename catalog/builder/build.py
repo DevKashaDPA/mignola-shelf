@@ -279,6 +279,21 @@ for c in items:
         for x in c['collects']:
             by_id[x]['collected_in'].append(c['id'])
 
+cv_path = os.path.join(BASE, 'cache/comicvine.json')
+cv_cache = json.load(open(cv_path)) if os.path.exists(cv_path) else {}
+gcd_sid = {sid_map[k]: k for k in sel}
+for i in items:
+    c = cv_cache.get(gcd_sid[i['series_id']]) or {}
+    n = (i['number'] or '1').lstrip('#').lstrip('0') or '0'
+    hit = (c.get('issues') or {}).get(n)
+    if not hit and len(c.get('issues') or {}) == 1 and not i['number']:
+        hit = list(c['issues'].values())[0]
+    i['cover_url_cv'] = hit and hit.get('cover')
+    i['cover_thumb_cv'] = hit and hit.get('thumb')
+    i['comicvine_issue_id'] = hit and hit.get('id')
+    i['comicvine_url'] = hit and hit.get('url')
+    i['cover_cv_is_main_cover'] = bool(hit and i['variant'])
+    i['cover_cv_match'] = c.get('match') if hit else None
 upc_count = Counter(i['upc'] for i in items if i['upc'])
 for i in items:
     if i['upc'] and upc_count[i['upc']] > 1:
@@ -306,7 +321,7 @@ cat = dict(version=str(datetime.date.today()), generated_from='Grand Comics Data
                   'uncertain lists reasons an entry may be incomplete or wrong.'],
            series=series_out, items=items)
 json.dump(cat, open(os.path.join(OUT, 'catalog.json'), 'w'), ensure_ascii=False, indent=1)
-cols = ['id', 'series_id', 'line', 'format', 'number', 'title', 'arc', 'release_date', 'variant', 'variant_of', 'upc', 'isbn', 'cover_url', 'writers', 'artists', 'cover_artists', 'collects', 'collects_confidence', 'collected_in', 'uncertain', 'source_url']
+cols = ['id', 'series_id', 'line', 'format', 'number', 'title', 'arc', 'release_date', 'variant', 'variant_of', 'upc', 'isbn', 'cover_url', 'cover_url_cv', 'writers', 'artists', 'cover_artists', 'collects', 'collects_confidence', 'collected_in', 'uncertain', 'source_url']
 with open(os.path.join(OUT, 'catalog_items.csv'), 'w', newline='', encoding='utf-8') as f:
     w = csv.writer(f)
     w.writerow(cols)

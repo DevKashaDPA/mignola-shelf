@@ -151,6 +151,10 @@ def main():
                 sel[sid]['last_issue_year'] = max(int(y), sel[sid].get('last_issue_year') or 0)
     json.dump(sel, open(SEL, 'w'), indent=0)
 
+    # 3b. stock covers from Comic Vine (only when CV_API_KEY is set)
+    import comicvine
+    report.update(comicvine.run(sel, CACHE, log=lambda m: print(m, flush=True)))
+
     # 4. build
     subprocess.run([sys.executable, os.path.join(HERE, 'build.py'), out], check=True)
     report['requests'] = calls

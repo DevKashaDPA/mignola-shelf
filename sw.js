@@ -10,7 +10,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET') return;
-  if (url.hostname === 'images.darkhorse.com' || url.hostname.endsWith('comics.org')) {
+  if (url.hostname === 'images.darkhorse.com' || url.hostname.endsWith('comics.org') || url.hostname.endsWith('comicvine.gamespot.com')) {
     e.respondWith(caches.open(COVERS).then(async (c) => (await c.match(e.request)) || fetch(e.request).then((r) => { c.put(e.request, r.clone()); return r; })));
     return;
   }
