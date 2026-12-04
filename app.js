@@ -120,6 +120,7 @@ async function init() {
   S.settings = { ...S.settings, ...(await store.get('settings', {})) };
   S.learned = { codes: {}, bases: {}, ...(await store.get('learned', {})) };
   S.custom = { series: [], items: [], ...(await store.get('custom', {})) };
+  S.covers = await store.getPrefix('cover:');
   S.news = await store.get('news', S.news);
   S.bk = { ...S.bk, ...(await store.get('bk', {})) };
   S.review = { approved: {}, hidden: {}, ...(await store.get('review', {})) };
@@ -154,9 +155,24 @@ function label(it, withSeries = true) {
   return t || it.id;
 }
 const fmtTag = (it) => isTrade(it) ? `<span class="tag">${esc((it.format || 'TPB').toUpperCase())}</span>` : (it.variant ? '<span class="tag">variant</span>' : '');
-const coverImg = (it, cls = 'cv') => it.cover_url
-  ? `<img class="${cls}" loading="lazy" referrerpolicy="no-referrer" src="${esc(it.cover_url)}" alt="" onerror="this.outerHTML='<div class=&quot;ph&quot;>${esc(String(it.number ?? (isTrade(it) ? 'TP' : '?')).replace(/[^\w .-]/g, ''))}</div>'">`
+// Cover to show: the user's own photo first, then a catalog image from a host that allows display.
+// GCD (comics.org) blocks other sites from showing its scans, so those URLs are not used here.
+const coverSrc = (it) => S.covers?.[it.id] || (it.cover_url && !/comics\.org/.test(it.cover_url) ? it.cover_url : '');
+const coverImg = (it, cls = 'cv') => coverSrc(it)
+  ? `<img class="${cls}" loading="lazy" referrerpolicy="no-referrer" src="${esc(coverSrc(it))}" alt="">`
   : `<div class="ph">${esc(it.number ?? (isTrade(it) ? 'TP' : '?'))}</div>`;
+// Shrink a photo to a small cover thumbnail and keep it on the phone
+async function saveCoverPhoto(it, file) {
+  const bmp = await createImageBitmap(file);
+  const w = 300, h = Math.round(300 * 1.5);
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const sc = Math.max(w / bmp.width, h / bmp.height);
+  const dw = bmp.width * sc, dh = bmp.height * sc;
+  c.getContext('2d').drawImage(bmp, (w - dw) / 2, (h - dh) / 2, dw, dh);
+  const url = c.toDataURL('image/jpeg', 0.72);
+  S.covers[it.id] = url;
+  await store.set('cover:' + it.id, url);
+}
 const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
 function bar(a, b) { const p = pct(a, b); return `<div class="bar ${b && a >= b ? 'done' : ''}"><i style="width:${p}%"></i></div>`; }
 
@@ -270,7 +286,7 @@ function renderNew() {
   const items = (S.news.ids || []).map((id) => S.idx.itemsById.get(id)).filter(Boolean);
   view.innerHTML = `<a href="#/" class="muted small">‹ Collection</a><h1>New in the catalog</h1>
     <div class="muted small">${items.length} added in the update of ${S.news.at ? new Date(S.news.at).toLocaleDateString() : '—'}.</div>
-    <div class="list">${items.map((m) => `<div class="it" data-id="${esc(m.id)}">${m.cover_url ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(m.cover_url)}" alt="" onerror="this.remove()">` : ''}<div class="grow">${esc(label(m))} ${fmtTag(m)}<div class="muted small">${esc(m.release_date || '')}${S.owned[m.id] ? ' · owned' : ''}</div></div></div>`).join('')}</div>
+    <div class="list">${items.map((m) => `<div class="it" data-id="${esc(m.id)}">${coverSrc(m) ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(coverSrc(m))}" alt="">` : ''}<div class="grow">${esc(label(m))} ${fmtTag(m)}<div class="muted small">${esc(m.release_date || '')}${S.owned[m.id] ? ' · owned' : ''}</div></div></div>`).join('')}</div>
     <div class="btns"><button class="btn" id="clearNew">Done, hide this list</button></div>`;
   view.querySelectorAll('.list .it').forEach((r) => (r.onclick = () => itemSheet(S.idx.itemsById.get(r.dataset.id))));
   $('#clearNew').onclick = async () => { S.news = { at: null, ids: [] }; await store.set('news', S.news); location.hash = '#/'; };
@@ -333,12 +349,13 @@ function itemSheet(it, extraTop = '') {
   const collects = (it.collects || []).map((id) => S.idx.itemsById.get(id)).filter(Boolean);
   const inTrades = (S.idx.collectedBy.get(it.id) || []).map((id) => S.idx.itemsById.get(id)).filter(Boolean);
   openSheet(`${extraTop}
-    ${it.cover_url ? `<img class="cover" referrerpolicy="no-referrer" src="${esc(it.cover_url)}" alt="" onerror="this.remove()">` : ''}
+    ${coverSrc(it) ? `<img class="cover" referrerpolicy="no-referrer" src="${esc(coverSrc(it))}" alt="">` : ''}
     <h1>${esc(label(it))} ${fmtTag(it)}</h1>
     <div class="muted small">${esc([it.release_date, it.format, it.upc && 'UPC ' + it.upc, it.isbn && 'ISBN ' + it.isbn].filter(Boolean).join(' · '))}</div>
     <div class="btns" style="clear:both;padding-top:8px">
       ${o ? `<button class="btn" id="minus">−</button><span class="btn" style="cursor:default">${o.copies} ${o.copies > 1 ? 'copies' : 'copy'}</span><button class="btn" id="plus">+</button><button class="btn" id="rm">Remove</button>`
           : `<button class="btn primary" id="add">I have this</button>`}
+      <label class="btn">📷 ${S.covers[it.id] ? 'New cover photo' : 'Add my cover photo'}<input type="file" accept="image/*" capture="environment" id="covPh" hidden></label>
       ${it.source_url ? `<a class="btn" href="${esc(it.source_url)}" target="_blank" rel="noopener">${/darkhorse/.test(it.source_url) ? 'Dark Horse page' : 'Details page'}</a>` : ''}
     </div>
     ${collects.length ? `<h2>Collects</h2><div class="list">${collects.map((c) => `<div class="it">${esc(label(c))} ${S.owned[c.id] ? '✓' : ''}</div>`).join('')}</div>` : ''}
@@ -352,6 +369,7 @@ function itemSheet(it, extraTop = '') {
       await save.owned(); await saveCustom(); closeSheet(); rerender();
     });
     $('#close', el).onclick = closeSheet;
+    $('#covPh', el)?.addEventListener('change', async (e) => { const f = e.target.files[0]; if (!f) return; await saveCoverPhoto(it, f); re(); toast('Cover saved'); });
     $('#add', el)?.addEventListener('click', () => { setOwned(it.id, 1, 'manual'); re(); });
     $('#plus', el)?.addEventListener('click', () => { setOwned(it.id, o.copies + 1); re(); });
     $('#minus', el)?.addEventListener('click', () => { setOwned(it.id, o.copies - 1); re(); });
@@ -372,7 +390,7 @@ function pickerSheet({ title, note = '', seriesId = null, issueNo = null, text =
     const res = $('#pres', el), q = $('#pq', el);
     $('#pnew', el).onclick = () => addItemSheet({ seriesId, number: issueNo, ...(onAddNew || {}), onDone: (it) => onPick(it) });
     const show = (arr) => {
-      res.innerHTML = arr.length ? arr.map((it) => `<div class="it" data-id="${esc(it.id)}">${it.cover_url ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(it.cover_url)}" alt="" onerror="this.remove()">` : ''}
+      res.innerHTML = arr.length ? arr.map((it) => `<div class="it" data-id="${esc(it.id)}">${coverSrc(it) ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(coverSrc(it))}" alt="">` : ''}
         <div class="grow">${esc(label(it))} ${fmtTag(it)}<div class="muted small">${esc(it.release_date || '')}${S.owned[it.id] ? ' · owned' : ''}</div></div>
         <button class="btn small primary">This one</button></div>`).join('') : '<div class="empty">No matches. Try other words.</div>';
       res.querySelectorAll('.it').forEach((r) => (r.onclick = () => onPick(S.idx.itemsById.get(r.dataset.id))));
@@ -474,6 +492,10 @@ function learn(r, it) {
 }
 
 function handleItemFound(it, how, r) {
+  if (S.lastPhoto && Date.now() - S.lastPhoto.at < 180000) {
+    const f = S.lastPhoto.file; S.lastPhoto = null;
+    if (!S.covers[it.id]) saveCoverPhoto(it, f).then(rerender).catch(() => {});
+  }
   const o = S.owned[it.id];
   if (o) {
     beep(false);
@@ -527,6 +549,7 @@ function loadTesseract() {
 }
 
 async function onPhoto(file) {
+  S.lastPhoto = { file, at: Date.now() }; // becomes the cover of whichever comic this photo is matched to
   const url = URL.createObjectURL(file);
   openSheet(`<img class="cover" src="${url}" alt=""><h1>Reading the cover…</h1><div class="muted small" id="ocrp">Looking for a barcode first.</div><div style="clear:both"></div>`);
   try {
@@ -566,7 +589,7 @@ function renderScan() {
   $('#batch').onchange = (e) => { S.settings.batch = e.target.checked; save.settings(); };
   if (secure) {
     if (S.live) S.live.stop();
-    S.live = startLive($('#vid'), (code) => { if ($('#sheet').classList.contains('hidden')) onBarcode(code); },
+    S.live = startLive($('#vid'), (code) => { if ($('#sheet').classList.contains('hidden')) { S.lastPhoto = null; onBarcode(code); } },
       (err) => { $('.camWrap').outerHTML = `<div class="card">Camera unavailable: ${esc(err.message || err.name)}. Allow camera access for this site, or use “Photo of cover”.</div>`; });
     let on = false;
     setTimeout(() => { const t = $('#torch'); if (t && S.live?.hasTorch()) { t.classList.remove('hidden'); t.onclick = () => { on = !on; S.live.torch(on); }; } }, 1500);
@@ -595,7 +618,7 @@ function renderMissing() {
     <div class="row"><div class="grow muted small">${total} issues missing in ${groups.length} series</div>
       <button class="btn small" id="share">Share list</button></div>
     ${groups.map((g) => `<h2><a href="#/series/${encodeURIComponent(g.ser.id)}" style="text-decoration:none">${esc(g.ser.title)}</a></h2>
-      <div class="list">${g.s.missing.map((m) => `<div class="it" data-id="${esc(m.id)}">${m.cover_url ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(m.cover_url)}" alt="" onerror="this.remove()">` : ''}<div class="grow">${esc(label(m, false))}<div class="muted small">${esc(m.release_date || '')}</div></div></div>`).join('')}</div>`).join('')
+      <div class="list">${g.s.missing.map((m) => `<div class="it" data-id="${esc(m.id)}">${coverSrc(m) ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(coverSrc(m))}" alt="">` : ''}<div class="grow">${esc(label(m, false))}<div class="muted small">${esc(m.release_date || '')}</div></div></div>`).join('')}</div>`).join('')
       || `<div class="empty">${scope === 'started' ? 'Nothing missing in the series you collect. Scan some comics, or switch to Everything.' : 'Nothing missing.'}</div>`}`;
   view.querySelectorAll('.chip').forEach((c) => (c.onclick = () => { S.settings.scope = c.dataset.s; save.settings(); renderMissing(); }));
   view.querySelectorAll('.list .it').forEach((r) => (r.onclick = () => itemSheet(S.idx.itemsById.get(r.dataset.id))));

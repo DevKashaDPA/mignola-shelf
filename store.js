@@ -31,3 +31,18 @@ export async function persist() {
   try { if (navigator.storage?.persist) return await navigator.storage.persist(); } catch {}
   return false;
 }
+// All entries whose key starts with a prefix, as { key: value }
+export async function getPrefix(prefix) {
+  const d = await db();
+  return new Promise((res, rej) => {
+    const out = {};
+    const range = IDBKeyRange.bound(prefix, prefix + '￿');
+    const q = d.transaction('kv').objectStore('kv').openCursor(range);
+    q.onsuccess = () => { const c = q.result; if (c) { out[String(c.key).slice(prefix.length)] = c.value; c.continue(); } else res(out); };
+    q.onerror = () => rej(q.error);
+  });
+}
+export async function del(key) {
+  const d = await db();
+  return new Promise((res, rej) => { const t = d.transaction('kv', 'readwrite'); t.objectStore('kv').delete(key); t.oncomplete = () => res(); t.onerror = () => rej(t.error); });
+}
