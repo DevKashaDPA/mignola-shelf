@@ -1,5 +1,5 @@
 // Offline support: app shell cached on install, catalog network-first, covers cache-first.
-const SHELL = 'shell-v5';
+const SHELL = 'shell-v6';
 const COVERS = 'covers-v1';
 const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'catalog.js', 'store.js', 'scanner.js', 'drive.js', 'config.js', 'vendor/zbar.mjs', 'manifest.webmanifest', 'icons/icon-192.png', 'vendor/fonts/oswald-latin-500-normal.woff2', 'vendor/fonts/oswald-latin-700-normal.woff2'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES))); self.skipWaiting(); });
