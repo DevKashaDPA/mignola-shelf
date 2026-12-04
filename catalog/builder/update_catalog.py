@@ -24,28 +24,41 @@ CACHE = os.path.join(HERE, 'cache')
 ISS = os.path.join(CACHE, 'issues')
 SEL = os.path.join(CACHE, 'selected.json')
 CFG = os.path.join(HERE, 'config.json')
-UA = {'User-Agent': 'Mozilla/5.0 (Mignolaverse collection catalog; monthly refresh)'}
+UA = {'User-Agent': 'MignolaShelf-catalog/1.1 (personal comic collection catalog; monthly refresh, ~15 requests/min)', 'Accept': 'application/json'}
 DELAY = 3.5
 calls = 0
+consecutive_fail = 0
+MAX_CONSECUTIVE_FAILS = 5  # after this many skipped requests in a row, stop calling GCD for this run
+SKIPPED = []
 
 
 def get(url):
-    global calls
-    for attempt in range(6):
+    """Fetch JSON. Returns None (and records the URL in SKIPPED) if GCD keeps refusing; never aborts the run."""
+    global calls, consecutive_fail
+    if consecutive_fail >= MAX_CONSECUTIVE_FAILS:
+        SKIPPED.append({'url': url, 'reason': 'skipped: GCD unavailable earlier in this run'})
+        return None
+    last = None
+    for attempt in range(3):
         try:
             time.sleep(DELAY)
             calls += 1
-            return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+            d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+            consecutive_fail = 0
+            return d
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
-            wait = 30 * (attempt + 1)
-            print(f'  HTTP {e.code} on {url}, waiting {wait}s', flush=True)
-            time.sleep(wait)
+            last = f'HTTP {e.code}'
         except Exception as e:
-            print(f'  {e} on {url}, retrying', flush=True)
-            time.sleep(10 * (attempt + 1))
-    raise SystemExit(f'giving up on {url}')
+            last = str(e)[:120]
+        wait = 30 * (attempt + 1)
+        print(f'  warning: {last} on {url}, waiting {wait}s', flush=True)
+        time.sleep(wait)
+    consecutive_fail += 1
+    print(f'  warning: skipping {url} after repeated {last}', flush=True)
+    SKIPPED.append({'url': url, 'reason': last})
+    return None
 
 
 def series_entry(sid, s, **extra):
@@ -120,7 +133,7 @@ def main():
             if s:
                 keep = {k: e[k] for k in ('line', 'user_added', 'suggested', 'suggested_reason', 'first_seen') if k in e}
                 sel[sid] = series_entry(sid, s, **keep)
-            sel[sid]['checked'] = str(datetime.date.today())
+                sel[sid]['checked'] = str(datetime.date.today())
 
     # 3. fetch new issue records
     todo = [u for e in sel.values() for u in e['issues']
@@ -141,6 +154,12 @@ def main():
     # 4. build
     subprocess.run([sys.executable, os.path.join(HERE, 'build.py'), out], check=True)
     report['requests'] = calls
+    report['complete'] = not SKIPPED
+    report['skipped_count'] = len(SKIPPED)
+    report['skipped_requests'] = SKIPPED[:100]
+    if SKIPPED:
+        # GitHub Actions shows this as a yellow warning on the run; the run itself still succeeds
+        print(f'::warning::GCD refused or timed out on {len(SKIPPED)} requests; catalog written with what was fetched. See last_update.json.')
     report['date'] = str(datetime.date.today())
     json.dump(report, open(os.path.join(out, 'last_update.json'), 'w'), indent=1)
     print(json.dumps(report, indent=1))

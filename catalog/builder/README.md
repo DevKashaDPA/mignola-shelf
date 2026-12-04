@@ -7,6 +7,7 @@ Monthly refresh, unattended, no API key, Python 3 standard library only:
     python3 update_catalog.py --out DIR  # write output somewhere else
 
 - cache/issues/ holds every GCD issue record already downloaded, cache/selected.json the series list. Commit both after a run so the next run stays incremental.
+- If GCD keeps refusing (HTTP 429, timeouts), each request is retried 3 times and then skipped; after 5 skips in a row the run stops calling GCD, still writes the catalog from the cache, exits 0, prints a GitHub warning and lists skipped URLs in last_update.json ("complete": false). Skipped series are retried next run.
 - A normal run makes about 90-150 requests (about 10 minutes). GCD allows roughly 15 requests a minute, so the script waits 3.5 s between requests and backs off on HTTP 429. Give CI a 60-minute timeout.
 - config.json holds Udi's decisions as GCD series ids:
   - related: always include, line "Related", user_added true (The Foundry, Amazing Screw-On Head)
