@@ -15,6 +15,7 @@ jobs:
       - name: Rebuild catalog from the Grand Comics Database (+ Comic Vine covers if the key is set)
         env:
           CV_API_KEY: ${{ secrets.CV_API_KEY }}
+          CV_MAX_REQUESTS: '450'   # ~2.5 h at 19 s per request, leaves time to commit before the 4 h limit
         run: python3 catalog/builder/update_catalog.py --out .
       - name: Commit the new catalog
         run: |
