@@ -20,4 +20,5 @@ jobs:
           git config user.email "catalog-bot@users.noreply.github.com"
           git add catalog.json catalog_items.csv catalog_series.csv last_update.json catalog/builder/cache
           git commit -m "Monthly catalog refresh $(date -u +%Y-%m-%d)" || echo "No changes"
+          git pull --rebase origin main
           git push
