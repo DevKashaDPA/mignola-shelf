@@ -1,0 +1,207 @@
+{
+ "new_series": [],
+ "new_suggested": [],
+ "new_issues": 0,
+ "requests": 45,
+ "complete": false,
+ "skipped_count": 49,
+ "skipped_requests": [
+  {
+   "url": "https://www.comics.org/api/series/name/ogdru/?format=json",
+   "reason": "HTTP 429"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/miss%20truesdale/?format=json",
+   "reason": "HTTP 429"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/british%20paranormal/?format=json",
+   "reason": "HTTP 429"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/house%20of%20lost%20horizons/?format=json",
+   "reason": "HTTP 429"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/young%20hellboy/?format=json",
+   "reason": "HTTP 429"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/bones%20of%20giants/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/silver%20lantern/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/screw-on/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/foundry/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/sarah%20jewell/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/professor%20bruttenholm/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/liz%20sherman/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/roger%20the%20homunculus/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/johann%20kraus/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/hecate/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/name/varvara/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/211739/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/239299/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/216059/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/218317/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/239111/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/227182/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/229592/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/241643/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/238473/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/212409/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/241093/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/236557/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/238208/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/226686/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/235525/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/239671/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/213344/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/237283/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/236991/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/210697/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/242513/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/223477/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/238205/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/220096/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/229595/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/208518/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/230677/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/239835/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/220336/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/220817/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/230353/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/236325/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  },
+  {
+   "url": "https://www.comics.org/api/series/239756/?format=json",
+   "reason": "skipped: GCD unavailable earlier in this run"
+  }
+ ],
+ "date": "2026-12-04"
+}

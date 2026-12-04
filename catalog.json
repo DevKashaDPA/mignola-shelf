@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03",
+ "version": "2026-12-04",
  "generated_from": "Grand Comics Database API (comics.org), Dark Horse publisher 512",
  "notes": [
   "upc is the full barcode as recorded by GCD, usually 17 digits (12-digit UPC + 5-digit add-on).",
