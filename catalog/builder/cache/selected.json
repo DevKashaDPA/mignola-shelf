@@ -1,0 +1,6602 @@
+{
+"101167": {
+"gcd_series_id": 101167,
+"name": "Free Comic Book Day 2016: General [Serenity / Hellboy / Aliens]",
+"year": 2016,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-Stitched",
+"issues": [
+"https://www.comics.org/api/issue/1566802/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"211739": {
+"gcd_series_id": 211739,
+"name": "Free Comic Book Day 2024: General [Hellboy / Stranger Things]",
+"year": 2024,
+"year_ended": 2024,
+"line": "Hellboy",
+"fmt": "giveaway",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2627342/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"83726": {
+"gcd_series_id": 83726,
+"name": "Ghost / Hellboy Ashcan",
+"year": 1996,
+"line": "Hellboy",
+"fmt": "",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1264587/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1996
+},
+"41924": {
+"gcd_series_id": 41924,
+"name": "Ghost / Hellboy Special",
+"year": 1997,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "squarebound",
+"issues": [
+"https://www.comics.org/api/issue/705674/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1997
+},
+"5605": {
+"gcd_series_id": 5605,
+"name": "Ghost/Hellboy Special",
+"year": 1996,
+"line": "Hellboy",
+"fmt": "Limited Series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/58767/?format=json",
+"https://www.comics.org/api/issue/58873/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1996
+},
+"205200": {
+"gcd_series_id": 205200,
+"name": "Giant Robot Hellboy",
+"year": 2023,
+"year_ended": 2024,
+"line": "Giant Robot Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2574908/?format=json",
+"https://www.comics.org/api/issue/2583527/?format=json",
+"https://www.comics.org/api/issue/2585433/?format=json",
+"https://www.comics.org/api/issue/2650112/?format=json",
+"https://www.comics.org/api/issue/2595170/?format=json",
+"https://www.comics.org/api/issue/2599827/?format=json"
+],
+"desc": [
+"1 [Duncan Fegredo Cover]",
+"1 [Mike Mignola Cover]",
+"2 [Duncan Fegredo Cover]",
+"2 [Geof Darrow Cover]",
+"3 [Duncan Fegredo Cover]",
+"3 [Arthur Adams Cover]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"239299": {
+"gcd_series_id": 239299,
+"name": "Giant Robot Hellboy Returns",
+"year": 2026,
+"year_ended": 2026,
+"line": "Giant Robot Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2854003/?format=json",
+"https://www.comics.org/api/issue/2889245/?format=json",
+"https://www.comics.org/api/issue/2864515/?format=json",
+"https://www.comics.org/api/issue/2889250/?format=json"
+],
+"desc": [
+"1 [Duncan Fegredo - Main Cover]",
+"1 [Ben Stenbeck - Variant Cover]",
+"2 [Duncan Fegredo - Main Cover]",
+"2 [James Harren - Variant Cover]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"32725": {
+"gcd_series_id": 32725,
+"name": "Hellboy",
+"year": 1994,
+"line": "Hellboy",
+"fmt": "collected editions",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/553280/?format=json",
+"https://www.comics.org/api/issue/1104009/?format=json",
+"https://www.comics.org/api/issue/1104016/?format=json",
+"https://www.comics.org/api/issue/1104024/?format=json",
+"https://www.comics.org/api/issue/610810/?format=json",
+"https://www.comics.org/api/issue/1103980/?format=json",
+"https://www.comics.org/api/issue/1103020/?format=json",
+"https://www.comics.org/api/issue/610811/?format=json",
+"https://www.comics.org/api/issue/1102513/?format=json",
+"https://www.comics.org/api/issue/610812/?format=json",
+"https://www.comics.org/api/issue/1102906/?format=json",
+"https://www.comics.org/api/issue/610813/?format=json",
+"https://www.comics.org/api/issue/1103019/?format=json",
+"https://www.comics.org/api/issue/1132700/?format=json",
+"https://www.comics.org/api/issue/610814/?format=json",
+"https://www.comics.org/api/issue/610815/?format=json",
+"https://www.comics.org/api/issue/610816/?format=json",
+"https://www.comics.org/api/issue/733599/?format=json",
+"https://www.comics.org/api/issue/761604/?format=json",
+"https://www.comics.org/api/issue/944882/?format=json",
+"https://www.comics.org/api/issue/944883/?format=json"
+],
+"desc": [
+"[1] - Seed of Destruction [First Printing]",
+"[1] - Seed of Destruction [Second Edition; First Cover]",
+"[1] - Seed of Destruction [Second Edition; Second Cover]",
+"1 - Seed of Destruction [Third Edition]",
+"[2] - Wake the Devil [First Printing; First Cover]",
+"[2] - Wake the Devil [First Edition; Second Cover]",
+"2 - Wake the Devil [2nd Edition]",
+"[3] - The Chained Coffin and Others [First Printing]",
+"3 - The Chained Coffin and Others [unknown later printing]",
+"[4] - The Right Hand of Doom [First Printing]",
+"4 - The Right Hand of Doom [unknown later printing]",
+"[5] - Conqueror Worm [First Printing]",
+"5 - Conqueror Worm [2nd edition 1st printing]",
+"5 - Conqueror Worm [2nd edition 2nd and later printings]",
+"6 - Strange Places",
+"7 - The Troll Witch and Others",
+"8 - Darkness Calls",
+"9 - The Wild Hunt",
+"10 - The Crooked Man and Others",
+"11 - The Bride of Hell and Others",
+"12 - The Storm and the Fury"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"53045": {
+"gcd_series_id": 53045,
+"name": "Hellboy / Beasts of Burden: Sacrifice",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/783617/?format=json",
+"https://www.comics.org/api/issue/1729018/?format=json"
+],
+"desc": [
+"",
+"[unnamed variant]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"82419": {
+"gcd_series_id": 82419,
+"name": "Hellboy 20th Anniversary Sampler",
+"year": 2014,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1268195/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"85017": {
+"gcd_series_id": 85017,
+"name": "Hellboy and the B.P.R.D. [Hellboy and the B.P.R.D.: 1952]",
+"year": 2014,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "mini-series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1287827/?format=json",
+"https://www.comics.org/api/issue/2305742/?format=json",
+"https://www.comics.org/api/issue/1300993/?format=json",
+"https://www.comics.org/api/issue/1319477/?format=json",
+"https://www.comics.org/api/issue/1327592/?format=json",
+"https://www.comics.org/api/issue/1336227/?format=json"
+],
+"desc": [
+"1 [Alex Maleev Cover]",
+"1 [Mignola Sketch]",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "While the covers are titled Hellboy and the B.P.R.D.: 1952, in keeping with the other series to follow this format (1952 through 1957), the indicia of all issues in this series reads only Hellboy and the B.P.R.D.",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"91679": {
+"gcd_series_id": 91679,
+"name": "Hellboy and the B.P.R.D.: 1952",
+"year": 2015,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1448190/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"173043": {
+"gcd_series_id": 173043,
+"name": "Hellboy and the B.P.R.D.: 1952-1954",
+"year": 2021,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2228937/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"216059": {
+"gcd_series_id": 216059,
+"name": "Hellboy and the B.P.R.D.: 1952-1954",
+"year": 2024,
+"year_ended": 2024,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2662650/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"105219": {
+"gcd_series_id": 105219,
+"name": "Hellboy and the B.P.R.D.: 1953",
+"year": 2016,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/1611992/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"97719": {
+"gcd_series_id": 97719,
+"name": "Hellboy and the B.P.R.D.: 1953 - Beyond the Fences",
+"year": 2016,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1540633/?format=json",
+"https://www.comics.org/api/issue/1540921/?format=json",
+"https://www.comics.org/api/issue/2306011/?format=json",
+"https://www.comics.org/api/issue/1548303/?format=json",
+"https://www.comics.org/api/issue/1562771/?format=json"
+],
+"desc": [
+"1 (8)",
+"1 [Cover B Mack]",
+"1 [David Mack]",
+"2",
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"93970": {
+"gcd_series_id": 93970,
+"name": "Hellboy and the B.P.R.D.: 1953 - The Phantom Hand & the Kelpie",
+"year": 2015,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1498789/?format=json"
+],
+"desc": [
+"[nn] [6]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"132420": {
+"gcd_series_id": 132420,
+"name": "Hellboy and the B.P.R.D.: 1953 - The Phantom Hand & the Kelpie, Halloween Comics Fest",
+"year": 2018,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1863321/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"94527": {
+"gcd_series_id": 94527,
+"name": "Hellboy and the B.P.R.D.: 1953 - The Witch Tree & Rawhead and Bloody Bones",
+"year": 2015,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1504164/?format=json"
+],
+"desc": [
+"[nn] (7)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"117958": {
+"gcd_series_id": 117958,
+"name": "Hellboy and the B.P.R.D.: 1953 - The Witch Tree & Rawhead and Bloody Bones, Halloween Comics Fest",
+"year": 2017,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1746258/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"120050": {
+"gcd_series_id": 120050,
+"name": "Hellboy and the B.P.R.D.: 1954",
+"year": 2018,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/1775325/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"112593": {
+"gcd_series_id": 112593,
+"name": "Hellboy and the B.P.R.D.: 1954 - Ghost Moon",
+"year": 2017,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1679890/?format=json",
+"https://www.comics.org/api/issue/1691678/?format=json"
+],
+"desc": [
+"1",
+"2 (15)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"106630": {
+"gcd_series_id": 106630,
+"name": "Hellboy and the B.P.R.D.: 1954 - The Black Sun",
+"year": 2016,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1625033/?format=json",
+"https://www.comics.org/api/issue/1639532/?format=json"
+],
+"desc": [
+"1 (11)",
+"2 (12)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"109586": {
+"gcd_series_id": 109586,
+"name": "Hellboy and the B.P.R.D.: 1954 - The Unreasoning Beast",
+"year": 2016,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1653663/?format=json",
+"https://www.comics.org/api/issue/2306012/?format=json"
+],
+"desc": [
+"[nn] (13) [Mike Huddleston Cover]",
+"1 [Eric Canete]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"125757": {
+"gcd_series_id": 125757,
+"name": "Hellboy and the B.P.R.D.: 1955",
+"year": 2018,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/1814878/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"122383": {
+"gcd_series_id": 122383,
+"name": "Hellboy and the B.P.R.D.: 1955 - Burning Season",
+"year": 2018,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1787777/?format=json"
+],
+"desc": [
+"[nn] (20)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"116732": {
+"gcd_series_id": 116732,
+"name": "Hellboy and the B.P.R.D.: 1955 - Occult Intelligence",
+"year": 2017,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1735018/?format=json",
+"https://www.comics.org/api/issue/1742327/?format=json",
+"https://www.comics.org/api/issue/1749762/?format=json"
+],
+"desc": [
+"1 (17)",
+"2 (18)",
+"3 (19)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"115851": {
+"gcd_series_id": 115851,
+"name": "Hellboy and the B.P.R.D.: 1955 - Secret Nature",
+"year": 2017,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1727154/?format=json"
+],
+"desc": [
+"[nn] (16)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"218317": {
+"gcd_series_id": 218317,
+"name": "Hellboy and the B.P.R.D.: 1955-1957",
+"year": 2024,
+"year_ended": 2024,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2684828/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"239111": {
+"gcd_series_id": 239111,
+"name": "Hellboy and the B.P.R.D.: 1955-1957",
+"year": 2026,
+"year_ended": 2026,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2851350/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"134593": {
+"gcd_series_id": 134593,
+"name": "Hellboy and the B.P.R.D.: 1956",
+"year": 2018,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1876837/?format=json",
+"https://www.comics.org/api/issue/1887517/?format=json",
+"https://www.comics.org/api/issue/1911040/?format=json",
+"https://www.comics.org/api/issue/1929830/?format=json",
+"https://www.comics.org/api/issue/1941777/?format=json"
+],
+"desc": [
+"1 (21)",
+"2 (22)",
+"3 (23)",
+"4 (24)",
+"5 (25)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"150094": {
+"gcd_series_id": 150094,
+"name": "Hellboy and the B.P.R.D.: 1956",
+"year": 2019,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/2013640/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"207174": {
+"gcd_series_id": 207174,
+"name": "Hellboy and the B.P.R.D.: 1957",
+"year": 2023,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2590892/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"187985": {
+"gcd_series_id": 187985,
+"name": "Hellboy and the B.P.R.D.: 1957 - Falling Sky",
+"year": 2022,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2424617/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"176039": {
+"gcd_series_id": 176039,
+"name": "Hellboy and the B.P.R.D.: 1957 - Family Ties",
+"year": 2021,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2262156/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"201710": {
+"gcd_series_id": 201710,
+"name": "Hellboy and the B.P.R.D.: 1957 - Fearful Symmetry",
+"year": 2023,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2551476/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"181195": {
+"gcd_series_id": 181195,
+"name": "Hellboy and the B.P.R.D.: 1957 - Forgotten Lives",
+"year": 2022,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2329955/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"202801": {
+"gcd_series_id": 202801,
+"name": "Hellboy and the B.P.R.D.: 1957 \u2013 From Below",
+"year": 2023,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2560090/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"167162": {
+"gcd_series_id": 167162,
+"name": "Hellboy and the B.P.R.D.: Her Fatal Hour and the Sending",
+"year": 2020,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2171193/?format=json",
+"https://www.comics.org/api/issue/2171281/?format=json"
+],
+"desc": [
+"[Tiernen Trevallion cover]",
+"[Mike Mignola Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"151507": {
+"gcd_series_id": 151507,
+"name": "Hellboy and the B.P.R.D.: Long Night at Goloski Station",
+"year": 2019,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2028566/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"185507": {
+"gcd_series_id": 185507,
+"name": "Hellboy and the B.P.R.D.: Night of the Cyclops",
+"year": 2022,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2405780/?format=json",
+"https://www.comics.org/api/issue/2408601/?format=json"
+],
+"desc": [
+"[Olivier Vatine Cover]",
+"[Mike Mignola Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"186606": {
+"gcd_series_id": 186606,
+"name": "Hellboy and the B.P.R.D.: Old Man Whittier",
+"year": 2022,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2415769/?format=json",
+"https://www.comics.org/api/issue/2419060/?format=json"
+],
+"desc": [
+"[Gabriel Hern\u00e1ndez Walta Cover]",
+"[Mike Mignola Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"227182": {
+"gcd_series_id": 227182,
+"name": "Hellboy and the B.P.R.D.: Professor Harvey Is Gone",
+"year": 2025,
+"year_ended": 2025,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2766884/?format=json",
+"https://www.comics.org/api/issue/2768008/?format=json",
+"https://www.comics.org/api/issue/2768007/?format=json"
+],
+"desc": [
+"",
+"[Nirvana Comics Exclusive - Ben Stenbeck Cover]",
+"[Mike Mignola Cover]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"149713": {
+"gcd_series_id": 149713,
+"name": "Hellboy and the B.P.R.D.: Saturn Returns",
+"year": 2019,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2010729/?format=json",
+"https://www.comics.org/api/issue/2016124/?format=json",
+"https://www.comics.org/api/issue/2027125/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"147800": {
+"gcd_series_id": 147800,
+"name": "Hellboy and the B.P.R.D.: The Beast of Vargu",
+"year": 2019,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1978477/?format=json",
+"https://www.comics.org/api/issue/1978637/?format=json"
+],
+"desc": [
+"[Duncan Fegredo Cover]",
+"[Mike Mignola Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"161486": {
+"gcd_series_id": 161486,
+"name": "Hellboy and the B.P.R.D.: The Beast of Vargu and Others",
+"year": 2020,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/2124193/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"229592": {
+"gcd_series_id": 229592,
+"name": "Hellboy and the B.P.R.D.: The Ghost Ships of Labrador",
+"year": 2025,
+"year_ended": 2026,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2784770/?format=json",
+"https://www.comics.org/api/issue/2804015/?format=json",
+"https://www.comics.org/api/issue/2826804/?format=json"
+],
+"desc": [
+"1",
+"2",
+"2 [Daniele Serra Cover]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"241643": {
+"gcd_series_id": 241643,
+"name": "Hellboy and the B.P.R.D.: The Ghost Ships of Labrador and Other Stories",
+"year": 2026,
+"year_ended": 2026,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2877429/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"238473": {
+"gcd_series_id": 238473,
+"name": "Hellboy and the B.P.R.D.: The Monster of Nivola",
+"year": 2026,
+"year_ended": 2026,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2846311/?format=json",
+"https://www.comics.org/api/issue/2853267/?format=json"
+],
+"desc": [
+"[Daniele Serra Cover]",
+"[Nicolas Nemiri Variant]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"156326": {
+"gcd_series_id": 156326,
+"name": "Hellboy and the B.P.R.D.: The Return of Effie Kolb",
+"year": 2020,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2073027/?format=json",
+"https://www.comics.org/api/issue/2073520/?format=json",
+"https://www.comics.org/api/issue/2159550/?format=json"
+],
+"desc": [
+"1 [Zach Howard Cover]",
+"1 [Mike Mignola Cover]",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"192210": {
+"gcd_series_id": 192210,
+"name": "Hellboy and the B.P.R.D.: The Return of Effie Kolb and Others",
+"year": 2022,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2448400/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"173773": {
+"gcd_series_id": 173773,
+"name": "Hellboy and the B.P.R.D.: The Secret of Chesbro House",
+"year": 2021,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2237584/?format=json",
+"https://www.comics.org/api/issue/2237732/?format=json",
+"https://www.comics.org/api/issue/2254187/?format=json",
+"https://www.comics.org/api/issue/2254235/?format=json"
+],
+"desc": [
+"1 [Shawn McManus Cover]",
+"1 [Ben Stenbeck Cover]",
+"2 [Shawn McManus Cover]",
+"2 [Matt Smith Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"205020": {
+"gcd_series_id": 205020,
+"name": "Hellboy and the B.P.R.D.: The Secret of Chesbro House & Others",
+"year": 2023,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2573574/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"166219": {
+"gcd_series_id": 166219,
+"name": "Hellboy and the B.P.R.D.: The Seven Wives Club",
+"year": 2020,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2162291/?format=json",
+"https://www.comics.org/api/issue/2162505/?format=json",
+"https://www.comics.org/api/issue/2162529/?format=json"
+],
+"desc": [
+"[Adam Hughes Cover]",
+"[Mike Mignola Cover]",
+"[Black and White Cover Adam Hughes]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"187358": {
+"gcd_series_id": 187358,
+"name": "Hellboy and the B.P.R.D.: Time Is a River",
+"year": 2022,
+"line": "Hellboy and the B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2419581/?format=json",
+"https://www.comics.org/api/issue/2420692/?format=json"
+],
+"desc": [
+"",
+"[Mike Mignola Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"21864": {
+"gcd_series_id": 21864,
+"name": "Hellboy Animated: Phantom Limbs",
+"year": 2006,
+"line": "Hellboy Animated",
+"fmt": "Supplement",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/337945/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2006
+},
+"25309": {
+"gcd_series_id": 25309,
+"name": "Hellboy Animated: The Black Wedding",
+"year": 2007,
+"line": "Hellboy Animated",
+"fmt": "graphic novel",
+"binding": "perfect bound",
+"issues": [
+"https://www.comics.org/api/issue/361053/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"25310": {
+"gcd_series_id": 25310,
+"name": "Hellboy Animated: The Judgment Bell",
+"year": 2007,
+"line": "Hellboy Animated",
+"fmt": "graphic novel",
+"binding": "perfect bound",
+"issues": [
+"https://www.comics.org/api/issue/361054/?format=json"
+],
+"desc": [
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"42920": {
+"gcd_series_id": 42920,
+"name": "Hellboy Animated: The Menagerie",
+"year": 2007,
+"line": "Hellboy Animated",
+"fmt": "graphic novel",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/714994/?format=json"
+],
+"desc": [
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"31545": {
+"gcd_series_id": 31545,
+"name": "Hellboy Animated: The Yearning",
+"year": 2007,
+"line": "Hellboy Animated",
+"fmt": "one-shot",
+"binding": "",
+"issues": [
+"https://www.comics.org/api/issue/537279/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"212409": {
+"gcd_series_id": 212409,
+"name": "Hellboy Artists Collection: Richard Corben",
+"year": 2024,
+"year_ended": 2024,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2632572/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"5862": {
+"gcd_series_id": 5862,
+"name": "Hellboy Christmas Special",
+"year": 1997,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/61146/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1997
+},
+"70311": {
+"gcd_series_id": 70311,
+"name": "Hellboy in Hell",
+"year": 2012,
+"line": "Hellboy",
+"fmt": "was ongoing series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1037679/?format=json",
+"https://www.comics.org/api/issue/1157530/?format=json",
+"https://www.comics.org/api/issue/1071289/?format=json",
+"https://www.comics.org/api/issue/1042174/?format=json",
+"https://www.comics.org/api/issue/1071175/?format=json",
+"https://www.comics.org/api/issue/1070877/?format=json",
+"https://www.comics.org/api/issue/1092227/?format=json",
+"https://www.comics.org/api/issue/1165598/?format=json",
+"https://www.comics.org/api/issue/1463570/?format=json",
+"https://www.comics.org/api/issue/1206028/?format=json",
+"https://www.comics.org/api/issue/1450824/?format=json",
+"https://www.comics.org/api/issue/1461198/?format=json",
+"https://www.comics.org/api/issue/1565567/?format=json",
+"https://www.comics.org/api/issue/1577126/?format=json"
+],
+"desc": [
+"1",
+"1 [Year of Monsters Variant Cover by Mike Mignola]",
+"1 [Second Printing]",
+"2",
+"2 [2nd Printing]",
+"3",
+"4",
+"5",
+"5 [ComicsPRO Meeting Edition]",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"82663": {
+"gcd_series_id": 82663,
+"name": "Hellboy in Hell",
+"year": 2014,
+"line": "Hellboy",
+"fmt": "Graphic Novel",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1252480/?format=json",
+"https://www.comics.org/api/issue/1638051/?format=json"
+],
+"desc": [
+"1 - The Descent",
+"2 - The Death Card"
+],
+"notes": "Collects \"Hellboy in Hell\" ongoing series.",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"117379": {
+"gcd_series_id": 117379,
+"name": "Hellboy in Hell Library Edition",
+"year": 2017,
+"line": "Hellboy",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1742326/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"241093": {
+"gcd_series_id": 241093,
+"name": "Hellboy in Hell: Nothing but Blood",
+"year": 2026,
+"year_ended": 2026,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2871676/?format=json",
+"https://www.comics.org/api/issue/2872958/?format=json",
+"https://www.comics.org/api/issue/2889076/?format=json",
+"https://www.comics.org/api/issue/2886433/?format=json",
+"https://www.comics.org/api/issue/2889333/?format=json"
+],
+"desc": [
+"1",
+"1 [Mike Mignola Cover]",
+"1 [Mike Mignola - Convention Exclusive Cover]",
+"2 [Cyrille Pom\u00e9s - Main Cover]",
+"2 [Marc Riou - Variant Cover]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"191080": {
+"gcd_series_id": 191080,
+"name": "Hellboy in Love",
+"year": 2022,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2443285/?format=json",
+"https://www.comics.org/api/issue/2461971/?format=json",
+"https://www.comics.org/api/issue/2497103/?format=json",
+"https://www.comics.org/api/issue/2512494/?format=json",
+"https://www.comics.org/api/issue/2555469/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"206580": {
+"gcd_series_id": 206580,
+"name": "Hellboy in Love",
+"year": 2023,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2587752/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"236557": {
+"gcd_series_id": 236557,
+"name": "Hellboy in Love: Black Eyes",
+"year": 2026,
+"year_ended": 2026,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2831368/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"238208": {
+"gcd_series_id": 238208,
+"name": "Hellboy in Love: Obsidian",
+"year": 2026,
+"year_ended": 2026,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2844665/?format=json",
+"https://www.comics.org/api/issue/2856026/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"226686": {
+"gcd_series_id": 226686,
+"name": "Hellboy in Love: The Art of Fire",
+"year": 2025,
+"year_ended": 2025,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2762586/?format=json",
+"https://www.comics.org/api/issue/2770120/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"48350": {
+"gcd_series_id": 48350,
+"name": "Hellboy in Mexico",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/754603/?format=json",
+"https://www.comics.org/api/issue/1103670/?format=json"
+],
+"desc": [
+"[nn] [Richard Corben variant cover]",
+"[nn] [Mike Mignola variant cover]"
+],
+"notes": "The overall Hellboy numbering continues in this series from the one-shot Hellboy: The Bride of Hell (Dark Horse, 2009 series). Next is the three-issue series Hellboy: The Storm (Dark Horse, 2010 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"99717": {
+"gcd_series_id": 99717,
+"name": "Hellboy in Mexico",
+"year": 2016,
+"line": "Hellboy",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1555576/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"42921": {
+"gcd_series_id": 42921,
+"name": "Hellboy Junior",
+"year": 2004,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/714997/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2004
+},
+"39968": {
+"gcd_series_id": 39968,
+"name": "Hellboy Library Edition",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "Collected Series",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/545760/?format=json",
+"https://www.comics.org/api/issue/682194/?format=json",
+"https://www.comics.org/api/issue/682195/?format=json",
+"https://www.comics.org/api/issue/944887/?format=json",
+"https://www.comics.org/api/issue/944888/?format=json",
+"https://www.comics.org/api/issue/1070785/?format=json"
+],
+"desc": [
+"1 - Seed of Destruction and Wake the Devil",
+"2 - The Chained Coffin and The Right Hand of Doom",
+"3 - Conqueror Worm and Strange Places",
+"4 - The Crooked Man and The Troll Witch",
+"5 - Darkness Calls and The Wild Hunt",
+"6 - The Storm and The Fury and The Bride of Hell"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"124253": {
+"gcd_series_id": 124253,
+"name": "Hellboy Omnibus",
+"year": 2018,
+"line": "Hellboy",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1807115/?format=json",
+"https://www.comics.org/api/issue/1818873/?format=json",
+"https://www.comics.org/api/issue/1825172/?format=json",
+"https://www.comics.org/api/issue/1843265/?format=json"
+],
+"desc": [
+"1 - Seed of Destruction",
+"2 - Strange Places",
+"3 - The Wild Hunt",
+"4 - Hellboy in Hell"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"19049": {
+"gcd_series_id": 19049,
+"name": "Hellboy Premiere Edition",
+"year": 2004,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/304573/?format=json",
+"https://www.comics.org/api/issue/1188259/?format=json",
+"https://www.comics.org/api/issue/2550871/?format=json"
+],
+"desc": [
+"[nn]",
+"[nn] [Wizard World Los Angeles]",
+"[nn] [Guy Davis Variant]"
+],
+"notes": "Contains Hellboy: The Penanggalan by Mike Mignola and B.P.R.D. Born Again by John Arcudi with art by Guy Davis. Available through an offer in Wizard #148.",
+"checked": "2026-12-03",
+"last_issue_year": 2004
+},
+"179719": {
+"gcd_series_id": 179719,
+"name": "Hellboy Universe Essentials: B.P.R.D.",
+"year": 2021,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2290349/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"173842": {
+"gcd_series_id": 173842,
+"name": "Hellboy Universe Essentials: Hellboy",
+"year": 2021,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/2237705/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"182522": {
+"gcd_series_id": 182522,
+"name": "Hellboy Universe Essentials: Lobster Johnson",
+"year": 2022,
+"line": "Lobster Johnson",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2372300/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"187986": {
+"gcd_series_id": 187986,
+"name": "Hellboy Universe Essentials: Witchfinder",
+"year": 2022,
+"line": "Witchfinder",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2424618/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"172879": {
+"gcd_series_id": 172879,
+"name": "Hellboy Universe: The Secret Histories",
+"year": 2021,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2227602/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"235525": {
+"gcd_series_id": 235525,
+"name": "Hellboy Universe: The Secret Histories",
+"year": 2026,
+"year_ended": null,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2824556/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"146036": {
+"gcd_series_id": 146036,
+"name": "Hellboy vs. Lobster Johnson in: The Ring of Death",
+"year": 2019,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1969814/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"96251": {
+"gcd_series_id": 96251,
+"name": "Hellboy Winter Special",
+"year": 2016,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1528554/?format=json",
+"https://www.comics.org/api/issue/1528719/?format=json",
+"https://www.comics.org/api/issue/1893129/?format=json",
+"https://www.comics.org/api/issue/1893127/?format=json"
+],
+"desc": [
+"1 [Tim Sale Cover]",
+"1 [Mike Mignola Cover]",
+"1 [Comic Block Exclusive - Ben Stenbeck]",
+"1 [Fried Pie Exclusive - Michael Avon Oeming]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"111718": {
+"gcd_series_id": 111718,
+"name": "Hellboy Winter Special 2017",
+"year": 2017,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1670167/?format=json",
+"https://www.comics.org/api/issue/1893126/?format=json"
+],
+"desc": [
+"[Sebasti\u00e1n Fiumara Cover]",
+"[Fried Pie Exclusive - Geof Darrow]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"135570": {
+"gcd_series_id": 135570,
+"name": "Hellboy Winter Special 2018",
+"year": 2018,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1881006/?format=json",
+"https://www.comics.org/api/issue/1882676/?format=json",
+"https://www.comics.org/api/issue/1882724/?format=json"
+],
+"desc": [
+"[Mike Mignola Cover]",
+"[Fabio Moon Cover]",
+"[Gabriel B\u00e1 Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"154703": {
+"gcd_series_id": 154703,
+"name": "Hellboy Winter Special 2019",
+"year": 2020,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2055383/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"206581": {
+"gcd_series_id": 206581,
+"name": "Hellboy Winter Special: The Yule Cat",
+"year": 2023,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2587753/?format=json",
+"https://www.comics.org/api/issue/2599831/?format=json"
+],
+"desc": [
+"[Cover A Matt Smith]",
+"[Mike Mignola Cover B]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"16440": {
+"gcd_series_id": 16440,
+"name": "Hellboy, Jr",
+"year": 1999,
+"line": "Hellboy",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/272800/?format=json",
+"https://www.comics.org/api/issue/272801/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "2 issue miniseries. Title on cover \"Hellboy Junior\". Series is telling adventures of Hellboy as a \"boy\".",
+"checked": "2026-12-03",
+"last_issue_year": 1999
+},
+"41926": {
+"gcd_series_id": 41926,
+"name": "Hellboy, Jr., Halloween Special",
+"year": 1997,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/705668/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1997
+},
+"5610": {
+"gcd_series_id": 5610,
+"name": "Hellboy, the Corpse and the Iron Shoes",
+"year": 1996,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/59669/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1996
+},
+"148573": {
+"gcd_series_id": 148573,
+"name": "Hellboy: 25 Years of Covers",
+"year": 2019,
+"line": "Hellboy",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1987311/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"5861": {
+"gcd_series_id": 5861,
+"name": "Hellboy: Almost Colossus",
+"year": 1997,
+"line": "Hellboy",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/60438/?format=json",
+"https://www.comics.org/api/issue/60562/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "Two-issue miniseries with Corpus Monstrum backup.\r\n\r\nThe overall Hellboy numbering continues in this series from the five-issue series Wake the Devil (Dark Horse, 1996 series). Next is the one-shot Hellboy Christmas Special (Dark Horse, 1997 series).",
+"checked": "2026-12-03",
+"last_issue_year": 1997
+},
+"58559": {
+"gcd_series_id": 58559,
+"name": "Hellboy: Being Human",
+"year": 2011,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/833701/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "The overall Hellboy numbering continues in this series from the two-issue series Hellboy: The Sleeping and the Dead (Dark Horse, 2010 series). Next is the three-issue series Hellboy: The Fury (Dark Horse, 2011 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"6206": {
+"gcd_series_id": 6206,
+"name": "Hellboy: Box Full of Evil",
+"year": 1999,
+"line": "Hellboy",
+"fmt": "2-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/62889/?format=json",
+"https://www.comics.org/api/issue/62941/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "Two-issue miniseries with Lobster Johnson and Abe Sapien backups (in #1 and #2, respectively).\r\n\r\nThe overall Hellboy numbering continues in this series from the one-shot Hellboy Christmas Special (Dark Horse, 1997 series). Next is the four-issue series Hellboy: Conqueror Worm (Dark Horse, 2001 series).",
+"checked": "2026-12-03",
+"last_issue_year": 1999
+},
+"57317": {
+"gcd_series_id": 57317,
+"name": "Hellboy: Buster Oakley Gets His Wish",
+"year": 2011,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/818088/?format=json",
+"https://www.comics.org/api/issue/1103669/?format=json"
+],
+"desc": [
+"[nn] [Kevin Nowlan variant cover]",
+"[nn] [Mike Mignola variant cover]"
+],
+"notes": "The overall Hellboy numbering continues in this series from the one-shot Hellboy: Buster Oakley Gets His Wish (Dark Horse, 2011 series). Next is the three-issue series Hellboy: The Fury (Dark Horse, 2011 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"10053": {
+"gcd_series_id": 10053,
+"name": "Hellboy: Conqueror Worm",
+"year": 2001,
+"line": "Hellboy",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/93006/?format=json",
+"https://www.comics.org/api/issue/93007/?format=json",
+"https://www.comics.org/api/issue/93008/?format=json",
+"https://www.comics.org/api/issue/93009/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "Leads into the events of BPRD: Hollow Earth (Dark Horse, 2002 series).\r\n\r\nThe overall Hellboy numbering continues in this series from the two-issue series Hellboy: Box Full of Evil (Dark Horse, 1999 series). Next is the two-issue series Hellboy: The Third Wish (Dark Horse, 2002 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2001
+},
+"25330": {
+"gcd_series_id": 25330,
+"name": "Hellboy: Darkness Calls",
+"year": 2007,
+"line": "Hellboy",
+"fmt": "6-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/361279/?format=json",
+"https://www.comics.org/api/issue/361280/?format=json",
+"https://www.comics.org/api/issue/361281/?format=json",
+"https://www.comics.org/api/issue/361282/?format=json",
+"https://www.comics.org/api/issue/361283/?format=json",
+"https://www.comics.org/api/issue/361284/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"notes": "The overall Hellboy numbering continues in this series from the two-issue series Hellboy: Makoma, or, a Tale Told by a Mummy in the New York City Explorers\u2019 Club on August 16, 1993 (Dark Horse, 2006 series). Next is the three-issue series Hellboy: The Crooked Man (Dark Horse, 2008 series) \u2014 after the anthology one-shots Hellboy: Free Comic Book Day and Hellboy: The Mole and Other Stories, which share the same interior content and do not carry uberseries numbering.",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"52825": {
+"gcd_series_id": 52825,
+"name": "Hellboy: Double Feature of Evil",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/789448/?format=json",
+"https://www.comics.org/api/issue/1103774/?format=json"
+],
+"desc": [
+"[nn] [Richard Corben variant cover]",
+"[nn] [Mike Mignola variant cover]"
+],
+"notes": "The overall Hellboy numbering continues in this series from the three-issue series Hellboy: The Storm (Dark Horse, 2010 series). Next is the two-issue series Hellboy: The Sleeping and the Dead (Dark Horse, 2010 series).\r\n\r\nRichard Corben was nominated for a 2011 \"Best Penciler/Inker\" Eisner Award for his work on this series.\r\nMike Mignola was nominated for a 2011 \"Best Cover Artist\" Eisner Award in part for his work on this series.\r\nDave Stewart was nominated for a 2011 \"Best Coloring\" Eisner Award in part for his work on this series.",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"30662": {
+"gcd_series_id": 30662,
+"name": "Hellboy: Free Comic Book Day",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/527036/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"62154": {
+"gcd_series_id": 62154,
+"name": "Hellboy: House of the Living Dead",
+"year": 2011,
+"line": "Hellboy",
+"fmt": "graphic novel",
+"binding": "smythe-sewn; hardcover",
+"issues": [
+"https://www.comics.org/api/issue/898523/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"32414": {
+"gcd_series_id": 32414,
+"name": "Hellboy: In the Chapel of Moloch",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/546347/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "First Hellboy comic drawn by creator Mike Mignola since 2005.\r\n\r\nThe overall Hellboy numbering continues in this series from the three-issue series Hellboy: The Crooked Man (Dark Horse, 2008 series). Next is the six-issue series Hellboy: The Wild Hunt (Dark Horse, 2008 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"113574": {
+"gcd_series_id": 113574,
+"name": "Hellboy: Into the Silent Sea",
+"year": 2017,
+"line": "Hellboy",
+"fmt": "graphic novel",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1692606/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"119445": {
+"gcd_series_id": 119445,
+"name": "Hellboy: Krampusnacht",
+"year": 2017,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1769904/?format=json",
+"https://www.comics.org/api/issue/1770052/?format=json",
+"https://www.comics.org/api/issue/1770065/?format=json"
+],
+"desc": [
+"",
+"[Mike Mignola Cover]",
+"[Adam Hughes Pencil and Ink Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"17584": {
+"gcd_series_id": 17584,
+"name": "Hellboy: Makoma, or, a Tale Told by a Mummy in the New York City Explorers\u2019 Club on August 16, 1993",
+"year": 2006,
+"line": "Hellboy",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/289497/?format=json",
+"https://www.comics.org/api/issue/289498/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "The overall Hellboy numbering continues in this series from the two-issue series Hellboy: The Island (Dark Horse, 2005 series). Next is the six-issue series Hellboy: Darkness Calls (Dark Horse, 2007 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2006
+},
+"65578": {
+"gcd_series_id": 65578,
+"name": "Hellboy: Masks and Monsters",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "",
+"binding": "Softcover",
+"issues": [
+"https://www.comics.org/api/issue/945064/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"51929": {
+"gcd_series_id": 51929,
+"name": "Hellboy: One for One",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/772139/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"5109": {
+"gcd_series_id": 5109,
+"name": "Hellboy: Seed of Destruction",
+"year": 1994,
+"line": "Hellboy",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/54669/?format=json",
+"https://www.comics.org/api/issue/54835/?format=json",
+"https://www.comics.org/api/issue/54995/?format=json",
+"https://www.comics.org/api/issue/55149/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "First Hellboy miniseries. Preceded by a story in San Diego Comic-Con Comics (Dark Horse, 1992 series) #2. Collected along with that story and other material in the trade paperback Hellboy: Seed of Destruction (Dark Horse, 1994 series) #[nn]; see that series' Publication Notes or Reprint Notes of this series' issues for further collections.\r\n\r\nThe first issue of this four-issue series is the first Hellboy comic book. Future Hellboy one-shots and limited series continue its numbering next to the Hellboy logo on their title pages, although all are discrete series according to the titles and issue numbers in their indicia. The next Hellboy comic book and fifth overall Hellboy issue is Hellboy: The Wolves of St. August (Dark Horse, 1995 series) #[nn].",
+"checked": "2026-12-03",
+"last_issue_year": 1994
+},
+"41668": {
+"gcd_series_id": 41668,
+"name": "Hellboy: Seed of Destruction",
+"year": 1995,
+"line": "Hellboy",
+"fmt": "Collected Series",
+"binding": "Squarebound; Hardcover with silver-foil embossed spine and slipcase",
+"issues": [
+"https://www.comics.org/api/issue/703954/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "Per Dark Horse and ISBN DB websites. // This slipcased hardcover, limited to 1,000 signed and numbered copies, reprints the first edition of the Hellboy: Seed of Destruction (Dark Horse, 1994 series) trade paperback with 16 extra pages and a signature plate.",
+"checked": "2026-12-03",
+"last_issue_year": 1995
+},
+"41671": {
+"gcd_series_id": 41671,
+"name": "Hellboy: Seed of Destruction",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "",
+"binding": "Squarebound; Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/704116/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"239671": {
+"gcd_series_id": 239671,
+"name": "Hellboy: Seed of Destruction #1 (Facsimile Reprint)",
+"year": 2026,
+"year_ended": 2026,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2858702/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"142303": {
+"gcd_series_id": 142303,
+"name": "Hellboy: Seed of Destruction #1 25th Anniversary",
+"year": 2019,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1936201/?format=json",
+"https://www.comics.org/api/issue/2198720/?format=json"
+],
+"desc": [
+"",
+"[ComicsPRO - Mike Mignola Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"177558": {
+"gcd_series_id": 177558,
+"name": "Hellboy: The Bones of Giants",
+"year": 2021,
+"line": "Hellboy",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2273593/?format=json",
+"https://www.comics.org/api/issue/2282775/?format=json",
+"https://www.comics.org/api/issue/2295931/?format=json",
+"https://www.comics.org/api/issue/2352131/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"189076": {
+"gcd_series_id": 189076,
+"name": "Hellboy: The Bones of Giants",
+"year": 2022,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2429646/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"41571": {
+"gcd_series_id": 41571,
+"name": "Hellboy: The Bride of Hell",
+"year": 2009,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/702814/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "The overall Hellboy numbering continues in this one-shot from the six-issue series Hellboy: The Wild Hunt (Dark Horse, 2008 series). Next is the one-shot Hellboy in Mexico (Dark Horse, 2010 series).\r\n\r\nThis issue was marketed with eight other one-shots under the One-Shot Wonders banner.",
+"checked": "2026-12-03",
+"last_issue_year": 2009
+},
+"125913": {
+"gcd_series_id": 125913,
+"name": "Hellboy: The Complete Short Stories",
+"year": 2018,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/1816404/?format=json",
+"https://www.comics.org/api/issue/1836302/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"29363": {
+"gcd_series_id": 29363,
+"name": "Hellboy: The Corpse",
+"year": 2004,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/413683/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2004
+},
+"31640": {
+"gcd_series_id": 31640,
+"name": "Hellboy: The Crooked Man",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "3-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/537801/?format=json",
+"https://www.comics.org/api/issue/537802/?format=json",
+"https://www.comics.org/api/issue/537803/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "The overall Hellboy numbering continues in this series from the two-issue series Hellboy: Makoma, or, a Tale Told by a Mummy in the New York City Explorers\u2019 Club on August 16, 1993 (Dark Horse, 2006 series). Next is the six-issue series Hellboy: The Wild Hunt (Dark Horse, 2008 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"213344": {
+"gcd_series_id": 213344,
+"name": "Hellboy: The Crooked Man & The Return of Effie Kolb",
+"year": 2024,
+"year_ended": 2024,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2641198/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"59058": {
+"gcd_series_id": 59058,
+"name": "Hellboy: The Fury",
+"year": 2011,
+"line": "Hellboy",
+"fmt": "3-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/845933/?format=json",
+"https://www.comics.org/api/issue/862728/?format=json",
+"https://www.comics.org/api/issue/857222/?format=json",
+"https://www.comics.org/api/issue/867981/?format=json",
+"https://www.comics.org/api/issue/1127568/?format=json"
+],
+"desc": [
+"1 [55] [Mignola cover]",
+"1 [55] [Francavilla cover]",
+"2 [56]",
+"3 [57]",
+"3 [57] [Virgin Art Variant by Mike Mignola]"
+],
+"notes": "The overall Hellboy numbering continues in this series from the one-shot Hellboy: Being Human (Dark Horse, 2011 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"30726": {
+"gcd_series_id": 30726,
+"name": "Hellboy: The Golden Army",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/527188/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"32388": {
+"gcd_series_id": 32388,
+"name": "Hellboy: The Island",
+"year": 2005,
+"line": "Hellboy",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/546022/?format=json",
+"https://www.comics.org/api/issue/546023/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "The overall Hellboy numbering continues in this series from the two-issue series Hellboy: The Third Wish (Dark Horse, 2002 series). Next is the two-issue series Hellboy: Makoma, or, a Tale Told by a Mummy in the New York City Explorers\u2019 Club on August 16, 1993 (Dark Horse, 2006 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2005
+},
+"77240": {
+"gcd_series_id": 77240,
+"name": "Hellboy: The Midnight Circus",
+"year": 2013,
+"line": "Hellboy",
+"fmt": "Original Graphic Novel",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1151852/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"38255": {
+"gcd_series_id": 38255,
+"name": "Hellboy: The Mole and Other Stories",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/649428/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"177350": {
+"gcd_series_id": 177350,
+"name": "Hellboy: The Silver Lantern Club",
+"year": 2021,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2271593/?format=json",
+"https://www.comics.org/api/issue/2279156/?format=json",
+"https://www.comics.org/api/issue/2290354/?format=json",
+"https://www.comics.org/api/issue/2303793/?format=json",
+"https://www.comics.org/api/issue/2383991/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"189077": {
+"gcd_series_id": 189077,
+"name": "Hellboy: The Silver Lantern Club",
+"year": 2022,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2429647/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"54367": {
+"gcd_series_id": 54367,
+"name": "Hellboy: The Sleeping and the Dead",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "2-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/795304/?format=json",
+"https://www.comics.org/api/issue/1103656/?format=json",
+"https://www.comics.org/api/issue/802861/?format=json"
+],
+"desc": [
+"1 [Scott Hampton variant cover]",
+"1 [Mike Mignola variant cover]",
+"2"
+],
+"notes": "The overall Hellboy numbering continues in this series from the one-shot Hellboy: Double Feature of Evil (Dark Horse, 2010 series). Next is the one-shot Hellboy: Buster Oakley Gets His Wish (Dark Horse, 2011 series).\r\n\r\nMike Mignola was nominated for a 2011 \"Best Cover Artist\" Eisner Award in part for his work on this series. \r\nDave Stewart was nominated for a 2011 \"Best Coloring\" Eisner Award in part for his work on this series.",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"49479": {
+"gcd_series_id": 49479,
+"name": "Hellboy: The Storm",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/767756/?format=json",
+"https://www.comics.org/api/issue/1127569/?format=json",
+"https://www.comics.org/api/issue/771456/?format=json",
+"https://www.comics.org/api/issue/773215/?format=json"
+],
+"desc": [
+"1",
+"1 [Black & White Variant Cover by Mike Mignola]",
+"2",
+"3"
+],
+"notes": "The overall Hellboy numbering continues in this series from the one-shot Hellboy in Mexico (Dark Horse, 2010 series). Next is the one-shot Hellboy: Double Feature of Evil (Dark Horse, 2010 series).\r\n\r\nNominated for a \"Best Cover Artist\" Eisner Award.\r\nNominated for a \"Best Coloring\" Eisner Award.\r\n\r\n3-Issue Limited Series",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"29362": {
+"gcd_series_id": 29362,
+"name": "Hellboy: The Third Wish",
+"year": 2002,
+"line": "Hellboy",
+"fmt": "2-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/413681/?format=json",
+"https://www.comics.org/api/issue/413682/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "The overall Hellboy numbering continues in this series from the four-issue series Hellboy: Conqueror Worm (Dark Horse, 2001 series).\r\nNext is the two-issue series Hellboy: The Island (Dark Horse, 2005 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2002
+},
+"39136": {
+"gcd_series_id": 39136,
+"name": "Hellboy: The Wild Hunt",
+"year": 2008,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/673241/?format=json",
+"https://www.comics.org/api/issue/673242/?format=json",
+"https://www.comics.org/api/issue/673243/?format=json",
+"https://www.comics.org/api/issue/673244/?format=json",
+"https://www.comics.org/api/issue/673245/?format=json",
+"https://www.comics.org/api/issue/673246/?format=json",
+"https://www.comics.org/api/issue/673247/?format=json",
+"https://www.comics.org/api/issue/673248/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8"
+],
+"notes": "The overall Hellboy numbering continues in this series from the one-shot Hellboy: In the Chapel of Moloch (Dark Horse, 2008 series). Next is the one-shot Hellboy: The Bride of Hell (Dark Horse, 2009 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2009
+},
+"130345": {
+"gcd_series_id": 130345,
+"name": "Hellboy: The Wild Hunt",
+"year": 2010,
+"line": "Hellboy",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1851392/?format=json",
+"https://www.comics.org/api/issue/1851693/?format=json"
+],
+"desc": [
+"",
+"[Second Edition]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"5362": {
+"gcd_series_id": 5362,
+"name": "Hellboy: The Wolves of St. August",
+"year": 1995,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "squarebound",
+"issues": [
+"https://www.comics.org/api/issue/56307/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1995
+},
+"30498": {
+"gcd_series_id": 30498,
+"name": "Hellboy: They That Go Down to the Sea in Ships",
+"year": 2007,
+"line": "Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/521476/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"5611": {
+"gcd_series_id": 5611,
+"name": "Hellboy: Wake the Devil",
+"year": 1996,
+"line": "Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/58168/?format=json",
+"https://www.comics.org/api/issue/58996/?format=json",
+"https://www.comics.org/api/issue/59118/?format=json",
+"https://www.comics.org/api/issue/2889537/?format=json",
+"https://www.comics.org/api/issue/59238/?format=json",
+"https://www.comics.org/api/issue/59341/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"3 [B&W edition]",
+"4",
+"5"
+],
+"notes": "The overall Hellboy numbering continues on the title pages of this five-issue series from the one-shot Hellboy: The Corpse and the Iron Shoes (Dark Horse, 1996 series). Next is the two-issue series Hellboy: Almost Colossus (Dark Horse, 1997 series).\r\n\r\n\"A Tale of Weird Menace\" on each cover below subtitle \"Wake the Devil\".",
+"checked": "2026-12-03",
+"last_issue_year": 1996
+},
+"12185": {
+"gcd_series_id": 12185,
+"name": "Hellboy: Weird Tales",
+"year": 2003,
+"line": "Hellboy",
+"fmt": "8-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/216865/?format=json",
+"https://www.comics.org/api/issue/216866/?format=json",
+"https://www.comics.org/api/issue/216867/?format=json",
+"https://www.comics.org/api/issue/216868/?format=json",
+"https://www.comics.org/api/issue/216869/?format=json",
+"https://www.comics.org/api/issue/216870/?format=json",
+"https://www.comics.org/api/issue/216871/?format=json",
+"https://www.comics.org/api/issue/216872/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8"
+],
+"notes": "Anthology.\r\n\r\nSome stories have mature content (no warning on cover).\r\n\r\nHellboy logo designed by Kevin Nowlan; Weird Tales logo licensed from Weird Tales magazine.",
+"checked": "2026-12-03",
+"last_issue_year": 2004
+},
+"32686": {
+"gcd_series_id": 32686,
+"name": "Hellboy: Weird Tales",
+"year": 2003,
+"line": "Hellboy",
+"fmt": "collected editions",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/552865/?format=json",
+"https://www.comics.org/api/issue/552866/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2004
+},
+"175716": {
+"gcd_series_id": 175716,
+"name": "Hellboy: Weird Tales",
+"year": 2014,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2259329/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"192211": {
+"gcd_series_id": 192211,
+"name": "Hellboy: Weird Tales",
+"year": 2022,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2448401/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"76252": {
+"gcd_series_id": 76252,
+"name": "Itty Bitty Hellboy",
+"year": 2013,
+"line": "Itty Bitty Hellboy",
+"fmt": "5 Issue Mini-Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1139354/?format=json",
+"https://www.comics.org/api/issue/1142469/?format=json",
+"https://www.comics.org/api/issue/1155385/?format=json",
+"https://www.comics.org/api/issue/1164910/?format=json",
+"https://www.comics.org/api/issue/1170870/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"77304": {
+"gcd_series_id": 77304,
+"name": "Itty Bitty Hellboy",
+"year": 2013,
+"line": "Itty Bitty Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1155386/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"80214": {
+"gcd_series_id": 80214,
+"name": "Itty Bitty Hellboy",
+"year": 2014,
+"line": "Itty Bitty Hellboy",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/1197945/?format=json",
+"https://www.comics.org/api/issue/1573455/?format=json"
+],
+"desc": [
+"[1]",
+"2 - The Search for the Were-Jaguar"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"94528": {
+"gcd_series_id": 94528,
+"name": "Itty Bitty Hellboy: The Search for the Were-Jaguar",
+"year": 2015,
+"line": "Itty Bitty Hellboy",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1505970/?format=json",
+"https://www.comics.org/api/issue/1516191/?format=json",
+"https://www.comics.org/api/issue/1528076/?format=json",
+"https://www.comics.org/api/issue/1540627/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"205393": {
+"gcd_series_id": 205393,
+"name": "Monster-Sized Hellboy",
+"year": 2023,
+"line": "Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2575907/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"81511": {
+"gcd_series_id": 81511,
+"name": "One for One: Itty Bitty Hellboy",
+"year": 2014,
+"line": "Itty Bitty Hellboy",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1225325/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"187359": {
+"gcd_series_id": 187359,
+"name": "Young Hellboy: Assault on Castle Death",
+"year": 2022,
+"line": "Young Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2419620/?format=json",
+"https://www.comics.org/api/issue/2420691/?format=json",
+"https://www.comics.org/api/issue/2434583/?format=json",
+"https://www.comics.org/api/issue/2437055/?format=json",
+"https://www.comics.org/api/issue/2451739/?format=json",
+"https://www.comics.org/api/issue/2460869/?format=json",
+"https://www.comics.org/api/issue/2487312/?format=json",
+"https://www.comics.org/api/issue/2518292/?format=json"
+],
+"desc": [
+"1 [Standard - Matt Smith]",
+"1 [Variant - Tonci Zonjic]",
+"2 [Standard - Matt Smith]",
+"2 [Variant - Michael Avon Oeming]",
+"3 [Standard - Matt Smith]",
+"3 [Variant - Craig Rousseau]",
+"4 [Standard - Matt Smith]",
+"4 [Variant - Lissa Treiman]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"201914": {
+"gcd_series_id": 201914,
+"name": "Young Hellboy: Assault on Castle Death",
+"year": 2023,
+"line": "Young Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2553546/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"169439": {
+"gcd_series_id": 169439,
+"name": "Young Hellboy: The Hidden Land",
+"year": 2021,
+"line": "Young Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2197267/?format=json",
+"https://www.comics.org/api/issue/2197280/?format=json",
+"https://www.comics.org/api/issue/2304196/?format=json",
+"https://www.comics.org/api/issue/2213141/?format=json",
+"https://www.comics.org/api/issue/2213295/?format=json",
+"https://www.comics.org/api/issue/2216577/?format=json",
+"https://www.comics.org/api/issue/2217077/?format=json",
+"https://www.comics.org/api/issue/2227689/?format=json",
+"https://www.comics.org/api/issue/2227911/?format=json"
+],
+"desc": [
+"1 [Matt Smith Cover]",
+"1 [Mike Mignola Cover]",
+"1 [Craig Rousseau]",
+"2 [Matt Smith Cover]",
+"2 [Rachele Aragno Cover]",
+"3 [Matt Smith Cover]",
+"3 [Wylie Beckert Cover]",
+"4 [Matt Smith Cover]",
+"4 [Anthony Carpenter Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"176906": {
+"gcd_series_id": 176906,
+"name": "Young Hellboy: The Hidden Land",
+"year": 2021,
+"line": "Young Hellboy",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2268682/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"237283": {
+"gcd_series_id": 237283,
+"name": "Young Hellboy: Thrilling Sky Adventures",
+"year": 2026,
+"year_ended": 2026,
+"line": "Young Hellboy",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2836237/?format=json",
+"https://www.comics.org/api/issue/2858568/?format=json",
+"https://www.comics.org/api/issue/2853274/?format=json",
+"https://www.comics.org/api/issue/2848069/?format=json",
+"https://www.comics.org/api/issue/2853275/?format=json",
+"https://www.comics.org/api/issue/2866545/?format=json",
+"https://www.comics.org/api/issue/2889546/?format=json",
+"https://www.comics.org/api/issue/2874830/?format=json",
+"https://www.comics.org/api/issue/2889547/?format=json"
+],
+"desc": [
+"1",
+"1 [Blank]",
+"1 [David Hitchcock Variant]",
+"2 [Craig Rousseau Cover]",
+"2 [Alice Darrow Variant]",
+"3 [Craig Rousseau - Standard Cover]",
+"3 [Michael Cho - Variant Cover]",
+"4 [Craig Rousseau - Standard Cover]",
+"4 [Ben Stenbeck - Variant Cover]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"32393": {
+"gcd_series_id": 32393,
+"name": "B.P.R.D.",
+"year": 2003,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/546024/?format=json",
+"https://www.comics.org/api/issue/1103981/?format=json",
+"https://www.comics.org/api/issue/713703/?format=json",
+"https://www.comics.org/api/issue/713694/?format=json",
+"https://www.comics.org/api/issue/713704/?format=json",
+"https://www.comics.org/api/issue/713700/?format=json",
+"https://www.comics.org/api/issue/655510/?format=json",
+"https://www.comics.org/api/issue/713696/?format=json",
+"https://www.comics.org/api/issue/713697/?format=json",
+"https://www.comics.org/api/issue/713695/?format=json",
+"https://www.comics.org/api/issue/612934/?format=json",
+"https://www.comics.org/api/issue/713702/?format=json",
+"https://www.comics.org/api/issue/752710/?format=json",
+"https://www.comics.org/api/issue/925422/?format=json",
+"https://www.comics.org/api/issue/925423/?format=json"
+],
+"desc": [
+"[1] - Hollow Earth & Other Stories",
+"1 - Hollow Earth & Other Stories [2nd printing]",
+"2 - The Soul of Venice & Other Stories",
+"3 - Plague of Frogs",
+"4 - The Dead",
+"5 - The Black Flame",
+"6 - The Universal Machine",
+"7 - Garden of Souls",
+"8 - Killing Ground",
+"9 - 1946",
+"10 - The Warning",
+"11 - The Black Goddess",
+"12 - War on Frogs",
+"13 - 1947",
+"14 - King of Fear"
+],
+"notes": "The first volume has a different spelling (BPRD), until re-issued in 2004 series.\r\n\r\nVolume 1 - Hollow Earth & Other Stories collects BPRD: Hollow Earth (Dark Horse, 2002 series) #1-3, B.P.R.D. stories from Hellboy: Box Full of Evil (Dark Horse, 1999 series) #1-2 and Abe Sapien Drums of the Dead (Dark Horse, 1999 series) #[nn].\r\nVolume 2 - The Soul of Venice and Other Stories\r\nVolume 3 - Plague of Frogs collects B.P.R.D., Plague of Frogs (Dark Horse, 2004 series) #1-5.\r\nVolume 4 - The Dead \r\nVolume 5 - The Black Flame\r\nVolume 6 - The Universal Machine\r\nVolume 7 - Garden of Souls\r\nVolume 8 - Killing Ground\r\nVolume 9 - 1946\r\nVolume 10 - The Warning\r\nVolume 11 - The Black Goddess\r\nVolume 12 - War on Frogs\r\nVolume 13 - 1947\r\nVolume 14 - King of Fear\r\n\r\nB.P.R.D. collections continue with B.P.R.D. Hell on Earth (Dark Horse, 2011 series) #1.",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"17569": {
+"gcd_series_id": 17569,
+"name": "B.P.R.D. Dark Waters",
+"year": 2003,
+"line": "B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/289406/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2003
+},
+"65548": {
+"gcd_series_id": 65548,
+"name": "B.P.R.D. Hell on Earth",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/944836/?format=json",
+"https://www.comics.org/api/issue/944837/?format=json",
+"https://www.comics.org/api/issue/976024/?format=json",
+"https://www.comics.org/api/issue/976069/?format=json",
+"https://www.comics.org/api/issue/1096370/?format=json",
+"https://www.comics.org/api/issue/1096369/?format=json",
+"https://www.comics.org/api/issue/1174504/?format=json",
+"https://www.comics.org/api/issue/1197933/?format=json",
+"https://www.comics.org/api/issue/1252403/?format=json",
+"https://www.comics.org/api/issue/1331409/?format=json",
+"https://www.comics.org/api/issue/1461176/?format=json",
+"https://www.comics.org/api/issue/1516188/?format=json",
+"https://www.comics.org/api/issue/1573440/?format=json",
+"https://www.comics.org/api/issue/1625029/?format=json",
+"https://www.comics.org/api/issue/1683245/?format=json"
+],
+"desc": [
+"1 - New World",
+"2 - Gods and Monsters",
+"3 - Russia",
+"4 - The Devil's Engine & the Long Death",
+"5 - The Pickens County Horror & Others",
+"6 - The Return of the Master",
+"7 - A Cold Day in Hell",
+"8 - Lake of Fire",
+"9 - The Reign of the Black Flame",
+"10 - The Devil's Wings",
+"11 - Flesh and Stone",
+"12 - Metamorphosis",
+"13 - End of Days",
+"14 - The Exorcist",
+"15 - Cometh the Hour "
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"71228": {
+"gcd_series_id": 71228,
+"name": "B.P.R.D. Hell on Earth",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "was ongoing",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1028936/?format=json",
+"https://www.comics.org/api/issue/1035986/?format=json",
+"https://www.comics.org/api/issue/1297468/?format=json",
+"https://www.comics.org/api/issue/1039353/?format=json",
+"https://www.comics.org/api/issue/1052390/?format=json",
+"https://www.comics.org/api/issue/1052391/?format=json",
+"https://www.comics.org/api/issue/1052392/?format=json",
+"https://www.comics.org/api/issue/1052393/?format=json",
+"https://www.comics.org/api/issue/1111756/?format=json",
+"https://www.comics.org/api/issue/1120890/?format=json",
+"https://www.comics.org/api/issue/1129283/?format=json",
+"https://www.comics.org/api/issue/1137571/?format=json",
+"https://www.comics.org/api/issue/1141706/?format=json",
+"https://www.comics.org/api/issue/1148098/?format=json",
+"https://www.comics.org/api/issue/1161108/?format=json",
+"https://www.comics.org/api/issue/1170859/?format=json",
+"https://www.comics.org/api/issue/1173495/?format=json",
+"https://www.comics.org/api/issue/1297470/?format=json",
+"https://www.comics.org/api/issue/1180265/?format=json",
+"https://www.comics.org/api/issue/1297471/?format=json",
+"https://www.comics.org/api/issue/1189611/?format=json",
+"https://www.comics.org/api/issue/1297472/?format=json",
+"https://www.comics.org/api/issue/1197816/?format=json",
+"https://www.comics.org/api/issue/1297473/?format=json",
+"https://www.comics.org/api/issue/1207250/?format=json",
+"https://www.comics.org/api/issue/1243656/?format=json",
+"https://www.comics.org/api/issue/1213403/?format=json",
+"https://www.comics.org/api/issue/1240625/?format=json",
+"https://www.comics.org/api/issue/1247408/?format=json",
+"https://www.comics.org/api/issue/1253136/?format=json",
+"https://www.comics.org/api/issue/1263461/?format=json",
+"https://www.comics.org/api/issue/1281079/?format=json",
+"https://www.comics.org/api/issue/1294458/?format=json",
+"https://www.comics.org/api/issue/1309171/?format=json",
+"https://www.comics.org/api/issue/1325885/?format=json",
+"https://www.comics.org/api/issue/1331408/?format=json",
+"https://www.comics.org/api/issue/1340840/?format=json",
+"https://www.comics.org/api/issue/1358385/?format=json",
+"https://www.comics.org/api/issue/1422616/?format=json",
+"https://www.comics.org/api/issue/1437659/?format=json",
+"https://www.comics.org/api/issue/1449505/?format=json",
+"https://www.comics.org/api/issue/1458245/?format=json",
+"https://www.comics.org/api/issue/1663254/?format=json",
+"https://www.comics.org/api/issue/1480425/?format=json",
+"https://www.comics.org/api/issue/1501060/?format=json",
+"https://www.comics.org/api/issue/1510315/?format=json",
+"https://www.comics.org/api/issue/1526605/?format=json",
+"https://www.comics.org/api/issue/1559628/?format=json",
+"https://www.comics.org/api/issue/1560189/?format=json",
+"https://www.comics.org/api/issue/1573439/?format=json",
+"https://www.comics.org/api/issue/1582143/?format=json",
+"https://www.comics.org/api/issue/1605101/?format=json",
+"https://www.comics.org/api/issue/1616399/?format=json",
+"https://www.comics.org/api/issue/1625028/?format=json",
+"https://www.comics.org/api/issue/1639360/?format=json",
+"https://www.comics.org/api/issue/1649859/?format=json"
+],
+"desc": [
+"3 (100)",
+"4 (101)",
+"4 (101) [Year of Monsters variant]",
+"5 (102)",
+"103",
+"104",
+"105",
+"106",
+"107",
+"108",
+"109",
+"110",
+"111",
+"112",
+"113",
+"114",
+"115",
+"115 [Mike Mignola variant]",
+"116",
+"116 [Richard Corben variant]",
+"117",
+"117 [James Harren variant]",
+"118",
+"118 [Ryan Sook variant]",
+"119",
+"119 [Kevin Nowlan variant cover]",
+"120",
+"121",
+"122",
+"123",
+"124",
+"125",
+"126",
+"127",
+"128",
+"129",
+"130",
+"131",
+"132",
+"133",
+"134",
+"135",
+"135 [Mike Mignola Variant]",
+"136",
+"137",
+"138",
+"139",
+"140",
+"140 [David Mack]",
+"141",
+"142",
+"143",
+"144",
+"145",
+"146",
+"147"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"119632": {
+"gcd_series_id": 119632,
+"name": "B.P.R.D. Hell on Earth",
+"year": 2017,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1771620/?format=json",
+"https://www.comics.org/api/issue/1800562/?format=json",
+"https://www.comics.org/api/issue/1862018/?format=json",
+"https://www.comics.org/api/issue/1889646/?format=json",
+"https://www.comics.org/api/issue/1939167/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"171182": {
+"gcd_series_id": 171182,
+"name": "B.P.R.D. Hell on Earth",
+"year": 2021,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/2212243/?format=json",
+"https://www.comics.org/api/issue/2250948/?format=json",
+"https://www.comics.org/api/issue/2282774/?format=json",
+"https://www.comics.org/api/issue/2381442/?format=json",
+"https://www.comics.org/api/issue/2429728/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"56858": {
+"gcd_series_id": 56858,
+"name": "B.P.R.D. Hell on Earth Seattle",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/816334/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"66975": {
+"gcd_series_id": 66975,
+"name": "B.P.R.D. Hell on Earth: Exorcism",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/963447/?format=json",
+"https://www.comics.org/api/issue/974062/?format=json"
+],
+"desc": [
+"1 [95]",
+"2 [97]"
+],
+"notes": "The overall B.P.R.D. numbering in this series continues from B.P.R.D. Hell on Earth: The Devil's Engine (Dark Horse, 2012 series) and into B.P.R.D. Hell on Earth: The Return of the Master (Dark Horse, 2012 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"53762": {
+"gcd_series_id": 53762,
+"name": "B.P.R.D. Hell on Earth: Gods",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/796856/?format=json",
+"https://www.comics.org/api/issue/1100072/?format=json",
+"https://www.comics.org/api/issue/806055/?format=json",
+"https://www.comics.org/api/issue/812186/?format=json"
+],
+"desc": [
+"1 [Guy Davis variant cover]",
+"1 [Ryan Sook Cover]",
+"2",
+"3"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the five-issue series B.P.R.D.: Hell on Earth \u2014 New World (Dark Horse, 2010 series) and into B.P.R.D. Hell on Earth: Monsters (Dark Horse, 2011 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"59938": {
+"gcd_series_id": 59938,
+"name": "B.P.R.D. Hell on Earth: Monsters",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/859044/?format=json",
+"https://www.comics.org/api/issue/859222/?format=json",
+"https://www.comics.org/api/issue/867979/?format=json"
+],
+"desc": [
+"1 [80] [Sook cover]",
+"1 [Francesco Francavilla Cover]",
+"2 [81]"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from B.P.R.D. Hell on Earth: Gods (Dark Horse, 2011 series) and into B.P.R.D. Hell on Earth: Russia (Dark Horse, 2011 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"61154": {
+"gcd_series_id": 61154,
+"name": "B.P.R.D. Hell on Earth: Russia",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/879839/?format=json",
+"https://www.comics.org/api/issue/887124/?format=json",
+"https://www.comics.org/api/issue/898435/?format=json",
+"https://www.comics.org/api/issue/901914/?format=json",
+"https://www.comics.org/api/issue/906567/?format=json"
+],
+"desc": [
+"1 [82]",
+"2 [83]",
+"3 [84]",
+"4 [85]",
+"5 [86]"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from B.P.R.D. Hell on Earth: Monsters (Dark Horse, 2011 series) and into B.P.R.D. Hell on Earth: The Long Death (Dark Horse, 2012 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"66283": {
+"gcd_series_id": 66283,
+"name": "B.P.R.D. Hell on Earth: The Devil's Engine",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/952357/?format=json",
+"https://www.comics.org/api/issue/953427/?format=json",
+"https://www.comics.org/api/issue/968078/?format=json",
+"https://www.comics.org/api/issue/1100068/?format=json"
+],
+"desc": [
+"1 [92]",
+"2 [94]",
+"3 [96]",
+"3 [96] [Year of Monsters Mignola variant cover]"
+],
+"notes": "The overall B.P.R.D. numbering in this series continues from B.P.R.D. Hell on Earth: The Pickens County Horror (Dark Horse, 2012 series) and into B.P.R.D. Hell on Earth: Exorcism (Dark Horse, 2012 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"63360": {
+"gcd_series_id": 63360,
+"name": "B.P.R.D. Hell on Earth: The Long Death",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/921238/?format=json",
+"https://www.comics.org/api/issue/925427/?format=json",
+"https://www.comics.org/api/issue/930976/?format=json",
+"https://www.comics.org/api/issue/940673/?format=json"
+],
+"desc": [
+"1 [87]",
+"1 [87] [Year of Monsters Mignola]",
+"2 [88]",
+"3 [89]"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from B.P.R.D. Hell on Earth: Russia (Dark Horse, 2011 series) and into B.P.R.D. Hell on Earth: The Pickens County Horror (Dark Horse, 2012 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"65038": {
+"gcd_series_id": 65038,
+"name": "B.P.R.D. Hell on Earth: The Pickens County Horror",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/937308/?format=json",
+"https://www.comics.org/api/issue/940930/?format=json",
+"https://www.comics.org/api/issue/941091/?format=json"
+],
+"desc": [
+"1 [90]",
+"1 [Year of Monsters Mignola]",
+"2 [91]"
+],
+"notes": "The overall B.P.R.D. numbering in this series continues from B.P.R.D. Hell on Earth: The Long Death (Dark Horse, 2012 series) and into B.P.R.D. Hell on Earth: The Devil's Engine (Dark Horse, 2012 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"68322": {
+"gcd_series_id": 68322,
+"name": "B.P.R.D. Hell on Earth: The Return of the Master",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/997390/?format=json",
+"https://www.comics.org/api/issue/1297467/?format=json",
+"https://www.comics.org/api/issue/1010711/?format=json",
+"https://www.comics.org/api/issue/2425364/?format=json",
+"https://www.comics.org/api/issue/2425365/?format=json",
+"https://www.comics.org/api/issue/2425366/?format=json"
+],
+"desc": [
+"1 [98]",
+"1 [98] [Year of Monsters variant]",
+"2 [99]",
+"3 [100]",
+"4",
+"5 [102]"
+],
+"notes": "The overall B.P.R.D. numbering in this series continues from B.P.R.D. Hell on Earth: Exorcism (Dark Horse, 2012 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"66219": {
+"gcd_series_id": 66219,
+"name": "B.P.R.D. Hell on Earth: The Transformation of J. H. O'Donnell",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/952379/?format=json",
+"https://www.comics.org/api/issue/953269/?format=json"
+],
+"desc": [
+"[93]",
+"[93] [Year of Monsters]"
+],
+"notes": "The overall B.P.R.D. numbering in this series continues from B.P.R.D. Hell on Earth: The Devil's Engine (Dark Horse, 2012 series) and into B.P.R.D. Hell on Earth: Exorcism (Dark Horse, 2012 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"21810": {
+"gcd_series_id": 21810,
+"name": "B.P.R.D. Night Train",
+"year": 2003,
+"line": "B.P.R.D.",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/337345/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2003
+},
+"189332": {
+"gcd_series_id": 189332,
+"name": "B.P.R.D. Omnibus",
+"year": 2022,
+"year_ended": 2024,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2431335/?format=json",
+"https://www.comics.org/api/issue/2447301/?format=json",
+"https://www.comics.org/api/issue/2467511/?format=json",
+"https://www.comics.org/api/issue/2497089/?format=json",
+"https://www.comics.org/api/issue/2522549/?format=json",
+"https://www.comics.org/api/issue/2560078/?format=json",
+"https://www.comics.org/api/issue/2571695/?format=json",
+"https://www.comics.org/api/issue/2580004/?format=json",
+"https://www.comics.org/api/issue/2595185/?format=json",
+"https://www.comics.org/api/issue/2614188/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"17568": {
+"gcd_series_id": 17568,
+"name": "B.P.R.D. The Soul of Venice",
+"year": 2003,
+"line": "B.P.R.D.",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/289405/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "Previous B.P.R.D. title is three-issue BPRD: Hollow Earth (Dark Horse, 2002 Series). Next is the one-shot B.P.R.D.: Dark Waters (Dark Horse, 2003 series).\r\n\r\nFirst of four bimonthly B.P.R.D. one-shots. No colon in indicia title (as indexed).",
+"checked": "2026-12-03",
+"last_issue_year": 2003
+},
+"12204": {
+"gcd_series_id": 12204,
+"name": "B.P.R.D. There's Something Under My Bed",
+"year": 2003,
+"line": "B.P.R.D.",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/217128/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "Previous B.P.R.D. title is the one-shot B.P.R.D. Night Train (Dark Horse, 2003 series) [sic; no colon]. Next is the five-issue series B.P.R.D., Plague of Frogs (Dark Horse, 2004 series) [sic; with comma].\r\n\r\nFourth of four bimonthly B.P.R.D. one-shots. No colon in indicia title (as indexed).",
+"checked": "2026-12-03",
+"last_issue_year": 2003
+},
+"14365": {
+"gcd_series_id": 14365,
+"name": "B.P.R.D., Plague of Frogs",
+"year": 2004,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/249062/?format=json",
+"https://www.comics.org/api/issue/249063/?format=json",
+"https://www.comics.org/api/issue/249064/?format=json",
+"https://www.comics.org/api/issue/249065/?format=json",
+"https://www.comics.org/api/issue/249066/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "Previous B.P.R.D. title is the one-shot B.P.R.D. There's Something Under My Bed (Dark Horse, 2003 series) [sic; no colon]. Next is the five-issue series B.P.R.D., The Dead (Dark Horse, 2004 series) [sic; with comma].",
+"checked": "2026-12-03",
+"last_issue_year": 2004
+},
+"15085": {
+"gcd_series_id": 15085,
+"name": "B.P.R.D., The Black Flame",
+"year": 2005,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/259700/?format=json",
+"https://www.comics.org/api/issue/259701/?format=json",
+"https://www.comics.org/api/issue/259702/?format=json",
+"https://www.comics.org/api/issue/259703/?format=json",
+"https://www.comics.org/api/issue/259704/?format=json",
+"https://www.comics.org/api/issue/416606/?format=json"
+],
+"desc": [
+"1 (18)",
+"2 (19)",
+"3 (20)",
+"4 (21)",
+"5 (22)",
+"6 (23)"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the five-issue series B.P.R.D., The Dead (Dark Horse, 2004 series). Next is the five-issue series B.P.R.D.: The Universal Machine (Dark Horse, 2006 series).\r\n\r\nIndicia title has comma (as indexed) rather than colon.",
+"checked": "2026-12-03",
+"last_issue_year": 2006
+},
+"14366": {
+"gcd_series_id": 14366,
+"name": "B.P.R.D., The Dead",
+"year": 2004,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/249067/?format=json",
+"https://www.comics.org/api/issue/249068/?format=json",
+"https://www.comics.org/api/issue/249069/?format=json",
+"https://www.comics.org/api/issue/249070/?format=json",
+"https://www.comics.org/api/issue/249071/?format=json"
+],
+"desc": [
+"1 (13)",
+"2 (14)",
+"3 (15)",
+"4 (16)",
+"5 (17)"
+],
+"notes": "Previous B.P.R.D. title is the five-issue series B.P.R.D., Plague of Frogs (Dark Horse, 2004 series). Next is the six-issue series B.P.R.D., The Black Flame (Dark Horse, 2005 series). Starting with the first issue of this series, inside front covers of B.P.R.D. one-shots and miniseries include the note \"Number X in a Series\" counting from BPRD: Hollow Earth [B.P.R.D.: Hollow Earth] (Dark Horse, 2002 Series) #1.\r\n\r\nIndicia title has comma (as indexed) rather than colon.",
+"checked": "2026-12-03",
+"last_issue_year": 2005
+},
+"33239": {
+"gcd_series_id": 33239,
+"name": "B.P.R.D.: 1946",
+"year": 2008,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/558932/?format=json",
+"https://www.comics.org/api/issue/558933/?format=json",
+"https://www.comics.org/api/issue/558934/?format=json",
+"https://www.comics.org/api/issue/558935/?format=json",
+"https://www.comics.org/api/issue/558936/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the five-issue series B.P.R.D.: Killing Ground (Dark Horse, 2007 series). Next is B.P.R.D.: War on Frogs (Dark Horse, 2008 series) #1.",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"90112": {
+"gcd_series_id": 90112,
+"name": "B.P.R.D.: 1946-1948",
+"year": 2015,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1397818/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"156872": {
+"gcd_series_id": 156872,
+"name": "B.P.R.D.: 1946-1948",
+"year": 2020,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/2080052/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"38393": {
+"gcd_series_id": 38393,
+"name": "B.P.R.D.: 1947",
+"year": 2009,
+"line": "B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/655182/?format=json",
+"https://www.comics.org/api/issue/673233/?format=json",
+"https://www.comics.org/api/issue/676540/?format=json",
+"https://www.comics.org/api/issue/713175/?format=json",
+"https://www.comics.org/api/issue/713176/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "Both 1947 #1 and War on Frogs #3 say \"Number 57 in a Series\" on their title pages. This error was apparently adjusted for by not marking any issue Number 59, so that 1947 #2 is Number 58 in the overall B.P.R.D. series but 1947 #3 the next month is Number 60.",
+"checked": "2026-12-03",
+"last_issue_year": 2009
+},
+"70031": {
+"gcd_series_id": 70031,
+"name": "B.P.R.D.: 1948",
+"year": 2012,
+"line": "B.P.R.D.",
+"fmt": "5 issue mini-series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1034782/?format=json",
+"https://www.comics.org/api/issue/1036558/?format=json",
+"https://www.comics.org/api/issue/1034791/?format=json",
+"https://www.comics.org/api/issue/1039351/?format=json",
+"https://www.comics.org/api/issue/1051624/?format=json",
+"https://www.comics.org/api/issue/1079765/?format=json"
+],
+"desc": [
+"1 [Dave Johnson Cover]",
+"1 [Year of Monsters Mignola]",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"78071": {
+"gcd_series_id": 78071,
+"name": "B.P.R.D.: 1948",
+"year": 2013,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/1170903/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"65544": {
+"gcd_series_id": 65544,
+"name": "B.P.R.D.: Being Human",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/944831/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"26053": {
+"gcd_series_id": 26053,
+"name": "B.P.R.D.: Garden of Souls",
+"year": 2007,
+"line": "B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/370453/?format=json",
+"https://www.comics.org/api/issue/370454/?format=json",
+"https://www.comics.org/api/issue/370455/?format=json",
+"https://www.comics.org/api/issue/370456/?format=json",
+"https://www.comics.org/api/issue/370457/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the five-issue series B.P.R.D.: The Universal Machine (Dark Horse, 2006 series). Next is the five-issue series B.P.R.D.: Killing Ground (Dark Horse, 2007 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"51887": {
+"gcd_series_id": 51887,
+"name": "B.P.R.D.: Hell on Earth \u2014 New World",
+"year": 2010,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/771842/?format=json",
+"https://www.comics.org/api/issue/776232/?format=json",
+"https://www.comics.org/api/issue/781935/?format=json",
+"https://www.comics.org/api/issue/785625/?format=json",
+"https://www.comics.org/api/issue/792202/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the five-issue series B.P.R.D.: King of Fear (Dark Horse, 2010 series) and into B.P.R.D. Hell on Earth: Gods (Dark Horse, 2011 series).\r\n\r\nNominated for a \"Best Coloring\" Eisner Award.",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"26054": {
+"gcd_series_id": 26054,
+"name": "B.P.R.D.: Killing Ground",
+"year": 2007,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/370458/?format=json",
+"https://www.comics.org/api/issue/370459/?format=json",
+"https://www.comics.org/api/issue/370460/?format=json",
+"https://www.comics.org/api/issue/386255/?format=json",
+"https://www.comics.org/api/issue/394985/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the five-issue series B.P.R.D.: Garden of Souls (Dark Horse, 2007 series). Next is the five-issue series B.P.R.D.: 1946 (Dark Horse, 2008 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2007
+},
+"41624": {
+"gcd_series_id": 41624,
+"name": "B.P.R.D.: King of Fear",
+"year": 2010,
+"line": "B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/703194/?format=json",
+"https://www.comics.org/api/issue/715091/?format=json",
+"https://www.comics.org/api/issue/732935/?format=json",
+"https://www.comics.org/api/issue/745723/?format=json",
+"https://www.comics.org/api/issue/755420/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "Nominated for a \"Best Coloring\" Eisner Award.",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"60915": {
+"gcd_series_id": 60915,
+"name": "B.P.R.D.: Plague of Frogs",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/875814/?format=json",
+"https://www.comics.org/api/issue/875815/?format=json",
+"https://www.comics.org/api/issue/996125/?format=json",
+"https://www.comics.org/api/issue/1031256/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"86035": {
+"gcd_series_id": 86035,
+"name": "B.P.R.D.: Plague of Frogs",
+"year": 2014,
+"line": "B.P.R.D.",
+"fmt": "collected editions",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/1309885/?format=json",
+"https://www.comics.org/api/issue/1336105/?format=json",
+"https://www.comics.org/api/issue/1336106/?format=json",
+"https://www.comics.org/api/issue/1358389/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"36496": {
+"gcd_series_id": 36496,
+"name": "B.P.R.D.: The Black Goddess",
+"year": 2009,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/626969/?format=json",
+"https://www.comics.org/api/issue/626970/?format=json",
+"https://www.comics.org/api/issue/626971/?format=json",
+"https://www.comics.org/api/issue/626972/?format=json",
+"https://www.comics.org/api/issue/626973/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "The overall B.P.R.D. numbering continues in The Black Goddess #1 from B.P.R.D.: War on Frogs (Dark Horse, 2008 series) #2. The Black Goddess #5 is followed by B.P.R.D.: War on Frogs (Dark Horse, 2008 series) #3.",
+"checked": "2026-12-03",
+"last_issue_year": 2009
+},
+"57115": {
+"gcd_series_id": 57115,
+"name": "B.P.R.D.: The Dead Remembered",
+"year": 2011,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/817314/?format=json",
+"https://www.comics.org/api/issue/1100607/?format=json",
+"https://www.comics.org/api/issue/824984/?format=json",
+"https://www.comics.org/api/issue/841142/?format=json"
+],
+"desc": [
+"1 [Jo Chen variant cover]",
+"1 [Karl Moline variant cover]",
+"2",
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"115625": {
+"gcd_series_id": 115625,
+"name": "B.P.R.D.: The Devil You Know",
+"year": 2017,
+"line": "B.P.R.D.",
+"fmt": "was ongoing series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1723884/?format=json",
+"https://www.comics.org/api/issue/1723952/?format=json",
+"https://www.comics.org/api/issue/1731180/?format=json",
+"https://www.comics.org/api/issue/1745430/?format=json",
+"https://www.comics.org/api/issue/1762875/?format=json",
+"https://www.comics.org/api/issue/1771512/?format=json",
+"https://www.comics.org/api/issue/1806795/?format=json",
+"https://www.comics.org/api/issue/1807059/?format=json",
+"https://www.comics.org/api/issue/1816312/?format=json",
+"https://www.comics.org/api/issue/1824016/?format=json",
+"https://www.comics.org/api/issue/1834210/?format=json",
+"https://www.comics.org/api/issue/1845238/?format=json",
+"https://www.comics.org/api/issue/1878870/?format=json",
+"https://www.comics.org/api/issue/1879190/?format=json",
+"https://www.comics.org/api/issue/1889647/?format=json",
+"https://www.comics.org/api/issue/1919086/?format=json",
+"https://www.comics.org/api/issue/1939166/?format=json",
+"https://www.comics.org/api/issue/1950329/?format=json"
+],
+"desc": [
+"1 (148)",
+"1 [Mike Mignola Cover]",
+"2 (149)",
+"3 (150)",
+"4 (151)",
+"5 (152)",
+"6 (153)",
+"6 [Mike Mignola Cover]",
+"7 (154)",
+"8 (155)",
+"9 (156)",
+"10 (157)",
+"11 (158)",
+"11 [Variant Cover]",
+"12 (159)",
+"13 (160)",
+"14 (161)",
+"15 (162)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"123591": {
+"gcd_series_id": 123591,
+"name": "B.P.R.D.: The Devil You Know",
+"year": 2018,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1799399/?format=json",
+"https://www.comics.org/api/issue/1919087/?format=json",
+"https://www.comics.org/api/issue/1997324/?format=json"
+],
+"desc": [
+"1 - Messiah",
+"2 - Pandemonium",
+"3 - Ragna Rok"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"185506": {
+"gcd_series_id": 185506,
+"name": "B.P.R.D.: The Devil You Know",
+"year": 2022,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2405779/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"170966": {
+"gcd_series_id": 170966,
+"name": "B.P.R.D.: The Devil You Know Omnibus",
+"year": 2021,
+"line": "B.P.R.D.",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2210379/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"31375": {
+"gcd_series_id": 31375,
+"name": "B.P.R.D.: The Ectoplasmic Man",
+"year": 2008,
+"line": "B.P.R.D.",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/535159/?format=json"
+],
+"desc": [
+"[nn]"
+],
+"notes": "The overall B.P.R.D. numbering continues in this one-shot from B.P.R.D.: War on Frogs (Dark Horse, 2008 series) #1. Next is B.P.R.D.: The Warning (Dark Horse, 2008 series) #1.",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"17571": {
+"gcd_series_id": 17571,
+"name": "B.P.R.D.: The Universal Machine",
+"year": 2006,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/289412/?format=json",
+"https://www.comics.org/api/issue/290969/?format=json",
+"https://www.comics.org/api/issue/297483/?format=json",
+"https://www.comics.org/api/issue/300122/?format=json",
+"https://www.comics.org/api/issue/358914/?format=json"
+],
+"desc": [
+"1 (24)",
+"2 (25)",
+"3 (26)",
+"4 (27)",
+"5 (28)"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the five-issue series B.P.R.D., The Black Flame (Dark Horse, 2005 series) [sic; with comma]. Next is the five-issue series B.P.R.D.: Garden of Souls (Dark Horse, 2007 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2006
+},
+"31638": {
+"gcd_series_id": 31638,
+"name": "B.P.R.D.: The Warning",
+"year": 2008,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/537795/?format=json",
+"https://www.comics.org/api/issue/537796/?format=json",
+"https://www.comics.org/api/issue/537797/?format=json",
+"https://www.comics.org/api/issue/545278/?format=json",
+"https://www.comics.org/api/issue/552827/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "The overall B.P.R.D. numbering continues in this series from the one-shot B.P.R.D.: The Ectoplasmic Man (Dark Horse, 2007 series). The Warning #5 is followed by B.P.R.D.: War on Frogs (Dark Horse, 2008 series) #2.",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"71232": {
+"gcd_series_id": 71232,
+"name": "B.P.R.D.: Vampire",
+"year": 2013,
+"line": "B.P.R.D.",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1052329/?format=json",
+"https://www.comics.org/api/issue/1052330/?format=json",
+"https://www.comics.org/api/issue/1052331/?format=json",
+"https://www.comics.org/api/issue/1123906/?format=json",
+"https://www.comics.org/api/issue/1132410/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"77863": {
+"gcd_series_id": 77863,
+"name": "B.P.R.D.: Vampire",
+"year": 2013,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1165113/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"141318": {
+"gcd_series_id": 141318,
+"name": "B.P.R.D.: Vampire (Second Edition)",
+"year": 2019,
+"line": "B.P.R.D.",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1929831/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"31060": {
+"gcd_series_id": 31060,
+"name": "B.P.R.D.: War on Frogs",
+"year": 2008,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/530290/?format=json",
+"https://www.comics.org/api/issue/645037/?format=json",
+"https://www.comics.org/api/issue/645038/?format=json",
+"https://www.comics.org/api/issue/703049/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "The overall B.P.R.D. numbering continues in War on Frogs #1 from the five-issue series B.P.R.D.: 1946 (Dark Horse, 2008 series) #5, and then in B.P.R.D.: The Ectoplasmic Man 1946 (Dark Horse, 2008 series) #[nn]. War on Frogs #2 was published between B.P.R.D.: The Warning (Dark Horse, 2008 series) #5 and B.P.R.D.: The Black Goddess (Dark Horse, 2009 series) #1. War on Frogs #3 was published between The Black Goddess #5 and B.P.R.D.: 1947 (Dark Horse, 2009 series) #1. War on Frogs #4 was published between 1947 #5 and B.P.R.D.: King of Fear #1. (Dark Horse, 2010 series) #1.\r\n\r\nThere was an (intentional) six-month gap between issues.\r\n\r\nContinued in part from the March and April 2008 online issues of MySpace Dark Horse Presents.",
+"checked": "2026-12-03",
+"last_issue_year": 2009
+},
+"19048": {
+"gcd_series_id": 19048,
+"name": "BPRD: Hollow Earth [B.P.R.D.: Hollow Earth]",
+"year": 2002,
+"line": "B.P.R.D.",
+"fmt": "Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/304570/?format=json",
+"https://www.comics.org/api/issue/304571/?format=json",
+"https://www.comics.org/api/issue/304572/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "Next B.P.R.D. title is the one-shot B.P.R.D. The Soul of Venice (Dark Horse, 2003 series) [sic; no colon]. Starting with B.P.R.D.: The Dead (Dark Horse, 2004 series) #1, inside front covers of B.P.R.D. one-shots and miniseries will include the note \"Number X in a Series\" counting from first issue of this miniseries.\r\n\r\nFirst B.P.R.D. title and first in-continuity Hellboy spinoff since the one-shot Abe Sapien: Drums of the Dead (Dark Horse, 1998 series). Picks up from the events of Hellboy: Conqueror Worm (Dark Horse, 2001 series).\r\n\r\nIndicia of this miniseries and that of first collected edition, BPRD: Hollow Earth and Other Stories (Dark Horse, 2003 series), lack periods in \"BPRD\". All subsequent one-shots and miniseries consistently read \"B.P.R.D.\".",
+"checked": "2026-12-03",
+"last_issue_year": 2002
+},
+"32029": {
+"gcd_series_id": 32029,
+"name": "Abe Sapien",
+"year": 2008,
+"line": "Abe Sapien",
+"fmt": "Collected",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/543200/?format=json",
+"https://www.comics.org/api/issue/942445/?format=json",
+"https://www.comics.org/api/issue/1170851/?format=json",
+"https://www.comics.org/api/issue/1236898/?format=json",
+"https://www.comics.org/api/issue/1325431/?format=json",
+"https://www.comics.org/api/issue/1325432/?format=json",
+"https://www.comics.org/api/issue/1582141/?format=json",
+"https://www.comics.org/api/issue/1667476/?format=json",
+"https://www.comics.org/api/issue/1711175/?format=json"
+],
+"desc": [
+"1 - The Drowning",
+"2 - The Devil Does Not Jest and Other Stories",
+"3 - Dark and Terrible and The New Race of Man",
+"4 - The Shape of Things to Come",
+"5 - Sacred Places",
+"6 - A Darkness So Great",
+"7 - The Secret Fire",
+"8 - The Desolate Shore",
+"9 - Lost Lives and Other Stories"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"73562": {
+"gcd_series_id": 73562,
+"name": "Abe Sapien",
+"year": 2013,
+"line": "Abe Sapien",
+"fmt": "was ongoing series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1100158/?format=json",
+"https://www.comics.org/api/issue/1100610/?format=json",
+"https://www.comics.org/api/issue/1108039/?format=json",
+"https://www.comics.org/api/issue/1119039/?format=json",
+"https://www.comics.org/api/issue/1124910/?format=json",
+"https://www.comics.org/api/issue/2051819/?format=json",
+"https://www.comics.org/api/issue/1133312/?format=json",
+"https://www.comics.org/api/issue/1145495/?format=json",
+"https://www.comics.org/api/issue/1158619/?format=json",
+"https://www.comics.org/api/issue/1168257/?format=json",
+"https://www.comics.org/api/issue/2052070/?format=json",
+"https://www.comics.org/api/issue/1172559/?format=json",
+"https://www.comics.org/api/issue/2051996/?format=json",
+"https://www.comics.org/api/issue/1179197/?format=json",
+"https://www.comics.org/api/issue/1187679/?format=json",
+"https://www.comics.org/api/issue/1206027/?format=json",
+"https://www.comics.org/api/issue/1212754/?format=json",
+"https://www.comics.org/api/issue/1236807/?format=json",
+"https://www.comics.org/api/issue/1246730/?format=json",
+"https://www.comics.org/api/issue/1251378/?format=json",
+"https://www.comics.org/api/issue/1261750/?format=json",
+"https://www.comics.org/api/issue/1288552/?format=json",
+"https://www.comics.org/api/issue/1304965/?format=json",
+"https://www.comics.org/api/issue/1324609/?format=json",
+"https://www.comics.org/api/issue/1330251/?format=json",
+"https://www.comics.org/api/issue/1339492/?format=json",
+"https://www.comics.org/api/issue/1355400/?format=json",
+"https://www.comics.org/api/issue/1433491/?format=json",
+"https://www.comics.org/api/issue/1448192/?format=json",
+"https://www.comics.org/api/issue/1457013/?format=json",
+"https://www.comics.org/api/issue/1476719/?format=json",
+"https://www.comics.org/api/issue/1498177/?format=json",
+"https://www.comics.org/api/issue/1509426/?format=json",
+"https://www.comics.org/api/issue/1525248/?format=json",
+"https://www.comics.org/api/issue/1535219/?format=json",
+"https://www.comics.org/api/issue/1536912/?format=json",
+"https://www.comics.org/api/issue/1555696/?format=json",
+"https://www.comics.org/api/issue/1567660/?format=json",
+"https://www.comics.org/api/issue/1579432/?format=json",
+"https://www.comics.org/api/issue/1602560/?format=json",
+"https://www.comics.org/api/issue/1618939/?format=json"
+],
+"desc": [
+"1",
+"1 [Max Fiumara]",
+"2",
+"3 (13)",
+"4 (14) [Cover A - Max Fiumara]",
+"4 (14) [Cover B - Sebasti\u00e1n Fiumara]",
+"5 (15)",
+"6",
+"7 (17)",
+"8 (18) [Cover A - Max Fiumara with Dave Stewart]",
+"8 (18) [Cover B - Michael Avon Oeming with Dave Stewart]",
+"9 (19) [Cover A - Max Fiumara with Dave Stewart]",
+"9 (19) [Cover B - Mike Mignola with Dave Stewart]",
+"10 (20)",
+"11",
+"12 (22)",
+"13 (23)",
+"14 (24)",
+"15 (25)",
+"16 (26)",
+"17 (27)",
+"18 (28)",
+"19 (29)",
+"20 (30)",
+"21 (31)",
+"22 (32)",
+"23 (33)",
+"24 (34)",
+"25 (35)",
+"26 (36)",
+"27 (37)",
+"28 (38)",
+"29 (39)",
+"30 (40)",
+"31 (41) [Cover A - Max Fiumara with Dave Stewart]",
+"31 (41) [Cover B Mack]",
+"32 (42)",
+"33 (43)",
+"34 (44)",
+"35 (45)",
+"36"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"6060": {
+"gcd_series_id": 6060,
+"name": "Abe Sapien Drums of the Dead",
+"year": 1998,
+"line": "Abe Sapien",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/61478/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1998
+},
+"118325": {
+"gcd_series_id": 118325,
+"name": "Abe Sapien: Dark and Terrible",
+"year": 2017,
+"line": "Abe Sapien",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1750147/?format=json",
+"https://www.comics.org/api/issue/1793151/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"192600": {
+"gcd_series_id": 192600,
+"name": "Abe Sapien: Dark and Terrible",
+"year": 2022,
+"line": "Abe Sapien",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2451756/?format=json",
+"https://www.comics.org/api/issue/2518498/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"49587": {
+"gcd_series_id": 49587,
+"name": "Abe Sapien: The Abyssal Plain",
+"year": 2010,
+"line": "Abe Sapien",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/765786/?format=json",
+"https://www.comics.org/api/issue/886142/?format=json",
+"https://www.comics.org/api/issue/770885/?format=json"
+],
+"desc": [
+"1 [Standard Cover]",
+"1 [Variant Cover]",
+"2"
+],
+"notes": "The overall Abe Sapien numbering continues in this miniseries from the one-shot Abe Sapien: The Haunted Boy (Dark Horse, 2010 series).\r\n\r\nNominated for a \"Best Cover Artist\" Eisner Award.",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"61240": {
+"gcd_series_id": 61240,
+"name": "Abe Sapien: The Devil Does Not Jest",
+"year": 2011,
+"line": "Abe Sapien",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/880933/?format=json",
+"https://www.comics.org/api/issue/887093/?format=json",
+"https://www.comics.org/api/issue/888590/?format=json"
+],
+"desc": [
+"1 [9] [Dave Johnson cover]",
+"1 [Francesco Francavilla variant cover]",
+"2 [10]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"31065": {
+"gcd_series_id": 31065,
+"name": "Abe Sapien: The Drowning",
+"year": 2008,
+"line": "Abe Sapien",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/530259/?format=json",
+"https://www.comics.org/api/issue/530260/?format=json",
+"https://www.comics.org/api/issue/530261/?format=json",
+"https://www.comics.org/api/issue/530262/?format=json",
+"https://www.comics.org/api/issue/530263/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"126798": {
+"gcd_series_id": 126798,
+"name": "Abe Sapien: The Drowning and Other Stories",
+"year": 2018,
+"line": "Abe Sapien",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1824151/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"202797": {
+"gcd_series_id": 202797,
+"name": "Abe Sapien: The Drowning and Other Stories",
+"year": 2023,
+"line": "Abe Sapien",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2560080/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"40647": {
+"gcd_series_id": 40647,
+"name": "Abe Sapien: The Haunted Boy",
+"year": 2009,
+"line": "Abe Sapien",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/690686/?format=json"
+],
+"desc": [
+"[nn] [6]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2009
+},
+"42968": {
+"gcd_series_id": 42968,
+"name": "Lobster Johnson",
+"year": 2008,
+"line": "Lobster Johnson",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/715025/?format=json",
+"https://www.comics.org/api/issue/976016/?format=json",
+"https://www.comics.org/api/issue/1179203/?format=json",
+"https://www.comics.org/api/issue/1325429/?format=json",
+"https://www.comics.org/api/issue/1766197/?format=json",
+"https://www.comics.org/api/issue/1789796/?format=json"
+],
+"desc": [
+"1 - The Iron Prometheus",
+"2 - The Burning Hand",
+"3 - Satan Smells a Rat",
+"4 - Get the Lobster",
+"5 - The Pirate's Ghost and Metal Monsters of Midtown",
+"6 - A Chain Forged in Life"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"182518": {
+"gcd_series_id": 182518,
+"name": "Lobster Johnson Omnibus",
+"year": 2022,
+"line": "Lobster Johnson",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2372334/?format=json",
+"https://www.comics.org/api/issue/2564598/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"236991": {
+"gcd_series_id": 236991,
+"name": "Lobster Johnson Omnibus",
+"year": 2026,
+"year_ended": null,
+"line": "Lobster Johnson",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2835136/?format=json",
+"https://www.comics.org/api/issue/2857808/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"91196": {
+"gcd_series_id": 91196,
+"name": "Lobster Johnson: A Chain Forged in Life",
+"year": 2015,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1444586/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"75655": {
+"gcd_series_id": 75655,
+"name": "Lobster Johnson: A Scent of Lotus",
+"year": 2013,
+"line": "Lobster Johnson",
+"fmt": "2 Issue Mini-Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1131359/?format=json",
+"https://www.comics.org/api/issue/1137576/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"68706": {
+"gcd_series_id": 68706,
+"name": "Lobster Johnson: Caput Mortuum",
+"year": 2012,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1008652/?format=json",
+"https://www.comics.org/api/issue/1012147/?format=json"
+],
+"desc": [
+"[12]",
+"[12] [Year of Monsters Mignola variant]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"111270": {
+"gcd_series_id": 111270,
+"name": "Lobster Johnson: Garden of Bones",
+"year": 2017,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1665714/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"79382": {
+"gcd_series_id": 79382,
+"name": "Lobster Johnson: Get the Lobster",
+"year": 2014,
+"line": "Lobster Johnson",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1185886/?format=json",
+"https://www.comics.org/api/issue/1185917/?format=json",
+"https://www.comics.org/api/issue/1194707/?format=json",
+"https://www.comics.org/api/issue/1211588/?format=json",
+"https://www.comics.org/api/issue/1246729/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"115719": {
+"gcd_series_id": 115719,
+"name": "Lobster Johnson: Mangeky\u014d",
+"year": 2017,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1725400/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"102710": {
+"gcd_series_id": 102710,
+"name": "Lobster Johnson: Metal Monsters of Midtown",
+"year": 2016,
+"line": "Lobster Johnson",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1575946/?format=json",
+"https://www.comics.org/api/issue/1594378/?format=json",
+"https://www.comics.org/api/issue/1606057/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"74594": {
+"gcd_series_id": 74594,
+"name": "Lobster Johnson: Satan Smells a Rat",
+"year": 2013,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "Saddle-Stitched",
+"issues": [
+"https://www.comics.org/api/issue/1115709/?format=json"
+],
+"desc": [
+"[13]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"62851": {
+"gcd_series_id": 62851,
+"name": "Lobster Johnson: The Burning Hand",
+"year": 2012,
+"line": "Lobster Johnson",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/904948/?format=json",
+"https://www.comics.org/api/issue/905122/?format=json",
+"https://www.comics.org/api/issue/914354/?format=json",
+"https://www.comics.org/api/issue/930057/?format=json",
+"https://www.comics.org/api/issue/936463/?format=json",
+"https://www.comics.org/api/issue/942096/?format=json",
+"https://www.comics.org/api/issue/943198/?format=json"
+],
+"desc": [
+"1",
+"1 [Year of Monsters variant cover]",
+"2 [7]",
+"3 [8]",
+"4 [9]",
+"4 [9] [Year of Monsters Mignola]",
+"5 [10]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"99343": {
+"gcd_series_id": 99343,
+"name": "Lobster Johnson: The Forgotten Man",
+"year": 2016,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1553310/?format=json"
+],
+"desc": [
+"[23]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"95360": {
+"gcd_series_id": 95360,
+"name": "Lobster Johnson: The Glass Mantis",
+"year": 2015,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1518734/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"26400": {
+"gcd_series_id": 26400,
+"name": "Lobster Johnson: The Iron Prometheus",
+"year": 2007,
+"line": "Lobster Johnson",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/373459/?format=json",
+"https://www.comics.org/api/issue/373460/?format=json",
+"https://www.comics.org/api/issue/373461/?format=json",
+"https://www.comics.org/api/issue/373462/?format=json",
+"https://www.comics.org/api/issue/373463/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2008
+},
+"112940": {
+"gcd_series_id": 112940,
+"name": "Lobster Johnson: The Pirate's Ghost",
+"year": 2017,
+"line": "Lobster Johnson",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1683236/?format=json",
+"https://www.comics.org/api/issue/1693733/?format=json",
+"https://www.comics.org/api/issue/1708520/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"68201": {
+"gcd_series_id": 68201,
+"name": "Lobster Johnson: The Prayer of Neferu",
+"year": 2012,
+"line": "Lobster Johnson",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/996677/?format=json"
+],
+"desc": [
+"[11]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"153051": {
+"gcd_series_id": 153051,
+"name": "Sir Edward Grey Witchfinder Omnibus",
+"year": 2019,
+"line": "Witchfinder",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2042559/?format=json",
+"https://www.comics.org/api/issue/2277805/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"47084": {
+"gcd_series_id": 47084,
+"name": "Sir Edward Grey, Witchfinder",
+"year": 2010,
+"line": "Witchfinder",
+"fmt": "",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/745933/?format=json",
+"https://www.comics.org/api/issue/944826/?format=json",
+"https://www.comics.org/api/issue/1325433/?format=json",
+"https://www.comics.org/api/issue/1692609/?format=json",
+"https://www.comics.org/api/issue/1889817/?format=json",
+"https://www.comics.org/api/issue/2149570/?format=json"
+],
+"desc": [
+"1 - In the Service of Angels",
+"2 - Lost and Gone Forever",
+"3 - The Mysteries of Unland",
+"4 - City of the Dead",
+"5 - The Gates Of Heaven",
+"6 - The Reign of Darkness"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"210697": {
+"gcd_series_id": 210697,
+"name": "Sir Edward Grey, Witchfinder Omnibus",
+"year": 2024,
+"year_ended": null,
+"line": "Witchfinder",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2620844/?format=json",
+"https://www.comics.org/api/issue/2651879/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"37909": {
+"gcd_series_id": 37909,
+"name": "Sir Edward Grey, Witchfinder: In the Service of Angels",
+"year": 2009,
+"line": "Witchfinder",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/648048/?format=json",
+"https://www.comics.org/api/issue/648049/?format=json",
+"https://www.comics.org/api/issue/648050/?format=json",
+"https://www.comics.org/api/issue/648051/?format=json",
+"https://www.comics.org/api/issue/648052/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2009
+},
+"55453": {
+"gcd_series_id": 55453,
+"name": "Sir Edward Grey, Witchfinder: Lost and Gone Forever",
+"year": 2011,
+"line": "Witchfinder",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/805493/?format=json",
+"https://www.comics.org/api/issue/1101720/?format=json",
+"https://www.comics.org/api/issue/811224/?format=json",
+"https://www.comics.org/api/issue/817074/?format=json",
+"https://www.comics.org/api/issue/824987/?format=json",
+"https://www.comics.org/api/issue/841144/?format=json"
+],
+"desc": [
+"1 [Mike Mignola variant cover]",
+"1 [John Severin variant cover]",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"81321": {
+"gcd_series_id": 81321,
+"name": "Sir Edward Grey, Witchfinder: The Mysteries of Unland",
+"year": 2014,
+"line": "Witchfinder",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1214355/?format=json",
+"https://www.comics.org/api/issue/1240637/?format=json",
+"https://www.comics.org/api/issue/1247481/?format=json",
+"https://www.comics.org/api/issue/1253139/?format=json",
+"https://www.comics.org/api/issue/1263445/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"105793": {
+"gcd_series_id": 105793,
+"name": "Witchfinder:  City of the Dead",
+"year": 2016,
+"line": "Witchfinder",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1619021/?format=json",
+"https://www.comics.org/api/issue/1630583/?format=json",
+"https://www.comics.org/api/issue/1641102/?format=json",
+"https://www.comics.org/api/issue/1655448/?format=json",
+"https://www.comics.org/api/issue/1661764/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"124634": {
+"gcd_series_id": 124634,
+"name": "Witchfinder: The Gates of Heaven",
+"year": 2018,
+"line": "Witchfinder",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1809335/?format=json",
+"https://www.comics.org/api/issue/1818875/?format=json",
+"https://www.comics.org/api/issue/1825180/?format=json",
+"https://www.comics.org/api/issue/1836245/?format=json",
+"https://www.comics.org/api/issue/1849213/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"153052": {
+"gcd_series_id": 153052,
+"name": "Witchfinder: The Reign of Darkness",
+"year": 2019,
+"line": "Witchfinder",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2042557/?format=json",
+"https://www.comics.org/api/issue/2048253/?format=json",
+"https://www.comics.org/api/issue/2060885/?format=json",
+"https://www.comics.org/api/issue/2078240/?format=json",
+"https://www.comics.org/api/issue/2094736/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"66082": {
+"gcd_series_id": 66082,
+"name": "Baltimore",
+"year": 2011,
+"line": "Baltimore",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/948076/?format=json",
+"https://www.comics.org/api/issue/948096/?format=json",
+"https://www.comics.org/api/issue/1161300/?format=json",
+"https://www.comics.org/api/issue/1212986/?format=json",
+"https://www.comics.org/api/issue/1331412/?format=json",
+"https://www.comics.org/api/issue/1523721/?format=json",
+"https://www.comics.org/api/issue/1657575/?format=json",
+"https://www.comics.org/api/issue/1744088/?format=json"
+],
+"desc": [
+"1 - The Plague Ships",
+"2 - The Curse Bells",
+"3 - A Passing Stranger and Other Stories",
+"4 - Chapel of Bones",
+"5 - The Apostle and the Witch of Harju",
+"6 - The Cult of the Red King",
+"7 - Empty Graves",
+"8 - The Red Kingdom"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"66100": {
+"gcd_series_id": 66100,
+"name": "Baltimore",
+"year": 2011,
+"line": "Baltimore",
+"fmt": "collected edition",
+"binding": "squarebound; trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/948177/?format=json",
+"https://www.comics.org/api/issue/1433492/?format=json"
+],
+"desc": [
+"1 - The Plague Ships",
+"2 - The Steadfast Tin Soldier and the Vampire"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"150907": {
+"gcd_series_id": 150907,
+"name": "Baltimore Omnibus",
+"year": 2019,
+"line": "Baltimore",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2022942/?format=json",
+"https://www.comics.org/api/issue/2108243/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"203779": {
+"gcd_series_id": 203779,
+"name": "Baltimore Omnibus",
+"year": 2023,
+"line": "Baltimore",
+"fmt": "collected edition",
+"binding": "softcover",
+"issues": [
+"https://www.comics.org/api/issue/2566874/?format=json",
+"https://www.comics.org/api/issue/2590884/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"78284": {
+"gcd_series_id": 78284,
+"name": "Baltimore: Chapel of Bones",
+"year": 2014,
+"line": "Baltimore",
+"fmt": "2 Issue Mini-Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1172172/?format=json",
+"https://www.comics.org/api/issue/1177490/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"66506": {
+"gcd_series_id": 66506,
+"name": "Baltimore: Dr. Leskovar's Remedy",
+"year": 2012,
+"line": "Baltimore",
+"fmt": "Miniseries",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/954535/?format=json",
+"https://www.comics.org/api/issue/968077/?format=json"
+],
+"desc": [
+"1 [11]",
+"2 [12]"
+],
+"notes": "Continues from Baltimore: The Curse Bells (Dark Horse, 2011 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"99342": {
+"gcd_series_id": 99342,
+"name": "Baltimore: Empty Graves",
+"year": 2016,
+"line": "Baltimore",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1553363/?format=json",
+"https://www.comics.org/api/issue/1565565/?format=json",
+"https://www.comics.org/api/issue/1577124/?format=json",
+"https://www.comics.org/api/issue/1600056/?format=json",
+"https://www.comics.org/api/issue/1608860/?format=json"
+],
+"desc": [
+"1 (31)",
+"2 (32)",
+"3 (33)",
+"4 (34)",
+"5 (35)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"89134": {
+"gcd_series_id": 89134,
+"name": "Baltimore: The Cult of the Red King",
+"year": 2015,
+"line": "Baltimore",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1353028/?format=json",
+"https://www.comics.org/api/issue/1384521/?format=json",
+"https://www.comics.org/api/issue/1431053/?format=json",
+"https://www.comics.org/api/issue/1446417/?format=json",
+"https://www.comics.org/api/issue/1453620/?format=json"
+],
+"desc": [
+"1 (26)",
+"2 [27]",
+"3 [28]",
+"4 (29)",
+"5 (30)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"60494": {
+"gcd_series_id": 60494,
+"name": "Baltimore: The Curse Bells",
+"year": 2011,
+"line": "Baltimore",
+"fmt": "Miniseries",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/868602/?format=json",
+"https://www.comics.org/api/issue/868774/?format=json",
+"https://www.comics.org/api/issue/875730/?format=json",
+"https://www.comics.org/api/issue/885818/?format=json",
+"https://www.comics.org/api/issue/893476/?format=json",
+"https://www.comics.org/api/issue/901354/?format=json"
+],
+"desc": [
+"1 [6]",
+"1 [Francavilla Cover]",
+"2 [7]",
+"3 [8]",
+"4 [9]",
+"5 [10]"
+],
+"notes": "Continues from Baltimore: The Plague Ships (Dark Horse, 2010 series).",
+"checked": "2026-12-03",
+"last_issue_year": 2011
+},
+"76379": {
+"gcd_series_id": 76379,
+"name": "Baltimore: The Infernal Train",
+"year": 2013,
+"line": "Baltimore",
+"fmt": "3 Issue Mini-Series",
+"binding": "Saddle-Stitched",
+"issues": [
+"https://www.comics.org/api/issue/1140323/?format=json",
+"https://www.comics.org/api/issue/1148084/?format=json",
+"https://www.comics.org/api/issue/1156737/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"75221": {
+"gcd_series_id": 75221,
+"name": "Baltimore: The Inquisitor",
+"year": 2013,
+"line": "Baltimore",
+"fmt": "one-shot",
+"binding": "Saddle-Stitched",
+"issues": [
+"https://www.comics.org/api/issue/1124887/?format=json"
+],
+"desc": [
+"[15]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"51831": {
+"gcd_series_id": 51831,
+"name": "Baltimore: The Plague Ships",
+"year": 2010,
+"line": "Baltimore",
+"fmt": "5-issue limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/771605/?format=json",
+"https://www.comics.org/api/issue/771606/?format=json",
+"https://www.comics.org/api/issue/771607/?format=json",
+"https://www.comics.org/api/issue/771608/?format=json",
+"https://www.comics.org/api/issue/771609/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "First in a series of miniseries set in the world of Mike Mignola and Christopher Golden's illustrated prose novel Baltimore, or, The Steadfast Tin Soldier and the Vampire.\r\n\r\nContinues in Baltimore: The Curse Bells (Dark Horse, 2011 series).\r\n\r\nNominated for a \"Best Limited Series\" Eisner Award.\r\nNominated for a \"Best Cover Artist\" Eisner Award.\r\nNominated for a \"Best Coloring\" Eisner Award.",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"70090": {
+"gcd_series_id": 70090,
+"name": "Baltimore: The Play",
+"year": 2012,
+"line": "Baltimore",
+"fmt": "One-Shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1035459/?format=json"
+],
+"desc": [
+"[13]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2012
+},
+"111865": {
+"gcd_series_id": 111865,
+"name": "Baltimore: The Red Kingdom",
+"year": 2017,
+"line": "Baltimore",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1672435/?format=json",
+"https://www.comics.org/api/issue/1677621/?format=json",
+"https://www.comics.org/api/issue/1689470/?format=json",
+"https://www.comics.org/api/issue/1696591/?format=json",
+"https://www.comics.org/api/issue/1711171/?format=json"
+],
+"desc": [
+"1 (37)",
+"2 (38)",
+"3 (39)",
+"4 (40)",
+"5 (41)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"72705": {
+"gcd_series_id": 72705,
+"name": "Baltimore: The Widow and the Tank",
+"year": 2013,
+"line": "Baltimore",
+"fmt": "One-shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1105307/?format=json"
+],
+"desc": [
+"[14]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"82039": {
+"gcd_series_id": 82039,
+"name": "Baltimore: The Witch of Harju",
+"year": 2014,
+"line": "Baltimore",
+"fmt": "mini-series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1245333/?format=json",
+"https://www.comics.org/api/issue/1248217/?format=json",
+"https://www.comics.org/api/issue/1256103/?format=json"
+],
+"desc": [
+"1 (21)",
+"2 (22)",
+"3 (23)"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"84861": {
+"gcd_series_id": 84861,
+"name": "Baltimore: The Wolf and the Apostle",
+"year": 2014,
+"line": "Baltimore",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1284453/?format=json",
+"https://www.comics.org/api/issue/1284456/?format=json"
+],
+"desc": [
+"1 [24]",
+"2 [25]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"242513": {
+"gcd_series_id": 242513,
+"name": "Lady Baltimore: The Constant Death of Dr. Rose",
+"year": 2026,
+"year_ended": null,
+"line": "Baltimore",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2889414/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"223477": {
+"gcd_series_id": 223477,
+"name": "Lady Baltimore: The Daughters of Medusa",
+"year": 2025,
+"year_ended": 2025,
+"line": "Baltimore",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2732936/?format=json",
+"https://www.comics.org/api/issue/2753039/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"198344": {
+"gcd_series_id": 198344,
+"name": "Lady Baltimore: The Dream of Ikelos",
+"year": 2023,
+"line": "Baltimore",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2512489/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"171227": {
+"gcd_series_id": 171227,
+"name": "Lady Baltimore: The Witch Queens",
+"year": 2021,
+"line": "Baltimore",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2212242/?format=json",
+"https://www.comics.org/api/issue/2218016/?format=json",
+"https://www.comics.org/api/issue/2225658/?format=json",
+"https://www.comics.org/api/issue/2231191/?format=json",
+"https://www.comics.org/api/issue/2272065/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"182519": {
+"gcd_series_id": 182519,
+"name": "Lady Baltimore: The Witch Queens",
+"year": 2022,
+"line": "Baltimore",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2372297/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"87473": {
+"gcd_series_id": 87473,
+"name": "Frankenstein Underground",
+"year": 2015,
+"line": "Frankenstein",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1331570/?format=json",
+"https://www.comics.org/api/issue/1342617/?format=json",
+"https://www.comics.org/api/issue/1375993/?format=json",
+"https://www.comics.org/api/issue/1430368/?format=json",
+"https://www.comics.org/api/issue/1440611/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"94535": {
+"gcd_series_id": 94535,
+"name": "Frankenstein Underground",
+"year": 2015,
+"line": "Frankenstein",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1504168/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2015
+},
+"93674": {
+"gcd_series_id": 93674,
+"name": "Joe Golem",
+"year": 2015,
+"line": "Joe Golem",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1492184/?format=json",
+"https://www.comics.org/api/issue/1798893/?format=json",
+"https://www.comics.org/api/issue/1506335/?format=json",
+"https://www.comics.org/api/issue/1523734/?format=json",
+"https://www.comics.org/api/issue/1531967/?format=json",
+"https://www.comics.org/api/issue/1542243/?format=json"
+],
+"desc": [
+"1 [Dave Palumbo Cover]",
+"1 [Fried Pie Exclusive - Mike Mignola]",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "Cover title is \"Joe Golem: Occult Detective\".",
+"checked": "2026-12-03",
+"last_issue_year": 2016
+},
+"119446": {
+"gcd_series_id": 119446,
+"name": "Joe Golem: Flesh and Blood",
+"year": 2017,
+"line": "Joe Golem",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1770034/?format=json",
+"https://www.comics.org/api/issue/1778876/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "Branding from the beginning indicates this was a 5-issue mini series, but underwent indicia title and numbering change starting with the fourth issue, which is cover-numbered 4, and indicia-numbered 1.",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"104445": {
+"gcd_series_id": 104445,
+"name": "Joe Golem: Occult Detective",
+"year": 2016,
+"line": "Joe Golem",
+"fmt": "Collected Edition",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/1605135/?format=json",
+"https://www.comics.org/api/issue/1809320/?format=json",
+"https://www.comics.org/api/issue/1980739/?format=json",
+"https://www.comics.org/api/issue/2078118/?format=json"
+],
+"desc": [
+"1 - The Rat Catcher and the Sunken Dead",
+"2 - The Outer Dark",
+"3 - The Drowning City",
+"4 - The Conjurors"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2020
+},
+"188483": {
+"gcd_series_id": 188483,
+"name": "Joe Golem: Occult Detective Omnibus",
+"year": 2022,
+"line": "Joe Golem",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2426737/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"145384": {
+"gcd_series_id": 145384,
+"name": "Joe Golem: The Conjurors",
+"year": 2019,
+"line": "Joe Golem",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1963959/?format=json",
+"https://www.comics.org/api/issue/1975796/?format=json",
+"https://www.comics.org/api/issue/1997329/?format=json",
+"https://www.comics.org/api/issue/2009560/?format=json",
+"https://www.comics.org/api/issue/2020003/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"129225": {
+"gcd_series_id": 129225,
+"name": "Joe Golem: The Drowning City",
+"year": 2018,
+"line": "Joe Golem",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1845278/?format=json",
+"https://www.comics.org/api/issue/1856729/?format=json",
+"https://www.comics.org/api/issue/1873071/?format=json",
+"https://www.comics.org/api/issue/1881650/?format=json",
+"https://www.comics.org/api/issue/1891412/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "\"Joe Golem Occult Detective \u2014 The Drowning City\" on covers.",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"114526": {
+"gcd_series_id": 114526,
+"name": "Joe Golem: The Outer Dark",
+"year": 2017,
+"line": "Joe Golem",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1708759/?format=json",
+"https://www.comics.org/api/issue/1718891/?format=json",
+"https://www.comics.org/api/issue/1723898/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "Branding from the beginning indicates this was a 5-issue mini series, but underwent indicia title and numbering change starting with the fourth issue, which is cover-numbered 4, and indicia-numbered 1.",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"106229": {
+"gcd_series_id": 106229,
+"name": "Rise of the Black Flame",
+"year": 2016,
+"line": "Rise of the Black Flame",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1621147/?format=json",
+"https://www.comics.org/api/issue/1635943/?format=json",
+"https://www.comics.org/api/issue/1643491/?format=json",
+"https://www.comics.org/api/issue/1657581/?format=json",
+"https://www.comics.org/api/issue/1663669/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"113843": {
+"gcd_series_id": 113843,
+"name": "Rise of the Black Flame",
+"year": 2017,
+"line": "Rise of the Black Flame",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1696601/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"72928": {
+"gcd_series_id": 72928,
+"name": "Sledgehammer 44",
+"year": 2013,
+"line": "Sledgehammer 44",
+"fmt": "2-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1095312/?format=json",
+"https://www.comics.org/api/issue/1100090/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2013
+},
+"82664": {
+"gcd_series_id": 82664,
+"name": "Sledgehammer 44",
+"year": 2014,
+"line": "Sledgehammer 44",
+"fmt": "Graphic Novel",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1252481/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"77900": {
+"gcd_series_id": 77900,
+"name": "Sledgehammer 44: Lightning War",
+"year": 2013,
+"line": "Sledgehammer 44",
+"fmt": "3-Issue Limited Series",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1165499/?format=json",
+"https://www.comics.org/api/issue/1170882/?format=json",
+"https://www.comics.org/api/issue/1175495/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2014
+},
+"193487": {
+"gcd_series_id": 193487,
+"name": "Koshchei in Hell",
+"year": 2022,
+"line": "Koshchei",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2460123/?format=json",
+"https://www.comics.org/api/issue/2493032/?format=json",
+"https://www.comics.org/api/issue/2499545/?format=json",
+"https://www.comics.org/api/issue/2515189/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"203783": {
+"gcd_series_id": 203783,
+"name": "Koshchei in Hell",
+"year": 2023,
+"line": "Koshchei",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2566861/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"119854": {
+"gcd_series_id": 119854,
+"name": "Koshchei the Deathless",
+"year": 2018,
+"line": "Koshchei",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1773890/?format=json",
+"https://www.comics.org/api/issue/1780831/?format=json",
+"https://www.comics.org/api/issue/1789795/?format=json",
+"https://www.comics.org/api/issue/1798129/?format=json",
+"https://www.comics.org/api/issue/1805615/?format=json",
+"https://www.comics.org/api/issue/1815044/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"129219": {
+"gcd_series_id": 129219,
+"name": "Koshchei the Deathless",
+"year": 2018,
+"line": "Koshchei",
+"fmt": "collected edition",
+"binding": "trade paperback",
+"issues": [
+"https://www.comics.org/api/issue/1845196/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"238205": {
+"gcd_series_id": 238205,
+"name": "Koshchei the Deathless Omnibus",
+"year": 2026,
+"year_ended": 2026,
+"line": "Koshchei",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2844134/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"134210": {
+"gcd_series_id": 134210,
+"name": "Crimson Lotus",
+"year": 2018,
+"line": "Crimson Lotus",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1874671/?format=json",
+"https://www.comics.org/api/issue/1885134/?format=json",
+"https://www.comics.org/api/issue/1914613/?format=json",
+"https://www.comics.org/api/issue/1929826/?format=json",
+"https://www.comics.org/api/issue/1941748/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"148572": {
+"gcd_series_id": 148572,
+"name": "Crimson Lotus",
+"year": 2019,
+"line": "Crimson Lotus",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1987309/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2019
+},
+"112354": {
+"gcd_series_id": 112354,
+"name": "The Visitor: How and Why He Stayed",
+"year": 2017,
+"line": "The Visitor",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1676577/?format=json",
+"https://www.comics.org/api/issue/2298610/?format=json",
+"https://www.comics.org/api/issue/1683654/?format=json",
+"https://www.comics.org/api/issue/1693735/?format=json",
+"https://www.comics.org/api/issue/1708585/?format=json",
+"https://www.comics.org/api/issue/1720606/?format=json"
+],
+"desc": [
+"1",
+"1 [ComicsPRO]",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"117191": {
+"gcd_series_id": 117191,
+"name": "The Visitor: How and Why He Stayed",
+"year": 2017,
+"line": "The Visitor",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1741150/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2017
+},
+"127153": {
+"gcd_series_id": 127153,
+"name": "Rasputin: The Voice of the Dragon",
+"year": 2018,
+"line": "Rasputin",
+"fmt": "Collected Edition",
+"binding": "Trade Paperback",
+"issues": [
+"https://www.comics.org/api/issue/1827269/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"118589": {
+"gcd_series_id": 118589,
+"name": "Rasputin: Voice of the Dragon",
+"year": 2017,
+"line": "Rasputin",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/1759017/?format=json",
+"https://www.comics.org/api/issue/1759203/?format=json",
+"https://www.comics.org/api/issue/1763243/?format=json",
+"https://www.comics.org/api/issue/1763461/?format=json",
+"https://www.comics.org/api/issue/1771516/?format=json",
+"https://www.comics.org/api/issue/1771612/?format=json",
+"https://www.comics.org/api/issue/1780602/?format=json",
+"https://www.comics.org/api/issue/1781274/?format=json",
+"https://www.comics.org/api/issue/1789789/?format=json",
+"https://www.comics.org/api/issue/1789803/?format=json"
+],
+"desc": [
+"1",
+"1 [Mike Mignola Cover]",
+"2",
+"2 [Gregory Manchess Cover]",
+"3",
+"3 [Francesco Francavilla Cover]",
+"4",
+"4 [Vanessa Del Rey Cover]",
+"5",
+"5 [Mike Kaluta Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2018
+},
+"189335": {
+"gcd_series_id": 189335,
+"name": "Castle Full of Blackbirds",
+"year": 2022,
+"line": "Castle Full of Blackbirds",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2431338/?format=json",
+"https://www.comics.org/api/issue/2447033/?format=json",
+"https://www.comics.org/api/issue/2443168/?format=json",
+"https://www.comics.org/api/issue/2447031/?format=json",
+"https://www.comics.org/api/issue/2461970/?format=json",
+"https://www.comics.org/api/issue/2566685/?format=json",
+"https://www.comics.org/api/issue/2499544/?format=json",
+"https://www.comics.org/api/issue/2518289/?format=json"
+],
+"desc": [
+"1",
+"1 [Vanesa R. Del Rey Cover]",
+"2",
+"2 [Marianna Strychowska Cover]",
+"3",
+"3 [Evangeline Gallagher Cover]",
+"4",
+"4 [Anne Szabla Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"202603": {
+"gcd_series_id": 202603,
+"name": "Castle Full of Blackbirds",
+"year": 2023,
+"line": "Castle Full of Blackbirds",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2558473/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"220096": {
+"gcd_series_id": 220096,
+"name": "Shadow of the Golden Crane",
+"year": 2025,
+"year_ended": 2025,
+"line": "Shadow of the Golden Crane",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2702284/?format=json",
+"https://www.comics.org/api/issue/2721382/?format=json",
+"https://www.comics.org/api/issue/2724595/?format=json",
+"https://www.comics.org/api/issue/2751008/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"229595": {
+"gcd_series_id": 229595,
+"name": "Shadow of the Golden Crane",
+"year": 2025,
+"year_ended": 2025,
+"line": "Shadow of the Golden Crane",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2784503/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"200615": {
+"gcd_series_id": 200615,
+"name": "Miss Truesdale and the Fall of Hyperborea",
+"year": 2023,
+"line": "Miss Truesdale",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2531948/?format=json",
+"https://www.comics.org/api/issue/2538784/?format=json",
+"https://www.comics.org/api/issue/2545573/?format=json",
+"https://www.comics.org/api/issue/2556356/?format=json",
+"https://www.comics.org/api/issue/2557021/?format=json",
+"https://www.comics.org/api/issue/2565630/?format=json",
+"https://www.comics.org/api/issue/2563585/?format=json",
+"https://www.comics.org/api/issue/2568711/?format=json"
+],
+"desc": [
+"1 [Jesse Lonergan Cover]",
+"1 [Mike Mignola Cover]",
+"2",
+"2 [Christine Larsen Cover]",
+"3",
+"3 [Elsa Charretier Cover]",
+"4",
+"4 [Wes Craig Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"208518": {
+"gcd_series_id": 208518,
+"name": "Miss Truesdale and the Fall of Hyperborea",
+"year": 2024,
+"year_ended": 2024,
+"line": "Miss Truesdale",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2605974/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"230677": {
+"gcd_series_id": 230677,
+"name": "Miss Truesdale and the Rise of Man",
+"year": 2025,
+"year_ended": 2026,
+"line": "Miss Truesdale",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2794981/?format=json",
+"https://www.comics.org/api/issue/2803585/?format=json",
+"https://www.comics.org/api/issue/2809119/?format=json",
+"https://www.comics.org/api/issue/2826834/?format=json",
+"https://www.comics.org/api/issue/2818385/?format=json",
+"https://www.comics.org/api/issue/2824362/?format=json",
+"https://www.comics.org/api/issue/2827744/?format=json"
+],
+"desc": [
+"1",
+"1 [Jesse Lonergan Cover B]",
+"2",
+"2 [Jesse Lonergan Cover B]",
+"3",
+"4",
+"4 [Cover B - Jesse Lonergan]"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"239835": {
+"gcd_series_id": 239835,
+"name": "Miss Truesdale and the Rise of Man",
+"year": 2026,
+"year_ended": 2026,
+"line": "Miss Truesdale",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2861109/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"184396": {
+"gcd_series_id": 184396,
+"name": "The British Paranormal Society: Time Out of Mind",
+"year": 2022,
+"line": "British Paranormal Society",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2396897/?format=json",
+"https://www.comics.org/api/issue/2405787/?format=json",
+"https://www.comics.org/api/issue/2418171/?format=json",
+"https://www.comics.org/api/issue/2437789/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"196501": {
+"gcd_series_id": 196501,
+"name": "The British Paranormal Society: Time Out of Mind",
+"year": 2023,
+"line": "British Paranormal Society",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2493019/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"178733": {
+"gcd_series_id": 178733,
+"name": "Sir Edward Grey: Acheron",
+"year": 2021,
+"line": "Witchfinder",
+"fmt": "one-shot",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2282783/?format=json",
+"https://www.comics.org/api/issue/2289106/?format=json"
+],
+"desc": [
+"[Mike Mignola Cover]",
+"[Ben Stenbeck Variant Cover]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"220336": {
+"gcd_series_id": 220336,
+"name": "Bowling with Corpses and Other Strange Tales from Lands Unknown",
+"year": 2025,
+"year_ended": 2025,
+"line": "Related",
+"fmt": "one-shot",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2704321/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"172371": {
+"gcd_series_id": 172371,
+"name": "The House of Lost Horizons",
+"year": 2021,
+"line": "British Paranormal Society",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2222302/?format=json",
+"https://www.comics.org/api/issue/2229910/?format=json",
+"https://www.comics.org/api/issue/2239855/?format=json",
+"https://www.comics.org/api/issue/2254189/?format=json",
+"https://www.comics.org/api/issue/2262313/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2021
+},
+"181199": {
+"gcd_series_id": 181199,
+"name": "The House of Lost Horizons: A Sarah Jewell Mystery",
+"year": 2022,
+"line": "British Paranormal Society",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2329959/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"187804": {
+"gcd_series_id": 187804,
+"name": "Frankenstein: New World",
+"year": 2022,
+"line": "Frankenstein",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2422732/?format=json",
+"https://www.comics.org/api/issue/2423086/?format=json",
+"https://www.comics.org/api/issue/2434576/?format=json",
+"https://www.comics.org/api/issue/2437054/?format=json",
+"https://www.comics.org/api/issue/2451734/?format=json",
+"https://www.comics.org/api/issue/2460871/?format=json",
+"https://www.comics.org/api/issue/2469721/?format=json",
+"https://www.comics.org/api/issue/2538597/?format=json"
+],
+"desc": [
+"1 [Peter Bergting Cover]",
+"1 [Mike Mignola Cover]",
+"2 [Peter Bergting Cover]",
+"2 [David Hitchcock Cover]",
+"3 [Peter Bergting Cover]",
+"3 [Laurence Campbell Variant]",
+"4 [Peter Bergting Cover]",
+"4 [Ben Stenbeck Variant]"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+},
+"200381": {
+"gcd_series_id": 200381,
+"name": "Frankenstein: New World",
+"year": 2023,
+"line": "Frankenstein",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2529071/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2023
+},
+"220817": {
+"gcd_series_id": 220817,
+"name": "Frankenstein: New World - Sea of Forever",
+"year": 2025,
+"year_ended": 2025,
+"line": "Frankenstein",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2709600/?format=json",
+"https://www.comics.org/api/issue/2721365/?format=json",
+"https://www.comics.org/api/issue/2730424/?format=json",
+"https://www.comics.org/api/issue/2746480/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"230353": {
+"gcd_series_id": 230353,
+"name": "Frankenstein: New World - Sea of Forever",
+"year": 2025,
+"year_ended": 2025,
+"line": "Frankenstein",
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2792344/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"236325": {
+"gcd_series_id": 236325,
+"name": "Frankenstein: New World - The Speed of Darkness",
+"year": 2026,
+"year_ended": 2026,
+"line": "Frankenstein",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2829995/?format=json",
+"https://www.comics.org/api/issue/2839256/?format=json",
+"https://www.comics.org/api/issue/2848065/?format=json",
+"https://www.comics.org/api/issue/2857869/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3",
+"4"
+],
+"notes": "",
+"checked": "2026-12-03"
+},
+"6218": {
+"gcd_series_id": 6218,
+"name": "Batman / Hellboy / Starman",
+"year": 1999,
+"line": "Hellboy",
+"fmt": "miniseries",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/62463/?format=json",
+"https://www.comics.org/api/issue/62532/?format=json"
+],
+"desc": [
+"1",
+"2"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 1999
+},
+"239756": {
+"gcd_series_id": 239756,
+"name": "The Foundry",
+"year": 2026,
+"year_ended": null,
+"line": "Related",
+"fmt": "limited series",
+"binding": "saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/2860277/?format=json",
+"https://www.comics.org/api/issue/2869239/?format=json",
+"https://www.comics.org/api/issue/2881226/?format=json"
+],
+"desc": [
+"1",
+"2",
+"3"
+],
+"notes": "",
+"user_added": true,
+"checked": "2026-12-03"
+},
+"10139": {
+"gcd_series_id": 10139,
+"name": "The Amazing Screw-On Head",
+"year": 2002,
+"line": "Related",
+"user_added": true,
+"fmt": "One-shot",
+"binding": "Saddle-stitched",
+"issues": [
+"https://www.comics.org/api/issue/94680/?format=json"
+],
+"desc": [
+"1"
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2002
+},
+"52961": {
+"gcd_series_id": 52961,
+"name": "The Amazing Screw-On Head",
+"year": 2010,
+"line": "Related",
+"user_added": true,
+"fmt": "",
+"binding": "Hardcover",
+"issues": [
+"https://www.comics.org/api/issue/783016/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2010
+},
+"188006": {
+"gcd_series_id": 188006,
+"name": "The Amazing Screw-on Head and Other Curious Objects 20th Anniversary Edition",
+"year": 2022,
+"line": "Related",
+"user_added": true,
+"fmt": "collected edition",
+"binding": "hardcover",
+"issues": [
+"https://www.comics.org/api/issue/2424651/?format=json"
+],
+"desc": [
+""
+],
+"notes": "",
+"checked": "2026-12-03",
+"last_issue_year": 2022
+}
+}
