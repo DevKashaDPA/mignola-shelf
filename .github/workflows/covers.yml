@@ -1,0 +1,28 @@
+name: Fill missing covers
+on:
+  workflow_dispatch:                  # "Run workflow" button: look up stock covers only (no GCD refresh)
+  push:
+    branches: ['claude/project-thread-0dg6ya']
+    paths: ['catalog/builder/comicvine.py', '.github/workflows/covers.yml']
+permissions: { contents: write }
+concurrency: { group: catalog, cancel-in-progress: false }
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Look up stock covers on Comic Vine
+        env:
+          CV_API_KEY: ${{ secrets.CV_API_KEY }}
+          CV_MAX_REQUESTS: '600'   # ~3.2 h at 19 s per request
+        run: python3 catalog/builder/update_covers.py --out .
+      - name: Commit the covers
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add catalog.json catalog_items.csv catalog_series.csv last_update.json catalog/builder/cache/comicvine.json
+          git commit -m "Stock covers update $(date -u +%Y-%m-%d)" || echo "No changes"
+          git push
