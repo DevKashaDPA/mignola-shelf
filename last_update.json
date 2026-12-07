@@ -207,5 +207,23 @@
    "reason": "skipped: GCD unavailable earlier in this run"
   }
  ],
- "date": "2026-12-04"
+ "date": "2026-12-04",
+ "covers": {
+  "comicvine_requests": 507,
+  "comicvine_series_done": 308,
+  "comicvine_series_total": 308,
+  "comicvine_complete": true,
+  "comicvine_issues_not_found": 95,
+  "comicvine_skipped": [],
+  "date": "2026-12-07",
+  "items": 988,
+  "with_stock_cover": 882,
+  "missing_by_format": {
+   "tpb": 19,
+   "single": 48,
+   "oneshot": 22,
+   "hc": 10,
+   "omnibus": 7
+  }
+ }
 }
