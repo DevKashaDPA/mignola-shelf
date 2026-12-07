@@ -19,6 +19,7 @@ UA = {'User-Agent': 'MignolaShelf-catalog/1.1 (personal comic collection catalog
 
 
 def _norm(s):
+    s = re.sub(r'[\u2010-\u2015\u2212/]', ' ', s or '')  # dashes would vanish in the ASCII fold ('1953—Beyond')
     s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
     s = s.replace('b.p.r.d.', 'bprd').replace('b.p.r.d', 'bprd').replace('&', 'and')
     s = re.sub(r'^the\s+', '', s)
@@ -105,7 +106,9 @@ class CV:
             j = self.get('volumes', filter='name:' + q, field_list=VOL_FIELDS, limit=100)
             for v in self._vol_candidates(j, seen):
                 consider(v)
-            if any(c[1] == 1 and c[2] <= 1 for c in cands):
+            # stop early only on a clear winner; 'B.P.R.D.: The Devil You Know' (the 2018 trade)
+            # must not stop the search for 'B.P.R.D. The Devil You Know' (the 2017 series)
+            if any(c[1] == 1 and c[2] <= 1 and (c[3] or expected <= 1) for c in cands):
                 break
         if not cands:
             j = self.get('search', query=target, resources='volume', field_list=VOL_FIELDS, limit=20)
@@ -170,7 +173,7 @@ class CV:
         """Per-issue fallback for an issue the series volume does not cover: mostly trades, which
         GCD groups in one series ('Hellboy' TPB #1-12) and Comic Vine files as one volume per book."""
         key = f'issue:{gid}'
-        if key in self.cache:
+        if key in self.cache and (self.cache[key].get('cover') or self.cache[key].get('v', 2) >= MATCHER):
             return
         title = (d.get('title') or '').strip()
         y = (d.get('key_date') or '')[:4]
@@ -179,6 +182,8 @@ class CV:
         names = []
         if title:
             names += [f'{_base_name(series_name)}: {title}', title]
+        elif year:
+            names.append(f'{series_name} {year}')  # 'Hellboy Winter Special' -> 'Hellboy Winter Special 2017'
         hit, conf = None, None
         for nm in dict.fromkeys(names):
             v, conf = self.find_volume(nm, year, 1 if title else 0, max_count=3)
@@ -193,7 +198,7 @@ class CV:
             if hit:
                 hit = dict(hit, match='low' if nm == title else conf, volume_name=v['name'])
                 break
-        self.cache[key] = hit or {}
+        self.cache[key] = hit or {'v': MATCHER}
         self.save()
 
 
@@ -217,7 +222,7 @@ def series_hit(issues, num, legacy=None):
 
 
 VOL_FIELDS = 'id,name,start_year,publisher,count_of_issues'
-MATCHER = 2
+MATCHER = 3
 
 
 def _tokens(s):
@@ -244,6 +249,7 @@ def _query_variants(name):
     colon = re.sub(r'\s*,\s*', ': ', plain, count=1)
     colon = re.sub(r'\s+[-\u2013\u2014]\s+', ': ', colon)
     out += [colon, re.sub(r'^Sir Edward Grey\s*,?\s*', '', plain)]
+    out.append(re.sub(r'\.:', '.', plain))  # Comic Vine often drops the colon after an abbreviation: 'B.P.R.D. The Devil You Know'
     parts = re.split(r'\s*[:,]\s*|\s+[-\u2013\u2014]\s+', plain)
     if len(parts) > 1 and len(parts[-1]) >= 8:
         out.append(parts[-1])  # subtitle alone; the scoring still compares the full name
