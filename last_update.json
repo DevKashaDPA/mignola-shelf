@@ -209,21 +209,21 @@
  ],
  "date": "2026-12-04",
  "covers": {
-  "comicvine_requests": 507,
+  "comicvine_requests": 133,
   "comicvine_series_done": 308,
   "comicvine_series_total": 308,
   "comicvine_complete": true,
-  "comicvine_issues_not_found": 95,
+  "comicvine_issues_not_found": 0,
   "comicvine_skipped": [],
   "date": "2026-12-07",
   "items": 988,
-  "with_stock_cover": 882,
+  "with_stock_cover": 969,
   "missing_by_format": {
-   "tpb": 19,
-   "single": 48,
-   "oneshot": 22,
-   "hc": 10,
-   "omnibus": 7
+   "single": 10,
+   "hc": 3,
+   "oneshot": 3,
+   "tpb": 2,
+   "omnibus": 1
   }
  }
 }

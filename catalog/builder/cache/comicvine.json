@@ -1,10 +1,17 @@
 {
 "101167": {
-"volume_id": null,
+"volume_id": 90256,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 529172,
+"url": "https://comicvine.gamespot.com/free-comic-book-day-2016-serenity-1-the-warrior-an/4000-529172/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5195675-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5195675-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "211739": {
@@ -22,11 +29,18 @@
 "checked": "2026-12-04"
 },
 "83726": {
-"volume_id": null,
+"volume_id": 142471,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 918769,
+"url": "https://comicvine.gamespot.com/ghosthellboy-special-ashcan-1/4000-918769/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11127/111278564/8463131-a.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11127/111278564/8463131-a.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "41924": {
@@ -115,7 +129,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "53045": {
@@ -244,11 +258,30 @@
 "checked": "2026-12-04"
 },
 "97719": {
-"volume_id": null,
+"volume_id": 88388,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 516908,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1953-beyond-the-fences-1/4000-516908/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5069763-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5069763-01.jpg"
+},
+"2": {
+"id": 521296,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1953-beyond-the-fences-2/4000-521296/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5141517-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5141517-02.jpg"
+},
+"3": {
+"id": 527096,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1953-beyond-the-fences-3/4000-527096/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5173856-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5173856-03.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "93970": {
@@ -267,19 +300,33 @@
 "checked": "2026-12-07"
 },
 "132420": {
-"volume_id": null,
+"volume_id": 114830,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 690350,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1953-the-phantom-hand-and-the/4000-690350/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6663964-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6663964-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "94527": {
-"volume_id": null,
+"volume_id": 86234,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 506611,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1953-the-witch-tree-and-rawhe/4000-506611/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4930319-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/4930319-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "117958": {
@@ -312,19 +359,45 @@
 "checked": "2026-12-04"
 },
 "112593": {
-"volume_id": null,
+"volume_id": 99441,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 585049,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1954-ghost-moon-1/4000-585049/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5738267-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5738267-01.jpg"
+},
+"2": {
+"id": 591713,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1954-ghost-moon-2/4000-591713/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5801584-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5801584-02.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "106630": {
-"volume_id": null,
+"volume_id": 94276,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 550314,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1954-the-black-sun-1/4000-550314/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5450879-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5450879-01.jpg"
+},
+"2": {
+"id": 553910,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1954-black-sun-2/4000-553910/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5490419-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5490419-02.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "109586": {
@@ -372,11 +445,30 @@
 "checked": "2026-12-07"
 },
 "116732": {
-"volume_id": null,
+"volume_id": 104294,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 621575,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1955-occult-intelligence-1/4000-621575/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6050268-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6050268-01.jpg"
+},
+"2": {
+"id": 628755,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1955-occult-intelligence-2/4000-628755/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6093737-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6093737-02.jpg"
+},
+"3": {
+"id": 636330,
+"url": "https://comicvine.gamespot.com/hellboy-and-the-bprd-1955-occult-intelligence-3/4000-636330/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6135117-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6135117-03.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "115851": {
@@ -399,7 +491,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "239111": {
@@ -407,7 +499,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "134593": {
@@ -699,7 +791,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "238473": {
@@ -888,7 +980,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "5862": {
@@ -1230,7 +1322,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "124253": {
@@ -1350,11 +1442,18 @@
 "checked": "2026-12-04"
 },
 "235525": {
-"volume_id": null,
+"volume_id": 136607,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "reprint",
+"issues": {
+"1": {
+"id": 857556,
+"url": "https://comicvine.gamespot.com/hellboy-universe-the-secret-histories-1-hc/4000-857556/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/8007092-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/8007092-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "146036": {
@@ -1377,7 +1476,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "111718": {
@@ -1843,19 +1942,33 @@
 "checked": "2026-12-04"
 },
 "41671": {
-"volume_id": null,
+"volume_id": 45519,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 313501,
+"url": "https://comicvine.gamespot.com/hellboy-seed-of-destruction-and-wake-the-devil-1-l/4000-313501/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/0/9116/2181076-1.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/0/9116/2181076-1.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "239671": {
-"volume_id": null,
+"volume_id": 173804,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 1175689,
+"url": "https://comicvine.gamespot.com/hellboy-seed-of-destruction-1-facsimile-edition-1/4000-1175689/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111615891/10112555-cover.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11161/111615891/10112555-cover.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "142303": {
@@ -1863,7 +1976,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "177558": {
@@ -2079,7 +2192,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "177350": {
@@ -2271,11 +2384,18 @@
 "checked": "2026-12-04"
 },
 "5362": {
-"volume_id": null,
+"volume_id": 18274,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 107010,
+"url": "https://comicvine.gamespot.com/hellboy-the-wolves-of-saint-august-1-the-wolves-of/4000-107010/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111615891/9370640-5827540257-B0166.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11161/111615891/9370640-5827540257-B0166.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "30498": {
@@ -2598,15 +2718,22 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "81511": {
-"volume_id": null,
+"volume_id": 72778,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 449562,
+"url": "https://comicvine.gamespot.com/1-for-1-itty-bitty-hellboy-1/4000-449562/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3732844-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3732844-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "187359": {
@@ -2756,7 +2883,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "17569": {
@@ -2810,7 +2937,7 @@
 "thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/0/9116/2173042-5.jpg"
 }
 },
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "71228": {
@@ -3106,11 +3233,42 @@
 "checked": "2026-12-04"
 },
 "171182": {
-"volume_id": null,
+"volume_id": 107353,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 649688,
+"url": "https://comicvine.gamespot.com/bprd-hell-on-earth-1-book-one/4000-649688/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6203574-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6203574-01.jpg"
+},
+"2": {
+"id": 666755,
+"url": "https://comicvine.gamespot.com/bprd-hell-on-earth-2-book-two/4000-666755/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6386723-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6386723-02.jpg"
+},
+"3": {
+"id": 689761,
+"url": "https://comicvine.gamespot.com/bprd-hell-on-earth-3-book-three/4000-689761/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6658100-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6658100-03.jpg"
+},
+"4": {
+"id": 696267,
+"url": "https://comicvine.gamespot.com/bprd-hell-on-earth-4-book-four/4000-696267/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6745212-04.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6745212-04.jpg"
+},
+"5": {
+"id": 703870,
+"url": "https://comicvine.gamespot.com/bprd-hell-on-earth-5-book-five/4000-703870/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6851143-05.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6851143-05.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "56858": {
@@ -3311,18 +3469,42 @@
 "checked": "2026-12-07"
 },
 "68322": {
-"volume_id": 66317,
-"volume_name": "B.P.R.D. Hell On Earth: The Return of the Master",
-"match": "low",
+"volume_id": 51622,
+"volume_name": null,
+"match": "manual",
 "issues": {
 "1": {
-"id": 421673,
-"url": "https://comicvine.gamespot.com/b-p-r-d-hell-on-earth-the-return-of-the-master-1-v/4000-421673/",
-"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3237200-06.jpg",
-"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3237200-06.jpg"
+"id": 354059,
+"url": "https://comicvine.gamespot.com/b-p-r-d-hell-on-earth-the-return-of-the-master-1-p/4000-354059/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/2556788-01a.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/2556788-01a.jpg"
+},
+"2": {
+"id": 358840,
+"url": "https://comicvine.gamespot.com/b-p-r-d-hell-on-earth-the-return-of-the-master-2-p/4000-358840/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/2611300-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/2611300-02.jpg"
+},
+"100": {
+"id": 364132,
+"url": "https://comicvine.gamespot.com/b-p-r-d-hell-on-earth-the-return-of-the-master-100/4000-364132/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/2675458-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/2675458-03.jpg"
+},
+"101": {
+"id": 370314,
+"url": "https://comicvine.gamespot.com/b-p-r-d-hell-on-earth-the-return-of-the-master-101/4000-370314/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/2723269-101.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/2723269-101.jpg"
+},
+"102": {
+"id": 373281,
+"url": "https://comicvine.gamespot.com/b-p-r-d-hell-on-earth-the-return-of-the-master-102/4000-373281/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/2758766-102.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/2758766-102.jpg"
 }
 },
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "66219": {
@@ -3629,11 +3811,18 @@
 "checked": "2026-12-04"
 },
 "156872": {
-"volume_id": null,
+"volume_id": 82481,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "reprint",
+"issues": {
+"1": {
+"id": 491484,
+"url": "https://comicvine.gamespot.com/bprd-1946-1948-1-hctpb/4000-491484/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4615006-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/4615006-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "38393": {
@@ -4023,18 +4212,102 @@
 "checked": "2026-12-04"
 },
 "115625": {
-"volume_id": 109748,
-"volume_name": "B.P.R.D.: The Devil You Know",
-"match": "low",
+"volume_id": 103069,
+"volume_name": null,
+"match": "manual",
 "issues": {
 "1": {
-"id": 665867,
-"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-1-volume-1-messiah/4000-665867/",
-"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6374026-01.jpg",
-"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6374026-01.jpg"
+"id": 610440,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-1/4000-610440/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5973373-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5973373-01.jpg"
+},
+"2": {
+"id": 617789,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-2/4000-617789/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6034101-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6034101-02.jpg"
+},
+"3": {
+"id": 632448,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-3/4000-632448/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6114042-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6114042-03.jpg"
+},
+"4": {
+"id": 643004,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-4/4000-643004/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6164955-04.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6164955-04.jpg"
+},
+"5": {
+"id": 649687,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-5/4000-649687/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6209620-05.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6209620-05.jpg"
+},
+"6": {
+"id": 669414,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-6-pandemonium/4000-669414/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6419452-06.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6419452-06.jpg"
+},
+"7": {
+"id": 672832,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-7-pandemonium/4000-672832/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6476477-07.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6476477-07.jpg"
+},
+"8": {
+"id": 676577,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-8-pandemonium/4000-676577/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6535917-08.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6535917-08.jpg"
+},
+"9": {
+"id": 679284,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-9/4000-679284/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6549772-09.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6549772-09.jpg"
+},
+"10": {
+"id": 684780,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-10/4000-684780/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6605993-10.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6605993-10.jpg"
+},
+"11": {
+"id": 694060,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-11-ragna-rok/4000-694060/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6713072-11a.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6713072-11a.jpg"
+},
+"12": {
+"id": 696266,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-12/4000-696266/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6745211-12.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6745211-12.jpg"
+},
+"13": {
+"id": 700089,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-13/4000-700089/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6789938-13.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6789938-13.jpg"
+},
+"14": {
+"id": 703869,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-14-ragna-rok/4000-703869/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6851138-14.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6851138-14.jpg"
+},
+"15": {
+"id": 706289,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-15/4000-706289/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6894026-15.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6894026-15.jpg"
 }
 },
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "123591": {
@@ -4049,7 +4322,7 @@
 "thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6374026-01.jpg"
 }
 },
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "185506": {
@@ -4249,11 +4522,18 @@
 "checked": "2026-12-04"
 },
 "141318": {
-"volume_id": null,
+"volume_id": 117329,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 701878,
+"url": "https://comicvine.gamespot.com/bprd-vampire-1-tpb/4000-701878/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6819114-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6819114-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "31060": {
@@ -4325,7 +4605,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "73562": {
@@ -4588,11 +4868,24 @@
 "checked": "2026-12-04"
 },
 "192600": {
-"volume_id": null,
+"volume_id": 105950,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 636326,
+"url": "https://comicvine.gamespot.com/abe-sapien-dark-and-terrible-1-volume-1/4000-636326/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6135113-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6135113-01.jpg"
+},
+"2": {
+"id": 663525,
+"url": "https://comicvine.gamespot.com/abe-sapien-dark-and-terrible-2-volume-2/4000-663525/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6339805-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6339805-02.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "49587": {
@@ -4688,11 +4981,18 @@
 "checked": "2026-12-04"
 },
 "202797": {
-"volume_id": null,
+"volume_id": 112158,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "reprint",
+"issues": {
+"1": {
+"id": 676575,
+"url": "https://comicvine.gamespot.com/abe-sapien-the-drowning-and-other-stories-1-hc/4000-676575/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6506192-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6506192-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "40647": {
@@ -4714,7 +5014,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "182518": {
@@ -4738,11 +5038,24 @@
 "checked": "2026-12-04"
 },
 "236991": {
-"volume_id": null,
+"volume_id": 142192,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "reprint",
+"issues": {
+"1": {
+"id": 915115,
+"url": "https://comicvine.gamespot.com/lobster-johnson-omnibus-1-vol-1/4000-915115/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11156/111567728/8442453-lobsterjohnsonomnibusv1%282022%29-page1.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11156/111567728/8442453-lobsterjohnsonomnibusv1%282022%29-page1.jpg"
+},
+"2": {
+"id": 1026077,
+"url": "https://comicvine.gamespot.com/lobster-johnson-omnibus-2-vol-2/4000-1026077/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11138/111380717/9141456-lobsterjohnsonomnibusv02-001.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11138/111380717/9141456-lobsterjohnsonomnibusv02-001.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "91196": {
@@ -5104,11 +5417,24 @@
 "checked": "2026-12-07"
 },
 "210697": {
-"volume_id": null,
+"volume_id": 123111,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "reprint",
+"issues": {
+"1": {
+"id": 728946,
+"url": "https://comicvine.gamespot.com/sir-edward-grey-witchfinder-omnibus-1-volume-one/4000-728946/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/7160668-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/7160668-01.jpg"
+},
+"2": {
+"id": 901637,
+"url": "https://comicvine.gamespot.com/sir-edward-grey-witchfinder-omnibus-2-volume-two/4000-901637/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11156/111567728/8320458-1877787393-96696.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11156/111567728/8320458-1877787393-96696.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "37909": {
@@ -5348,7 +5674,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "66100": {
@@ -5356,7 +5682,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "150907": {
@@ -5380,26 +5706,46 @@
 "checked": "2026-12-04"
 },
 "203779": {
-"volume_id": null,
+"volume_id": 121866,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "reprint",
+"issues": {
+"1": {
+"id": 721713,
+"url": "https://comicvine.gamespot.com/baltimore-omnibus-1-volume-one/4000-721713/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/7100202-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/7100202-01.jpg"
+},
+"2": {
+"id": 743359,
+"url": "https://comicvine.gamespot.com/baltimore-omnibus-2-volume-two/4000-743359/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/7293109-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/7293109-02.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "78284": {
-"volume_id": 74715,
-"volume_name": "Baltimore: Chapel of Bones",
-"match": "high",
+"volume_id": 70513,
+"volume_name": null,
+"match": "manual",
 "issues": {
 "1": {
-"id": 455988,
-"url": "https://comicvine.gamespot.com/baltimore-chapel-of-bones-1-volume-4/4000-455988/",
-"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3968765-04.jpg",
-"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3968765-04.jpg"
+"id": 440224,
+"url": "https://comicvine.gamespot.com/baltimore-chapel-of-bones-1/4000-440224/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3536740-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3536740-01.jpg"
+},
+"2": {
+"id": 444493,
+"url": "https://comicvine.gamespot.com/baltimore-chapel-of-bones-2/4000-444493/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3619413-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3619413-02.jpg"
 }
 },
-"checked": "2026-12-04"
+"v": 3,
+"checked": "2026-12-07"
 },
 "66506": {
 "volume_id": 49853,
@@ -5966,7 +6312,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "188483": {
@@ -6336,7 +6682,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "134210": {
@@ -6976,11 +7322,36 @@
 "checked": "2026-12-07"
 },
 "236325": {
-"volume_id": null,
+"volume_id": 171584,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 1163615,
+"url": "https://comicvine.gamespot.com/frankenstein-new-world-the-speed-of-darkness-1/4000-1163615/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111615891/10048085-cover.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11161/111615891/10048085-cover.jpg"
+},
+"2": {
+"id": 1169596,
+"url": "https://comicvine.gamespot.com/frankenstein-new-world-the-speed-of-darkness-2/4000-1169596/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111615891/10087510-cover.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11161/111615891/10087510-cover.jpg"
+},
+"3": {
+"id": 1175685,
+"url": "https://comicvine.gamespot.com/frankenstein-new-world-the-speed-of-darkness-3/4000-1175685/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111615891/10112540-cover.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11161/111615891/10112540-cover.jpg"
+},
+"4": {
+"id": 1184317,
+"url": "https://comicvine.gamespot.com/frankenstein-new-world-the-speed-of-darkness-4/4000-1184317/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111615891/10146701-cover.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/11161/111615891/10146701-cover.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "6218": {
@@ -6988,7 +7359,7 @@
 "volume_name": null,
 "match": null,
 "issues": {},
-"v": 2,
+"v": 3,
 "checked": "2026-12-07"
 },
 "239756": {
@@ -7032,11 +7403,18 @@
 "checked": "2026-12-04"
 },
 "52961": {
-"volume_id": null,
+"volume_id": 35270,
 "volume_name": null,
-"match": null,
-"issues": {},
-"v": 2,
+"match": "manual",
+"issues": {
+"1": {
+"id": 232564,
+"url": "https://comicvine.gamespot.com/amazing-screw-on-head-and-other-curious-objects-1-/4000-232564/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3754741-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3754741-01.jpg"
+}
+},
+"v": 3,
 "checked": "2026-12-07"
 },
 "188006": {
@@ -7260,12 +7638,20 @@
 "issue:1735018": {},
 "issue:1742327": {},
 "issue:1749762": {},
-"issue:2684828": {},
-"issue:2851350": {},
-"issue:2877429": {},
+"issue:2684828": {
+"v": 3
+},
+"issue:2851350": {
+"v": 3
+},
+"issue:2877429": {
+"v": 3
+},
 "issue:361054": {},
 "issue:714994": {},
-"issue:2632572": {},
+"issue:2632572": {
+"v": 3
+},
 "vol:45519": {
 "1": {
 "id": 313501,
@@ -7363,11 +7749,22 @@
 "volume_name": "Hellboy: The Storm and the Fury & The Bride of Hell"
 },
 "issue:2824556": {},
-"issue:1528554": {},
+"issue:1528554": {
+"id": 512379,
+"url": "https://comicvine.gamespot.com/hellboy-winter-special-2016-1-broken-vessels-wande/4000-512379/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5022599-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5022599-01.jpg",
+"match": "manual",
+"cv_volume": 87618
+},
 "issue:704116": {},
 "issue:2858702": {},
-"issue:1936201": {},
-"issue:649428": {},
+"issue:1936201": {
+"v": 3
+},
+"issue:649428": {
+"v": 3
+},
 "issue:56307": {},
 "vol:90536": {
 "1": {
@@ -7385,7 +7782,9 @@
 "match": "high",
 "volume_name": "Itty Bitty Hellboy: The Search For the Were-Jaguar!"
 },
-"issue:2575907": {},
+"issue:2575907": {
+"v": 3
+},
 "issue:1225325": {},
 "vol:32946": {
 "1": {
@@ -7771,13 +8170,27 @@
 "match": "high",
 "volume_name": "B.P.R.D. Hell On Earth: Cometh The Hour"
 },
-"issue:1028936": {},
-"issue:1035986": {},
-"issue:1039353": {},
-"issue:1052390": {},
-"issue:1052391": {},
-"issue:1052392": {},
-"issue:1052393": {},
+"issue:1028936": {
+"v": 3
+},
+"issue:1035986": {
+"v": 3
+},
+"issue:1039353": {
+"v": 3
+},
+"issue:1052390": {
+"v": 3
+},
+"issue:1052391": {
+"v": 3
+},
+"issue:1052392": {
+"v": 3
+},
+"issue:1052393": {
+"v": 3
+},
 "issue:2212243": {},
 "issue:2250948": {},
 "issue:2282774": {},
@@ -7785,7 +8198,14 @@
 "issue:2429728": {},
 "issue:1010711": {},
 "issue:2425364": {},
-"issue:2425365": {},
+"issue:2425365": {
+"id": 421673,
+"url": "https://comicvine.gamespot.com/b-p-r-d-hell-on-earth-the-return-of-the-master-1-v/4000-421673/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3237200-06.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3237200-06.jpg",
+"match": "low",
+"volume_name": "B.P.R.D. Hell On Earth: The Return of the Master"
+},
 "issue:2425366": {},
 "issue:952379": {},
 "issue:2080052": {},
@@ -7803,8 +8223,22 @@
 "issue:1919086": {},
 "issue:1939166": {},
 "issue:1950329": {},
-"issue:1919087": {},
-"issue:1997324": {},
+"issue:1919087": {
+"id": 700090,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-pandemonium-1-volume-2/4000-700090/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6789738-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6789738-02.jpg",
+"match": "manual",
+"cv_volume": 116958
+},
+"issue:1997324": {
+"id": 713805,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-ragna-rok-1-volume-3/4000-713805/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/7008757-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/7008757-03.jpg",
+"match": "manual",
+"cv_volume": 120221
+},
 "issue:1929831": {},
 "vol:44829": {
 "1": {
@@ -8055,7 +8489,14 @@
 "issue:1115709": {},
 "issue:1553310": {},
 "issue:996677": {},
-"issue:745933": {},
+"issue:745933": {
+"id": 204529,
+"url": "https://comicvine.gamespot.com/witchfinder-in-the-service-of-angels-1-volume-1/4000-204529/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3754249-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3754249-01.jpg",
+"match": "manual",
+"cv_volume": 32436
+},
 "issue:2620844": {},
 "issue:2651879": {},
 "vol:43217": {
@@ -8090,8 +8531,22 @@
 "match": "high",
 "volume_name": "Baltimore: The Curse Bells"
 },
-"issue:1161300": {},
-"issue:1212986": {},
+"issue:1161300": {
+"id": 433814,
+"url": "https://comicvine.gamespot.com/baltimore-a-passing-stranger-and-other-stories-1-v/4000-433814/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3453815-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3453815-03.jpg",
+"match": "manual",
+"cv_volume": 69337
+},
+"issue:1212986": {
+"id": 455988,
+"url": "https://comicvine.gamespot.com/baltimore-chapel-of-bones-1-volume-4/4000-455988/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3968765-04.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3968765-04.jpg",
+"match": "manual",
+"cv_volume": 74715
+},
 "vol:80728": {
 "1": {
 "id": 482648,
@@ -8186,7 +8641,14 @@
 "issue:1124887": {},
 "issue:1035459": {},
 "issue:1105307": {},
-"issue:1605135": {},
+"issue:1605135": {
+"id": 540039,
+"url": "https://comicvine.gamespot.com/joe-golem-occult-detective-the-rat-catcher-and-the/4000-540039/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5328096-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5328096-01.jpg",
+"match": "manual",
+"cv_volume": 92372
+},
 "vol:101779": {
 "1": {
 "id": 598351,
@@ -8215,14 +8677,106 @@
 "match": "low",
 "volume_name": "Joe Golem: The Outer Dark"
 },
-"issue:1980739": {},
-"issue:2078118": {},
-"issue:2844134": {},
+"issue:1980739": {
+"id": 712359,
+"url": "https://comicvine.gamespot.com/joe-golem-occult-detective-the-drowning-city-1-vol/4000-712359/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6981395-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6981395-03.jpg",
+"match": "manual",
+"cv_volume": 119856
+},
+"issue:2078118": {
+"id": 738705,
+"url": "https://comicvine.gamespot.com/joe-golem-occult-detective-the-conjurors-1-volume-/4000-738705/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/7259479-04.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/7259479-04.jpg",
+"match": "manual",
+"cv_volume": 125304
+},
+"issue:2844134": {
+"v": 3
+},
 "issue:2829995": {},
 "issue:2839256": {},
 "issue:2848065": {},
 "issue:2857869": {},
-"issue:62463": {},
-"issue:62532": {},
-"issue:783016": {}
+"issue:62463": {
+"v": 3
+},
+"issue:62532": {
+"v": 3
+},
+"issue:783016": {},
+"vol:87618": {
+"1": {
+"id": 512379,
+"url": "https://comicvine.gamespot.com/hellboy-winter-special-2016-1-broken-vessels-wande/4000-512379/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5022599-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5022599-01.jpg"
+}
+},
+"vol:116958": {
+"1": {
+"id": 700090,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-pandemonium-1-volume-2/4000-700090/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6789738-02.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6789738-02.jpg"
+}
+},
+"vol:120221": {
+"1": {
+"id": 713805,
+"url": "https://comicvine.gamespot.com/bprd-the-devil-you-know-ragna-rok-1-volume-3/4000-713805/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/7008757-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/7008757-03.jpg"
+}
+},
+"vol:32436": {
+"1": {
+"id": 204529,
+"url": "https://comicvine.gamespot.com/witchfinder-in-the-service-of-angels-1-volume-1/4000-204529/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3754249-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3754249-01.jpg"
+}
+},
+"vol:69337": {
+"1": {
+"id": 433814,
+"url": "https://comicvine.gamespot.com/baltimore-a-passing-stranger-and-other-stories-1-v/4000-433814/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3453815-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3453815-03.jpg"
+}
+},
+"vol:74715": {
+"1": {
+"id": 455988,
+"url": "https://comicvine.gamespot.com/baltimore-chapel-of-bones-1-volume-4/4000-455988/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3968765-04.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/3968765-04.jpg"
+}
+},
+"vol:92372": {
+"1": {
+"id": 540039,
+"url": "https://comicvine.gamespot.com/joe-golem-occult-detective-the-rat-catcher-and-the/4000-540039/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5328096-01.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/5328096-01.jpg"
+}
+},
+"vol:119856": {
+"1": {
+"id": 712359,
+"url": "https://comicvine.gamespot.com/joe-golem-occult-detective-the-drowning-city-1-vol/4000-712359/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6981395-03.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/6981395-03.jpg"
+}
+},
+"vol:125304": {
+"1": {
+"id": 738705,
+"url": "https://comicvine.gamespot.com/joe-golem-occult-detective-the-conjurors-1-volume-/4000-738705/",
+"cover": "https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/7259479-04.jpg",
+"thumb": "https://comicvine.gamespot.com/a/uploads/scale_avatar/6/67663/7259479-04.jpg"
+}
+}
 }
