@@ -1,0 +1,13 @@
+name: cv probe (temporary)
+on:
+  push:
+    branches: ['claude/project-thread-0dg6ya']
+    paths: ['catalog/builder/cv_probe.py']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 catalog/builder/cv_probe.py
+        env: { CV_API_KEY: '${{ secrets.CV_API_KEY }}' }
