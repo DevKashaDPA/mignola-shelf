@@ -49,3 +49,5 @@ Example GitHub Actions workflow (.github/workflows/catalog.yml):
 - Trades that GCD groups in one series (Hellboy TPB 1-12, B.P.R.D. TPB 1-15...) are looked up one by one by title; a volume with more than 3 issues is never used for a trade, so a trade never shows the cover of the mini-series it collects. Results: cache keys "issue:<gcd issue id>"; fetched volumes: "vol:<cv volume id>".
 - Variants show their main issue's cover (cover_cv_is_main_cover true) until you add your own photo.
 - Covers only, without touching GCD: `CV_API_KEY=... python3 update_covers.py --out ../..`, or GitHub > Actions > "Fill missing covers" > Run workflow.
+- cv_overrides.json: hand-checked Comic Vine volumes from the 2026-12-07 audit of every title still without a cover ("series", "issues", and "reprints" = later editions shown with the first edition's cover, cover_cv_match "reprint"). Add a line there when a new title is matched wrongly.
+- One-shots: GCD numbers Dark Horse one-shots by their place in a line ("[12]"); Comic Vine calls them #1. A one-issue catalog series takes the one-issue volume whatever the number.

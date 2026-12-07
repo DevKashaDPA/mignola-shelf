@@ -31,9 +31,20 @@ def _num(n):
     return n.lstrip('0') or ('0' if n else '')
 
 
+OVERRIDES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cv_overrides.json')
+
+
+def load_overrides():
+    o = json.load(open(OVERRIDES_PATH)) if os.path.exists(OVERRIDES_PATH) else {}
+    series = {k: (v, 'manual') for k, v in o.get('series', {}).items()}
+    series.update({k: (v, 'reprint') for k, v in o.get('reprints', {}).items()})
+    return series, {k: v for k, v in o.get('issues', {}).items()}
+
+
 class CV:
     def __init__(self, key, cache_path, delay, budget, log):
         self.key, self.path, self.delay, self.budget, self.log = key, cache_path, delay, budget, log
+        self.over_series, self.over_issues = load_overrides()
         self.cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
         self.calls, self.skipped, self.fails = 0, [], 0
 
@@ -153,9 +164,13 @@ class CV:
         # matcher v2: retry series v1 could not place, or placed on a volume that is clearly too small
         stale = c is not None and c.get('v', 1) < MATCHER and (
             not c.get('volume_id') or (n_expected >= 3 and len(c.get('issues') or {}) * 2 < n_expected))
-        if c and c.get('checked') and not stale and (not recent or c['checked'] == today):
+        forced = self.over_series.get(sid)
+        if forced and (not c or c.get('volume_id') != forced[0]):
+            c = {'volume_id': forced[0], 'volume_name': None, 'match': forced[1], 'issues': {}, 'v': MATCHER}
+            self.cache[sid] = c
+        elif c and c.get('checked') and not stale and (not recent or c['checked'] == today):
             return
-        if not c or 'volume_id' not in c or stale:
+        if not c or 'volume_id' not in c or (stale and not forced):
             v, conf = self.find_volume(entry['name'], entry.get('year') or 0, n_expected)
             if v is None and self.calls >= self.budget:
                 return
@@ -173,6 +188,18 @@ class CV:
         """Per-issue fallback for an issue the series volume does not cover: mostly trades, which
         GCD groups in one series ('Hellboy' TPB #1-12) and Comic Vine files as one volume per book."""
         key = f'issue:{gid}'
+        forced = self.over_issues.get(str(gid))
+        if forced:
+            if self.cache.get(key, {}).get('cv_volume') == forced:
+                return
+            issues = self.volume_issues(forced)
+            if issues is None:
+                return
+            num, _ = gcd_number(d)
+            hit = series_hit(issues, num) or issues.get('1') or next(iter(issues.values()), None)
+            self.cache[key] = dict(hit, match='manual', cv_volume=forced) if hit else {'v': MATCHER, 'cv_volume': forced}
+            self.save()
+            return
         if key in self.cache and (self.cache[key].get('cover') or self.cache[key].get('v', 2) >= MATCHER):
             return
         title = (d.get('title') or '').strip()
@@ -214,11 +241,13 @@ def gcd_number(d):
     return _num(num), legacy and _num(legacy)
 
 
-def series_hit(issues, num, legacy=None):
-    """Cover for an issue number in a Comic Vine volume's issue list, or None."""
+def series_hit(issues, num, legacy=None, only_issue=False):
+    """Cover for an issue number in a Comic Vine volume's issue list, or None.
+    only_issue: the catalog series has a single issue, so a one-issue volume is it whatever the
+    number (GCD numbers Dark Horse one-shots by their place in a line, '[12]', Comic Vine says '1')."""
     issues = issues or {}
     return (issues.get(num or '1') or (legacy and issues.get(legacy))
-            or (list(issues.values())[0] if not num and len(issues) == 1 else None))
+            or (list(issues.values())[0] if (not num or only_issue) and len(issues) == 1 else None))
 
 
 VOL_FIELDS = 'id,name,start_year,publisher,count_of_issues'
@@ -294,7 +323,9 @@ def run(sel, cache_dir, log=print):
             if not c.get('checked'):
                 continue
             for gid, d in recs[sid]:
-                if _is_variant(d) or series_hit(c.get('issues'), *gcd_number(d)):
+                single = sum(1 for _, x in recs[sid] if not _is_variant(x)) == 1
+                if _is_variant(d) or (str(gid) not in cv.over_issues
+                                      and series_hit(c.get('issues'), *gcd_number(d), only_issue=single)):
                     continue
                 cv.fill_issue(gid, d, e['name'])
                 if not cv.cache.get(f'issue:{gid}'):

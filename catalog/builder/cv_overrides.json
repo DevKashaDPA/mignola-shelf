@@ -1,0 +1,16 @@
+{
+ "_about": "Hand-checked Comic Vine volumes (2026-12-07 audit of every series still without covers). series: GCD series id -> Comic Vine volume id. issues: GCD issue id -> Comic Vine volume id, for trades that Comic Vine files as one volume per book. Reprint editions point to the first edition's volume and are marked 'reprint' (cover may differ slightly).",
+ "series": {
+  "115625": 103069, "97719": 88388, "112593": 99441, "106630": 94276, "116732": 104294,
+  "236325": 171584, "68322": 51622, "94527": 86234, "132420": 114830, "83726": 142471,
+  "5362": 18274, "81511": 72778, "52961": 35270, "141318": 117329, "239671": 173804,
+  "101167": 90256, "78284": 70513, "171182": 107353, "41671": 45519, "192600": 105950
+ },
+ "reprints": {
+  "235525": 136607, "156872": 82481, "202797": 112158, "203779": 121866, "236991": 142192, "210697": 123111
+ },
+ "issues": {
+  "1605135": 92372, "1980739": 119856, "2078118": 125304, "745933": 32436,
+  "1161300": 69337, "1212986": 74715, "1919087": 116958, "1997324": 120221, "1528554": 87618
+ }
+}

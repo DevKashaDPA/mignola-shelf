@@ -284,11 +284,20 @@ import comicvine
 cv_path = os.path.join(BASE, 'cache/comicvine.json')
 cv_cache = json.load(open(cv_path)) if os.path.exists(cv_path) else {}
 gcd_sid = {sid_map[k]: k for k in sel}
+over_issues = comicvine.load_overrides()[1]
+main_count = Counter(i['series_id'] for i in items if not i['variant_of'])
+
+
 def cv_hit(i):
-    """Comic Vine cover: the series volume first, then the per-issue fallback (mostly trades)."""
+    """Comic Vine cover: a hand-checked per-issue volume, the series volume, then the per-issue fallback."""
+    if str(i['gcd_issue_id']) in over_issues:
+        hit = cv_cache.get(f"issue:{i['gcd_issue_id']}") or {}
+        if hit.get('cover'):
+            return hit, hit.get('match')
     c = cv_cache.get(gcd_sid[i['series_id']]) or {}
     n = (i['number'] or '').lstrip('#').lstrip('0') or ('0' if i['number'] else '')
-    hit = comicvine.series_hit(c.get('issues'), n, i['legacy_number'] and (i['legacy_number'].lstrip('0') or '0'))
+    hit = comicvine.series_hit(c.get('issues'), n, i['legacy_number'] and (i['legacy_number'].lstrip('0') or '0'),
+                               only_issue=main_count[i['series_id']] == 1)
     if hit:
         return hit, c.get('match')
     hit = cv_cache.get(f"issue:{i['gcd_issue_id']}") or {}
