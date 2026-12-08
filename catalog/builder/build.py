@@ -279,21 +279,41 @@ for c in items:
         for x in c['collects']:
             by_id[x]['collected_in'].append(c['id'])
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import comicvine
 cv_path = os.path.join(BASE, 'cache/comicvine.json')
 cv_cache = json.load(open(cv_path)) if os.path.exists(cv_path) else {}
 gcd_sid = {sid_map[k]: k for k in sel}
-for i in items:
+over_issues = comicvine.load_overrides()[1]
+main_count = Counter(i['series_id'] for i in items if not i['variant_of'])
+
+
+def cv_hit(i):
+    """Comic Vine cover: a hand-checked per-issue volume, the series volume, then the per-issue fallback."""
+    if str(i['gcd_issue_id']) in over_issues:
+        hit = cv_cache.get(f"issue:{i['gcd_issue_id']}") or {}
+        if hit.get('cover'):
+            return hit, hit.get('match')
     c = cv_cache.get(gcd_sid[i['series_id']]) or {}
-    n = (i['number'] or '1').lstrip('#').lstrip('0') or '0'
-    hit = (c.get('issues') or {}).get(n)
-    if not hit and len(c.get('issues') or {}) == 1 and not i['number']:
-        hit = list(c['issues'].values())[0]
+    n = (i['number'] or '').lstrip('#').lstrip('0') or ('0' if i['number'] else '')
+    hit = comicvine.series_hit(c.get('issues'), n, i['legacy_number'] and (i['legacy_number'].lstrip('0') or '0'),
+                               only_issue=main_count[i['series_id']] == 1)
+    if hit:
+        return hit, c.get('match')
+    hit = cv_cache.get(f"issue:{i['gcd_issue_id']}") or {}
+    return (hit, hit.get('match')) if hit.get('cover') else (None, None)
+
+
+for i in items:
+    hit, match = cv_hit(i)
+    if not hit and i['variant_of'] in by_id:  # a variant shows its main issue's cover until we find its own
+        hit, match = cv_hit(by_id[i['variant_of']])
     i['cover_url_cv'] = hit and hit.get('cover')
     i['cover_thumb_cv'] = hit and hit.get('thumb')
     i['comicvine_issue_id'] = hit and hit.get('id')
     i['comicvine_url'] = hit and hit.get('url')
     i['cover_cv_is_main_cover'] = bool(hit and i['variant'])
-    i['cover_cv_match'] = c.get('match') if hit else None
+    i['cover_cv_match'] = match if hit else None
 upc_count = Counter(i['upc'] for i in items if i['upc'])
 for i in items:
     if i['upc'] and upc_count[i['upc']] > 1:

@@ -42,3 +42,12 @@ Example GitHub Actions workflow (.github/workflows/catalog.yml):
 - Workflow step needs: `env: {CV_API_KEY: ${{ secrets.CV_API_KEY }}}`
 - Comic Vine allows ~200 requests/hour, so each request waits 19 s (CV_DELAY) and a run makes at most 600 (CV_MAX_REQUESTS), about 3 hours. The first fill needs roughly 620 requests, so it may finish on a second run; progress is kept in cache/comicvine.json (commit it). Give the job timeout-minutes: 240.
 - Items get cover_url_cv (medium image), cover_thumb_cv, comicvine_issue_id, comicvine_url, cover_cv_match (high/low volume match) and cover_cv_is_main_cover (true on variants, which show the main cover).
+
+### Filling gaps (matcher v2, 2026-12)
+- Most missing covers were matching failures, not missing art: GCD writes "B.P.R.D., Plague of Frogs" or "Sir Edward Grey, Witchfinder: ..." where Comic Vine has "B.P.R.D.: Plague of Frogs" / "Witchfinder: ...". The matcher tries several spellings, then Comic Vine search, and prefers the volume whose issue count fits.
+- Series the old matcher missed are retried once automatically (cache entries without "v": 2).
+- Trades that GCD groups in one series (Hellboy TPB 1-12, B.P.R.D. TPB 1-15...) are looked up one by one by title; a volume with more than 3 issues is never used for a trade, so a trade never shows the cover of the mini-series it collects. Results: cache keys "issue:<gcd issue id>"; fetched volumes: "vol:<cv volume id>".
+- Variants show their main issue's cover (cover_cv_is_main_cover true) until you add your own photo.
+- Covers only, without touching GCD: `CV_API_KEY=... python3 update_covers.py --out ../..`, or GitHub > Actions > "Fill missing covers" > Run workflow.
+- cv_overrides.json: hand-checked Comic Vine volumes from the 2026-12-07 audit of every title still without a cover ("series", "issues", and "reprints" = later editions shown with the first edition's cover, cover_cv_match "reprint"). Add a line there when a new title is matched wrongly.
+- One-shots: GCD numbers Dark Horse one-shots by their place in a line ("[12]"); Comic Vine calls them #1. A one-issue catalog series takes the one-issue volume whatever the number.
