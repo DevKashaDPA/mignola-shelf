@@ -1,9 +1,6 @@
 name: Fill missing covers
 on:
   workflow_dispatch:                  # "Run workflow" button: look up stock covers only (no GCD refresh)
-  push:
-    branches: ['claude/project-thread-0dg6ya']
-    paths: ['catalog/builder/comicvine.py', '.github/workflows/covers.yml']
 permissions: { contents: write }
 concurrency: { group: catalog, cancel-in-progress: false }
 jobs:
