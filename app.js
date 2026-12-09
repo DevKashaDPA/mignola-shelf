@@ -233,9 +233,10 @@ function renderNoCatalog() {
 }
 
 // ---------- home ----------
-let homeFilter = 'all', homeQuery = '';
+let homeFilter = 'all', homeQuery = ''; // homeQuery = exactly what was typed (spaces kept)
 function renderHome() {
   const { perSeries, tot } = st();
+  const hq = homeQuery.toLowerCase().replace(/\s+/g, ' ').trim();
   const lines = new Map();
   for (const [sid, s] of perSeries) {
     if (!s.issues && !s.trades) continue;
@@ -243,7 +244,7 @@ function renderHome() {
     const got = s.issuesOwned + s.issuesVia + s.tradesOwned;
     const state = s.issues ? (s.issuesOwned + s.issuesVia >= s.issues ? 'complete' : got ? 'progress' : 'none') : (s.tradesOwned ? 'progress' : 'none');
     if (homeFilter !== 'all' && homeFilter !== state) continue;
-    if (homeQuery && !ser.title.toLowerCase().includes(homeQuery)) continue;
+    if (hq && !ser.title.toLowerCase().includes(hq)) continue;
     const line = ser.line || 'Other';
     if (!lines.has(line)) lines.set(line, []);
     lines.get(line).push({ ser, s });
@@ -268,7 +269,7 @@ function renderHome() {
       ${s.issues ? bar(a, s.issues) : ''}</a>`;
   }).join('')).join('') || '<div class="empty">Nothing matches.</div>'}`;
   const q = $('#q');
-  q.oninput = () => { homeQuery = q.value.toLowerCase().trim(); renderHome(); const n = $('#q'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
+  q.oninput = () => { homeQuery = q.value; renderHome(); const n = $('#q'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
   view.querySelectorAll('.chip').forEach((c) => (c.onclick = () => { homeFilter = c.dataset.f; renderHome(); }));
   view.querySelectorAll('[data-bk]').forEach((b) => (b.onclick = backupNow));
 }
