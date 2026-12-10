@@ -10,13 +10,14 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const S = {
   idx: null,
   owned: {},            // itemId -> { copies, at, src }
-  settings: { tradesCover: false, countVariants: false, batch: true, scope: 'started' },
+  settings: { tradesCover: false, countVariants: false, batch: true, scope: 'started', homeSort: 'az' },
   learned: { codes: {}, bases: {} },
   custom: { series: [], items: [] }, // series and issues added by hand on the phone
   news: { at: null, ids: [] },        // items that arrived in the latest catalog update
   review: { approved: {}, hidden: {} }, // decisions on suggested related series
   pending: [],                        // suggested series waiting for a decision
   base: null,
+  ro: null,             // reading order (reading_order.json)
   log: [],              // recent scans this session
   live: null,
   bk: { lastAt: null, driveAt: null, auto: false, dirty: false, needsSignIn: false }, // backup status
@@ -79,6 +80,17 @@ function backupBanner() {
     <div class="btns"><button class="btn primary small" data-bk="1">Back up now</button></div></div>`;
 }
 
+// The reading order lives in its own file next to the catalog; the phone keeps the last copy for offline use
+async function loadReadingOrder(bust = false) {
+  try {
+    const r = await fetch('reading_order.json' + (bust ? '?t=' + Date.now() : ''), { cache: bust ? 'reload' : 'default' });
+    if (!r.ok) throw new Error('reading_order.json ' + r.status);
+    const ro = await r.json();
+    if (!Array.isArray(ro.steps)) throw new Error('not a reading order');
+    S.ro = ro; await store.set('readingOrder', ro);
+  } catch (e) { S.ro = S.ro || (await store.get('readingOrder', null)); }
+}
+
 async function loadBundledCatalog(bust) {
   const r = await fetch('catalog.json' + (bust ? '?t=' + Date.now() : ''), { cache: bust ? 'reload' : 'default' });
   if (!r.ok) throw new Error('No catalog.json found (' + r.status + ')');
@@ -134,6 +146,7 @@ async function init() {
     }
   } catch (e) { if (!cat) console.warn(e); }
   if (cat) setCatalog(cat); else if (S.custom.series.length) rebuild();
+  await loadReadingOrder();
   store.persist();
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
   window.addEventListener('hashchange', route);
@@ -213,11 +226,12 @@ function rerender() { if (!location.hash.startsWith('#/scan')) route(); }
 function route() {
   closeSheet(); $('#toast').classList.add('hidden'); // a sheet never outlives the screen it was opened on
   const h = location.hash || '#/';
-  for (const a of document.querySelectorAll('.tabs a')) a.classList.toggle('on', h === a.getAttribute('href') || (a.dataset.tab === 'home' && h.startsWith('#/series')));
+  for (const a of document.querySelectorAll('.tabs a')) a.classList.toggle('on', h === a.getAttribute('href') || (a.dataset.tab === 'home' && (h.startsWith('#/series') || h.startsWith('#/step'))));
   if (!h.startsWith('#/scan') && S.live) { S.live.stop(); S.live = null; }
   updateTop();
   if (!S.idx && !h.startsWith('#/settings')) return renderNoCatalog();
   if (h.startsWith('#/series/')) return renderSeries(decodeURIComponent(h.slice(9)));
+  if (h.startsWith('#/step/')) return renderStep(h.slice(7));
   if (h.startsWith('#/scan')) return renderScan();
   if (h.startsWith('#/missing')) return renderMissing();
   if (h.startsWith('#/settings')) return renderSettings();
@@ -234,6 +248,7 @@ function renderNoCatalog() {
 
 // ---------- home ----------
 let homeFilter = 'all', homeQuery = ''; // homeQuery = exactly what was typed (spaces kept)
+const homeSort = () => (S.ro && S.settings.homeSort === 'reading' ? 'reading' : 'az');
 function renderHome() {
   const { perSeries, tot } = st();
   const hq = homeQuery.toLowerCase().replace(/\s+/g, ' ').trim();
@@ -258,16 +273,19 @@ function renderHome() {
     <div class="card"><div class="big">${tot.tradesOwned}</div><div class="muted small">of ${tot.trades} collected editions</div>${bar(tot.tradesOwned, tot.trades)}</div>
   </div>
   ${backupBanner()}${newsBanner()}
-  <input type="search" id="q" placeholder="Find a series" value="${esc(homeQuery)}" style="margin-top:8px">
+  ${S.ro ? `<div class="seg" role="group" aria-label="Order">${[['az', 'A to Z'], ['reading', 'Reading order']]
+    .map(([k, t]) => `<button class="${homeSort() === k ? 'on' : ''}" data-sort="${k}" aria-pressed="${homeSort() === k}">${t}</button>`).join('')}</div>` : ''}
+  <input type="search" id="q" placeholder="${homeSort() === 'reading' ? 'Find a book or series' : 'Find a series'}" value="${esc(homeQuery)}" style="margin-top:8px">
   <div class="chips">${[['all', 'All'], ['progress', 'In progress'], ['complete', 'Complete'], ['none', 'Not started']]
     .map(([k, t]) => `<button class="chip ${homeFilter === k ? 'on' : ''}" data-f="${k}">${t}</button>`).join('')}</div>
-  ${sortedLines.map(([line, list]) => `<h2>${esc(line)}</h2>` + list.map(({ ser, s }) => {
+  ${homeSort() === 'reading' ? readingList(hq) : sortedLines.map(([line, list]) => `<h2>${esc(line)}</h2>` + list.map(({ ser, s }) => {
     const a = s.issuesOwned + s.issuesVia;
     return `<a class="series" href="#/series/${encodeURIComponent(ser.id)}">
       <div class="row"><div class="grow t">${esc(ser.title)}</div>
       <div class="n">${s.issues ? `${a}/${s.issues}` : ''}${s.trades ? ` · ${s.tradesOwned}/${s.trades} TP` : ''}</div></div>
       ${s.issues ? bar(a, s.issues) : ''}</a>`;
   }).join('')).join('') || '<div class="empty">Nothing matches.</div>'}`;
+  view.querySelectorAll('[data-sort]').forEach((b) => (b.onclick = () => { S.settings.homeSort = b.dataset.sort; save.settings(); renderHome(); }));
   const q = $('#q');
   q.oninput = () => { homeQuery = q.value; renderHome(); const n = $('#q'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
   view.querySelectorAll('.chip').forEach((c) => (c.onclick = () => { homeFilter = c.dataset.f; renderHome(); }));
@@ -313,14 +331,7 @@ function renderSeries(sid) {
   const { perSeries, hasIssue, viaTrade } = st();
   const s = perSeries.get(sid) || { issues: 0, issuesOwned: 0, issuesVia: 0, trades: 0, tradesOwned: 0 };
   const list = S.idx.itemsBySeries.get(sid) || [];
-  const tile = (it) => {
-    const own = isIssue(it) ? hasIssue(it) : !!S.owned[it.id];
-    const via = !own && isIssue(it) && viaTrade(it.id);
-    const n = S.owned[it.id]?.copies;
-    return `<button class="issue ${own ? 'own' : via ? 'via' : ''}" data-id="${esc(it.id)}">
-      ${coverImg(it)}${own ? `<span class="badge">${n > 1 ? '×' + n : '✓'}</span>` : via ? '<span class="badge via">TP</span>' : ''}
-      <div class="lb">${esc(label(it, false))} ${fmtTag(it)}</div></button>`;
-  };
+  const tile = (it) => issueTile(it, hasIssue, viaTrade, false);
   const issues = list.filter(isIssue), trades = list.filter(isTrade), other = list.filter((i) => !isIssue(i) && !isTrade(i));
   view.innerHTML = `
   <a href="#/" class="muted small">‹ All series</a>
@@ -343,6 +354,85 @@ function renderSeries(sid) {
     for (const id of ids) delete S.owned[id];
     await save.owned(); await saveCustom(); location.hash = '#/';
   });
+}
+
+// One cover in a grid; withSeries adds the series name (for screens that mix series)
+function issueTile(it, hasIssue, viaTrade, withSeries) {
+  const own = isIssue(it) ? hasIssue(it) : !!S.owned[it.id];
+  const via = !own && isIssue(it) && viaTrade(it.id);
+  const n = S.owned[it.id]?.copies;
+  return `<button class="issue ${own ? 'own' : via ? 'via' : ''}" data-id="${esc(it.id)}">
+    ${coverImg(it)}${own ? `<span class="badge">${n > 1 ? '×' + n : '✓'}</span>` : via ? '<span class="badge via">TP</span>' : ''}
+    <div class="lb">${esc(label(it, withSeries))} ${fmtTag(it)}</div></button>`;
+}
+
+// ---------- reading order ----------
+// Steps from reading_order.json, resolved against the catalog on this phone. Variant covers follow
+// their main issue; anything the order doesn't place yet (new catalog items, issues added by hand)
+// is collected in a last step, "Not in the reading order".
+function readingSteps() {
+  const idx = S.idx;
+  const variants = new Map();
+  for (const it of idx.itemsById.values()) if (it.variant_of) { if (!variants.has(it.variant_of)) variants.set(it.variant_of, []); variants.get(it.variant_of).push(it); }
+  const seen = new Set();
+  const take = (id) => { const it = idx.itemsById.get(id); if (!it || seen.has(id)) return []; seen.add(id); const out = [it]; for (const v of variants.get(id) || []) if (!seen.has(v.id)) { seen.add(v.id); out.push(v); } return out; };
+  const steps = S.ro.steps.map((x) => ({ ...x, key: String(x.n), trades: x.collections.flatMap(take), issues: x.items.flatMap(take) }));
+  const rest = [...idx.itemsById.values()].filter((it) => !seen.has(it.id) && !(it.variant_of && seen.has(it.variant_of)) && (isIssue(it) || isTrade(it)));
+  if (rest.length) {
+    rest.sort((a, b) => series(a.series_id).title.localeCompare(series(b.series_id).title) || numKey(a.number) - numKey(b.number));
+    steps.push({ key: 'rest', n: null, era: 'Not in the reading order', title: 'Art books, new and hand-added titles', note: 'Art books, new catalog issues and issues you added by hand. New issues get a place when the reading order is next updated.',
+      trades: rest.filter(isTrade), issues: rest.filter(isIssue), collections: [], items: [] });
+  }
+  return steps;
+}
+function stepCount(step, hasIssue, viaTrade) {
+  const c = { issues: 0, got: 0, trades: step.trades.length, tradesOwned: step.trades.filter((t) => S.owned[t.id]).length };
+  for (const it of step.issues) {
+    if (it.variant && !S.settings.countVariants) continue;
+    c.issues++;
+    if (hasIssue(it) || viaTrade(it.id)) c.got++;
+  }
+  c.state = c.issues ? (c.got >= c.issues ? 'complete' : c.got || c.tradesOwned ? 'progress' : 'none') : (c.tradesOwned ? (c.tradesOwned >= c.trades ? 'complete' : 'progress') : 'none');
+  return c;
+}
+function readingList(hq) {
+  const { hasIssue, viaTrade } = st();
+  let era = null, html = '';
+  for (const step of readingSteps()) {
+    const c = stepCount(step, hasIssue, viaTrade);
+    if (homeFilter !== 'all' && homeFilter !== c.state) continue;
+    if (hq && !step.title.toLowerCase().includes(hq) && ![...step.issues, ...step.trades].some((it) => series(it.series_id).title.toLowerCase().includes(hq))) continue;
+    if (step.era !== era) { era = step.era; html += `<h2>${esc(era)}</h2>`; }
+    const counts = [c.issues ? `${c.got}/${c.issues}` : '', c.trades ? `${c.tradesOwned}/${c.trades} TP` : ''].filter(Boolean).join(' · ');
+    html += `<a class="series step" href="#/step/${step.key}">
+      <div class="row">${step.n ? `<span class="sn">${step.n}</span>` : ''}<div class="grow t">${esc(step.title)}</div><div class="n">${counts || (step.missing ? 'not in catalog' : '')}</div></div>
+      ${c.issues ? bar(c.got, c.issues) : ''}</a>`;
+  }
+  return html || '<div class="empty">Nothing matches.</div>';
+}
+function renderStep(key) {
+  if (!S.ro) { location.hash = '#/'; return; }
+  const steps = readingSteps();
+  const i = steps.findIndex((x) => x.key === key);
+  if (i < 0) { location.hash = '#/'; return; }
+  const step = steps[i], prev = steps[i - 1], next = steps[i + 1];
+  const { hasIssue, viaTrade } = st();
+  const c = stepCount(step, hasIssue, viaTrade);
+  const tile = (it) => issueTile(it, hasIssue, viaTrade, true);
+  const nav = `<div class="btns stepnav">${prev ? `<a class="btn small" href="#/step/${prev.key}">‹ ${esc(prev.title)}</a>` : ''}${next ? `<a class="btn small" href="#/step/${next.key}">${esc(next.title)} ›</a>` : ''}</div>`;
+  view.innerHTML = `
+  <a href="#/" class="muted small">‹ Reading order</a>
+  <div class="muted small" style="margin-top:6px">${step.n ? `Step ${step.n} of ${S.ro.steps.length} · ` : ''}${esc(step.era)}</div>
+  <h1>${esc(step.title)}</h1>
+  ${c.issues ? `<div class="muted small">${c.got} of ${c.issues} issues${c.trades ? ` · ${c.tradesOwned} of ${c.trades} collected editions` : ''}. Tap a cover to mark it.</div>${bar(c.got, c.issues)}` : ''}
+  ${step.note ? `<div class="card small">${esc(step.note)}</div>` : ''}
+  ${step.missing ? '<div class="card small">These issues are not in the catalog yet. You can add them by hand in Settings.</div>' : ''}
+  ${step.trades.length ? `<h2>${step.issues.length ? 'Collected editions' : 'Collected edition'}</h2><div class="grid">${step.trades.map(tile).join('')}</div>` : ''}
+  ${step.issues.length ? `<h2>Issues, in reading order</h2><div class="grid">${step.issues.map(tile).join('')}</div>` : ''}
+  ${!step.issues.length && !step.trades.length ? '<div class="empty">No single issues for this book.</div>' : ''}
+  ${nav}`;
+  view.querySelectorAll('.issue').forEach((b) => (b.onclick = () => itemSheet(S.idx.itemsById.get(b.dataset.id))));
+  window.scrollTo(0, 0);
 }
 
 function itemSheet(it, extraTop = '') {
@@ -675,7 +765,7 @@ function renderSettings() {
   $('#tc').onchange = (e) => { S.settings.tradesCover = e.target.checked; save.settings(); updateTop(); };
   $('#cv').onchange = (e) => { S.settings.countVariants = e.target.checked; save.settings(); updateTop(); };
   $('#reload').onclick = async () => {
-    try { const cat = await loadBundledCatalog(true); await noteNewItems(S.base, cat); setCatalog(cat); await store.set('catalog', cat); toast('Catalog loaded: ' + (cat.version || '')); renderSettings(); }
+    try { const cat = await loadBundledCatalog(true); await noteNewItems(S.base, cat); setCatalog(cat); await store.set('catalog', cat); await loadReadingOrder(true); toast('Catalog loaded: ' + (cat.version || '')); renderSettings(); }
     catch (e) { toast(e.message); }
   };
   $('#catFile').onchange = async (e) => {

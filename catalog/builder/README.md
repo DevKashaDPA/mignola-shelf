@@ -51,3 +51,13 @@ Example GitHub Actions workflow (.github/workflows/catalog.yml):
 - Covers only, without touching GCD: `CV_API_KEY=... python3 update_covers.py --out ../..`, or GitHub > Actions > "Fill missing covers" > Run workflow.
 - cv_overrides.json: hand-checked Comic Vine volumes from the 2026-12-07 audit of every title still without a cover ("series", "issues", and "reprints" = later editions shown with the first edition's cover, cover_cv_match "reprint"). Add a line there when a new title is matched wrongly.
 - One-shots: GCD numbers Dark Horse one-shots by their place in a line ("[12]"); Comic Vine calls them #1. A one-issue catalog series takes the one-issue volume whatever the number.
+
+## Reading order
+
+`reading_order.json` (repo root) drives the Collection tab's "Reading order" view. After a catalog
+refresh, rebuild it with:
+
+    python3 catalog/reading_order/build_reading_order.py catalog.json reading_order.json
+
+New issues that `catalog/reading_order/order_spec.py` does not place yet are printed as "unplaced" and
+show in the app under "Not in the reading order" until a line is added for them in order_spec.py.

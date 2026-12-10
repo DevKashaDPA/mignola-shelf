@@ -113,3 +113,12 @@ input:focus,select:focus{outline:2px solid var(--ochre);outline-offset:1px}
 .sw input{width:24px;height:24px;accent-color:var(--red2)}
 .log .it{padding:7px 0;border-bottom:1px solid #3d302a;font-size:14px}
 .empty{padding:28px 8px;text-align:center;color:var(--muted)}
+
+/* A to Z / Reading order switch */
+.seg{display:flex;margin:12px 0 0;border:2px solid var(--ink);border-radius:3px;box-shadow:3px 3px 0 var(--ink);overflow:hidden}
+.seg button{flex:1;background:var(--panel);border:0;padding:9px 6px;cursor:pointer;font-family:var(--head);font-weight:500;font-size:15px;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.seg button+button{border-left:2px solid var(--ink)}
+.seg button.on{background:var(--red);color:#fff}
+.series.step .sn{font-family:var(--head);font-weight:700;color:var(--ochre);min-width:28px;font-size:15px}
+.stepnav{justify-content:space-between;margin-top:20px}
+.stepnav .btn{max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
